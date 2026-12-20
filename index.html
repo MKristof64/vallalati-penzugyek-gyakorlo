@@ -972,6 +972,202 @@ dialog::backdrop{background:#121f436e;backdrop-filter:blur(3px)}
   .calcSolved,.eqBox,.calcNote,.calcTable{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
 
+/* Diagrams belong to the graded explanation only. */
+.vf{
+ --vf-blue:#334fce;--vf-mint:#097459;--vf-gold:#a5510b;--vf-rose:#b22e49;--vf-slate:#566984;--vf-plum:#7942aa;
+ --vf-rule:#dfe6f2;--vf-dim:#53627b;--vf-bg:#f3f6fc;
+ margin:14px 0 15px;border:1px solid var(--vf-rule);background:white;padding:15px 18px 14px;border-radius:12px;
+ font-size:13px;font-variant-numeric:tabular-nums;line-height:1.42;color:var(--ink);min-width:0;
+ container:figure / inline-size;overflow-wrap:anywhere;print-color-adjust:exact;-webkit-print-color-adjust:exact;
+}
+.vf figcaption,.vfRow,.vfKeys,.vfKey,.vfTry output{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap}
+.vf figcaption,.vfRow{justify-content:space-between}
+.vf figcaption{margin-bottom:13px}
+.vf figcaption strong{font-size:15px;line-height:1.35;letter-spacing:-.02em;color:#1b3050}
+.vfTag{color:var(--vf-dim);font-size:11.5px;font-weight:560;background:var(--vf-bg);border-radius:5px;padding:3px 7px}
+.vfNote{line-height:1.5;color:#3d506c;margin-top:12px;padding-top:10px;border-top:1px solid #e8ecf5;text-wrap:pretty}
+.vfRow{font-weight:550}
+.vfRow b{font-weight:720}
+.vfKeys{gap:4px 16px;margin-top:7px;line-height:1.36}
+.vfKey{display:inline-flex;flex-wrap:nowrap;font-size:12px;align-items:baseline;color:#3e5069;gap:6px;font-weight:530}
+.vfKey i{flex:none;width:9px;height:9px;border-radius:2.5px;background:var(--tone)}
+.vfKey.solid i,.vfKey.dashed i{width:18px;border-top:3px solid var(--tone);height:0;border-radius:0;background:none;transform:translateY(-3px)}
+.vfKey.dashed i{border-top-style:dashed}
+.vfTime,.vfFlow{display:flex;list-style:none;padding:0;margin:0}
+.vfTime li{flex:1;min-width:0;text-align:center;position:relative;line-height:1.32}
+.vfTime li>span,.vfFlow span,.vfBranches span,.vfTime small{display:block;color:var(--vf-dim);font-size:12px;font-weight:530}
+.vfTime small{font-size:11.5px;margin-top:3px}
+.vfTime b,.vfFlow b,.vfBranches b{display:block;color:var(--tone);font-weight:715;font-size:14px}
+.vfTime b,.vfTime small,.vfTime li>span{padding-inline:3px}
+.vfTime i{display:flex;position:relative;justify-content:center;align-items:center;height:26px}
+.vfTime i:before{content:"";position:absolute;inset:auto 0;border-top:2px solid #c6d3e6}
+.vfTime li:first-child i:before{left:50%}
+.vfTime li:last-child i:before{right:50%}
+.vfTime i:after,.vfBranches>div:after{content:"";background:var(--tone);width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 3px white;position:relative}
+@supports(grid-template-rows:subgrid){
+ .vfTime{display:grid;grid-template-columns:repeat(var(--places),minmax(0,1fr));grid-template-rows:auto 26px auto auto}
+ .vfTime li{display:grid;grid-row:span 4;grid-template-rows:subgrid}
+ .vfTime li>span{align-self:end}
+}
+.vfFlow{gap:31px}
+.vfFlow li{flex:1;position:relative;padding:9px 10px 10px;display:flex;flex-direction:column;justify-content:center;
+ border-bottom:3px solid var(--tone);background:var(--vf-bg);border-radius:7px;min-width:0}
+.vfFlow b,.vfBranches b{margin-top:3px}
+.vfFlow li+li:before{content:"→";position:absolute;top:50%;left:-31px;width:31px;text-align:center;transform:translateY(-50%);color:var(--vf-slate);font-size:19px}
+.vfFork{display:grid;grid-template-columns:31% 1fr;align-items:center}
+.vfFork>b{font-weight:690;text-align:center;padding:11px 9px;background:var(--vf-bg);border-radius:7px;color:var(--deep)}
+.vfBranches{position:relative}
+.vfBranches:before{content:"";position:absolute;top:50%;left:0;width:8%;border-top:2px solid #bbc9e0}
+.vfBranches>div{padding:5px 0 5px calc(16% + 15px);position:relative}
+.vfBranches>div:before{content:"";position:absolute;left:8%;width:8%;height:100%;top:0;border-left:2px solid #bbc9e0}
+.vfBranches>div:first-child:before{top:50%;height:50%;border-top:2px solid #bbc9e0;border-radius:8px 0 0 0}
+.vfBranches>div:last-child:before{height:50%;border-bottom:2px solid #bbc9e0;border-radius:0 0 0 8px}
+.vfBranches>div:after{position:absolute;left:16%;top:calc(50% - 5px);box-shadow:none}
+.vfGrid{margin:0 auto;border-collapse:collapse;font-size:13px;width:100%;table-layout:fixed}
+.vfGrid th,.vfGrid td{padding:7px 5px;text-align:center;vertical-align:middle;border-bottom:1px solid var(--vf-rule);line-height:1.36}
+.vfGrid tbody th,.vfGrid thead th:first-child{text-align:left}
+.vfGrid th{color:#425676;font-weight:580;font-size:12px}
+.vfGrid td{font-weight:600}
+.vfGrid .vfSelected{background:#edf1ff;color:var(--deep);font-weight:680}
+.vfGrid tbody tr:last-child>*{border-bottom:none}
+.vfStacks,.vfBlocks{display:grid;gap:16px}
+.vfTrack,.vfBlock>div:last-child{margin-top:5px;display:flex;overflow:hidden;border-radius:4px;background:var(--vf-bg);height:19px}
+.vfTrack i+i{border-left:1.5px solid white}
+.vfBlock>div:last-child{gap:3px;background:none;height:25px}
+.vfBlock i{flex:1;background:var(--tone);border-radius:3px}
+.vfBands{display:flex;flex-direction:column}
+.vfBand{display:grid;align-items:center;grid-template-columns:34% 1fr 19%;gap:11px;font-size:13px;min-height:32px;font-weight:535}
+.vfRail{height:13px;position:relative;border-radius:2px;background:#f0f3f9}
+.vfRail:before,.vfRail em{content:"";position:absolute;top:-3px;bottom:-3px;border-left:1px solid #aebdd4;left:var(--zero)}
+.vfRail i{position:absolute;top:0;bottom:0;background:var(--tone);border-radius:3px}
+.vfRail em{top:100%;height:19px;border-left:1px dashed #8495ae}
+.vfBand b{text-align:right;font-size:13px;color:var(--tone);font-weight:740}
+.vfLong .vfBand{grid-template-columns:30% minmax(0,1fr) 132px}
+.vfSum{border-top:1px solid var(--vf-rule);margin-top:5px;padding-top:6px;font-weight:700}
+.vfSum b{font-size:14px}
+.vfCols{display:flex;justify-content:space-evenly;gap:7px;height:151px;padding:0 5px 23px;border-bottom:1px solid transparent;position:relative;margin:0 auto;max-width:510px}
+.vfCols:before{position:absolute;bottom:22px;left:0;right:0;border-top:1px solid #bdcbe0;content:""}
+.vfCols>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;min-width:0}
+.vfPillar{display:flex;flex-direction:column-reverse;width:min(78%,75px);position:relative}
+.vfPillar i{display:block}
+.vfParts{margin-bottom:26px}
+.vfBreak{position:absolute;top:calc(100% + 24px);display:flex;gap:3px;white-space:nowrap;align-items:center;font-size:12px;font-weight:670}
+.vfBreak>span{color:var(--tone)}
+.vfBreak i{color:#60708b;font-style:normal}
+.vfPillar i:last-child{border-radius:4px 4px 0 0}
+.vfPillar b,.vfCols>div>span{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);font-size:12px;font-weight:680;white-space:nowrap}
+.vfCols>div>span{bottom:auto;top:calc(100% + 6px);font-weight:550;color:var(--vf-dim)}
+.vfLayers>div,.vfLayers>div div{border-radius:8px;padding:9px 12px;border:1px solid var(--vf-rule);background:color-mix(in srgb,var(--tone) 5%,white);font-size:12px;color:#425675}
+.vfLayers>div div{margin-top:7px}
+.vfLayers b{color:var(--tone);font-size:13px;margin-right:6px}
+.vfLayers .vfActive{outline:2px solid var(--tone);outline-offset:-1px}
+
+.vfGraph{max-width:505px;margin-inline:auto;min-width:0}
+.vfTwin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vfTwin .vfGraph{width:100%}
+.vfGraphLeft{min-width:0}
+.vfGraph .vfKeys,.vfCols+.vfKeys{justify-content:center}
+.vfGraph .vfKeys{margin-top:5px}
+.vfLive{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(176px,1fr);gap:20px;align-items:center;max-width:none}
+.vfPlot{font-size:11.5px;font-weight:555;color:var(--vf-dim);line-height:1.26}
+.vfAxisY,.vfAxisX{font-size:12px;color:#425675;font-weight:600}
+.vfAxisX{text-align:center}
+.vfCanvas{position:relative;margin:14px 18px 35px 39px;height:clamp(120px,24cqi,158px);border:1px solid #e7ecf6;border-left-color:#95a6c2;border-bottom-color:#95a6c2}
+.vfCanvas>svg,.vfMarkers{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.vfTick,.vfGuide,.vfPoint,.vfShade{display:block;position:absolute;pointer-events:none}
+.vfShade{top:0;bottom:0;background:color-mix(in srgb,var(--tone) 8%,transparent)}
+.vfX,.vfGuide.vx{top:0;bottom:0;border-left:1px solid #ebeff7}
+.vfY,.vfGuide.vy{left:0;right:0;border-top:1px solid #e3e9f4}
+.vfTick.vfZero{border-color:#90a2be}
+.vfGuide{--tone:var(--vf-slate);border-color:var(--tone)!important;border-style:dashed!important;border-width:0!important;opacity:.78}
+.vfGuide.vx{border-left-width:1.5px!important}
+.vfGuide.vy{border-top-width:1.5px!important}
+.vfTick span{position:absolute;white-space:nowrap;line-height:1.15}
+.vfX span{left:0;top:calc(100% + 11px);transform:translateX(-50%)}
+.vfY span{right:calc(100% + 7px);top:0;transform:translateY(-50%)}
+.vfPoint{width:9px;height:9px;background:var(--tone);border:1.4px solid white;box-shadow:0 0 0 .6px var(--tone);border-radius:50%;transform:translate(-50%,-50%)}
+.vfPoint.square{border-radius:1px}
+.vfPoint.vfFocus{width:11px;height:11px;border-width:2px;box-shadow:0 0 0 1px var(--tone)}
+.vfGuide.vfCursor{opacity:.95;border-style:solid!important}
+.vfTry{border-radius:9px;background:var(--vf-bg);padding:11px 13px 10px;display:grid;row-gap:5px}
+.vfTry .vfRow{line-height:1.4;gap:3px 8px;align-items:baseline}
+.vfNow{color:var(--deep);font-size:14px;white-space:nowrap}
+.vfTry input{width:100%;min-width:0;height:28px;display:block;margin:0;cursor:ew-resize;accent-color:var(--vf-blue);touch-action:pan-y}
+.vfTry output{font-size:13px;font-weight:640;gap:4px 14px}
+.vfTry output b{color:var(--tone);font-weight:680}
+.vfReset{font-size:12px;min-height:26px;color:var(--deep);font-weight:580;text-decoration:underline;text-underline-offset:3px}
+@container figure (max-width:499px){
+ .vfLong .vfBand{grid-template-columns:1fr auto;gap:4px 7px;padding-block:5px}
+ .vfLong .vfBand .vfRail{grid-row:2;grid-column:1/-1;height:9px}
+ .vfLong .vfBand .vfRail em{display:none}
+ .vfTwin{grid-template-columns:1fr}
+ .vfFork{grid-template-columns:1fr}
+ .vfFork>b{text-align:left}
+ .vfBranches:before{display:none}
+ .vfBranches>div:before,.vfBranches>div:first-child:before,.vfBranches>div:last-child:before{width:7%;left:5%;top:0;height:100%;border-radius:0;border-top:none}
+ .vfBranches>div:last-child:before{height:50%;border-radius:0 0 0 8px}
+ .vfBranches>div:first-child{margin-top:0}
+ .vfBranches>div:first-child:after{box-shadow:-6px 0 0 -3px var(--tone),-10px 0 0 -3px var(--tone)}
+ .vfBranches>div:after{left:12%}
+ .vfBranches>div{padding-left:calc(12% + 15px);background:linear-gradient(to right,#bbc9e0,#bbc9e0) 5.5% 50% / 7% 2px no-repeat}
+ .vfBranches>div:last-child{background:none}
+ .vfLive{grid-template-columns:1fr;gap:11px}
+ .vfTry{padding:9px 11px;row-gap:3px}
+ .vfTall{display:flex;flex-direction:column;gap:0}
+ .vfTall li{display:grid;grid-template-columns:30% 20px 1fr;grid-template-rows:auto auto;align-items:center;text-align:left;padding-block:0;min-height:32px}
+ .vfTall i{height:100%;grid-row:1/3;grid-column:2}
+ .vfTall li i:before,.vfTall li:first-child i:before,.vfTall li:last-child i:before{inset:0 auto;border-left:2px solid #c6d3e6;border-top:none}
+ .vfTall li:first-child i:before{top:50%}
+ .vfTall li:last-child i:before{bottom:50%}
+ .vfTall li span{grid-row:1/3;text-align:right;align-self:center}
+ .vfTall li b{grid-column:3;grid-row:1/3;padding:4px 6px}
+ .vfTall li b:has(+small){grid-row:1/2;padding-bottom:0}
+ .vfTall li small{grid-column:3;margin-top:1px;padding:0 6px 6px}
+ .vfFlow{flex-direction:column;gap:22px}
+ .vfFlow li{flex-direction:row;align-items:center;justify-content:space-between;gap:8px;border-left:3px solid var(--tone);border-bottom:none;padding:7px 10px}
+ .vfFlow b{text-align:right;margin:0}
+ .vfFlow li+li:before{content:"↓";left:calc(50% - 15px);top:-11px;font-size:16px}
+ .vfBand{grid-template-columns:35% minmax(0,1fr) 25%;gap:7px;font-size:12px}
+ .vfBand b{font-size:12.5px}
+ .vfLayers>div,.vfLayers>div div{padding:7px 9px}
+}
+@container figure (max-width:335px){
+ .vfParts{margin-bottom:43px}
+ .vfBreak{flex-direction:column;gap:1px}
+ .vfBreak i{display:none}
+ .vfBreak>span+ i + span:before{content:"+ "}
+ .vf figcaption{gap:5px}
+ .vf figcaption strong{font-size:14px}
+ .vfNote{font-size:12.5px}
+ .vfKeys{gap:4px 10px}
+ .vfTime li>span,.vfTime small{font-size:11.5px}
+ .vfTime b,.vfBranches b,.vfFlow b{font-size:12.5px}
+ .vfGrid th,.vfGrid td{font-size:11.5px;padding:6px 3px}
+ .vfGrid{table-layout:auto}
+ .vfCols{gap:4px;padding-inline:0}
+ .vfCols>div>span,.vfPillar b,.vfPillar i{font-size:11px}
+ .vfBand{grid-template-columns:1fr auto;gap:4px 7px;padding-block:5px}
+ .vfBand .vfRail{grid-row:2;grid-column:1/-1;height:9px}
+ .vfBand .vfRail em{display:none}
+ .vfSum{padding-top:8px}
+ .vfCanvas{margin-inline:33px 16px}
+ .vfPlot{font-size:11px}
+}
+@container figure (max-width:255px){
+ .vfFlow li{display:block}
+ .vfFlow b{text-align:left;margin-top:3px}
+}
+@media(max-width:550px){
+ .vf{padding:13px 12px;border-radius:10px;margin:12px -4px 14px}
+}
+@media print{
+ .vf{break-inside:avoid}
+ .vfTry input,.vfReset{display:none}
+}
+@media(forced-colors:active){
+ .vf :is(.vfTrack,.vfRail,.vfPillar,.vfPoint,.vfKey i,.vfBlocks i,.vfCanvas>svg,.vfTime i){forced-color-adjust:none}
+}
+
 </style>
 </head>
 <body>
@@ -1549,6 +1745,685 @@ function calcFormula(g){
   calcFitSoon();
 }
 
+// Explanations use stable question IDs, independent of answer order and saved progress.
+const theoryVisual=(()=>{
+  const B='blue',G='mint',R='rose',A='gold',N='slate',P='plum';
+  const swatch=c=>'var(--vf-'+(c||B)+')';
+  const ink=c=>'style="--tone:'+swatch(c)+'"';
+  const wrap=(cls,content)=>'<div class="vf'+cls+'">'+content+'</div>';
+  const type=(x)=>esc(x).replaceAll('|','<wbr>').replace(/(\d) (?=\d{3}(?:\D|$)|Ft\b)/g,'$1\u00a0').replace(/e\^\(([0-9,]+)\)/g,'e<sup>$1</sup>');
+  const round=(n,d=2)=>{const value=Number(n.toFixed(d));return value===0?0:value};
+  const fmt=(n,d=2)=>round(n,d).toLocaleString('hu-HU',{maximumFractionDigits:d}).replace('-','−');
+  const sign=(n,d=2)=>(round(n,d)>0?'+':'')+fmt(n,d);
+  const pct=(v)=>fmt(v)+'%';
+  const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+  const sample=(a,b,f,n=60)=>seq(n+1,i=>{const x=a+(b-a)*i/n;return [x,f(x)]});
+  const chip=(name,c,kind='')=>'<span class="vfKey '+kind+'" '+ink(c)+'><i aria-hidden="true"></i>'+type(name)+'</span>';
+  const legend=keys=>wrap('Keys',keys.map(k=>chip(...k)).join(''));
+  const fig=(title,body,note,eg=false)=>'<figcaption><strong>'+type(title)+'</strong>'+(eg?'<span class="vfTag">Szemléltető példa</span>':'')+'</figcaption>'+body+(note?wrap('Note',type(note)):'');
+  const ex=(title,body,note)=>fig(title,body,note,true);
+
+  // Numbered time points. Dates and amounts stay paired on narrow screens.
+  function time(items,cls=''){
+    const wide=items.length>4||items.some(s=>s.slice(0,2).some(x=>String(x).length>10)||items.length>3&&(String(s[3]||'').length>10||String(s[0]).length>7||String(s[1]).length>7));
+    return '<ol style="--places:'+items.length+'" class="vfTime '+(wide?'vfTall ':'')+cls+'">'+items.map(([t,v,c,sub])=>
+      '<li '+ink(c)+'><span>'+type(t)+'</span><i aria-hidden="true"></i><b>'+type(v)+'</b>'+(sub?'<small>'+type(sub)+'</small>':'')+'</li>').join('')+'</ol>';
+  }
+  function flow(items){
+    return '<ol class="vfFlow">'+items.map(([a,b,c])=>'<li '+ink(c)+'><span>'+type(a)+'</span><b>'+type(b)+'</b></li>').join('')+'</ol>';
+  }
+  function fork(root,branches){
+    return wrap('Fork','<b>'+type(root)+'</b>'+wrap('Branches',branches.map(([a,b,c])=>'<div '+ink(c)+'><span>'+type(a)+'</span><b>'+type(b)+'</b></div>').join('')));
+  }
+  function grid(labels,items,col=-1){
+    const tr=(row,th)=>'<tr>'+row.map((v,i)=>{
+      const tag=th||!i?'th':'td';
+      return '<'+tag+(i===col?' class="vfSelected"':'')+(th?' scope="col"':!i?' scope="row"':'')+'>'+type(v)+'</'+tag+'>';
+    }).join('')+'</tr>';
+    return '<table class="vfGrid"><thead>'+tr(labels,true)+'</thead><tbody>'+items.map(r=>tr(r,false)).join('')+'</tbody></table>';
+  }
+  // Aligned proportional segments. Tiny slices get a separate text label.
+  function stacks(rows,limit=0){
+    const sums=rows.map(r=>r[1].reduce((s,k)=>s+k[0],0));
+    const max=Math.max(limit,...sums);
+    return wrap('Stacks',rows.map(([name,parts,total],i)=>wrap('Stack',
+      wrap('Row','<span>'+type(name)+'</span><b>'+type(total||'')+'</b>')+
+      '<div class="vfTrack" aria-hidden="true">'+parts.map(([x,lab,c])=>'<i style="width:'+100*x/max+'%;background:'+swatch(c)+'"></i>').join('')+'</div>'+
+      (parts.some(p=>p[1])?legend(parts.filter(p=>p[1]).map(([,s,c])=>[s,c])):''))).join(''));
+  }
+  function bands(rows,scale){
+    const num=rows.map(r=>r[1]),min=Math.min(0,...num),max=Math.max(0,scale||0,...num);
+    return multiBars(rows.map(([label,n,c,tag])=>[label,0,n,c||B,tag??fmt(n)]),min,max);
+  }
+  function bridge(items,last,unit='',tone=G){
+    let v=0;
+    const offsets=items.map(([name,n,c,tag],i)=>{
+      const old=v;v=round(v+n,8);
+      return [name,old,v,c||(i===0?B:n<0?R:G),tag??((i?sign(n):fmt(n))+unit)];
+    });
+    const limits=[0,...offsets.map(t=>t[2])];
+    return multiBars([...offsets,[last,0,v,v<0?R:tone,sign(v)+unit,true]],Math.min(...limits),Math.max(...limits),true);
+  }
+  function multiBars(rows,min,max,steps=false){
+    const pos=v=>100*(v-min)/(max-min||1);
+    const wide=rows.some(r=>String(r[4]).length>12);
+    return '<div class="vfBands'+(steps?' vfSteps':'')+(wide?' vfLong':'')+'">'+rows.map(([k,a,b,c,lab,last],i)=>
+      '<div class="vfBand'+(last?' vfSum':'')+'" '+ink(c)+'><span>'+type(k)+'</span>'+
+      '<div class="vfRail" style="--zero:'+pos(0)+'%" aria-hidden="true">'+
+      '<i style="left:'+pos(Math.min(a,b))+'%;width:'+Math.abs(pos(a)-pos(b))+'%"></i>'+
+      (steps&&i<rows.length-2?'<em style="left:'+pos(b)+'%"></em>':'')+'</div><b>'+type(lab)+'</b></div>').join('')+'</div>';
+  }
+  // Common-scale stacked columns, each total and split are readable without colour.
+  function cols(rows,keys=[]){
+    const sums=rows.map(r=>r[1].reduce((a,b)=>a+b,0));
+    const max=Math.max(...sums);
+    const split=keys.length>1;
+    return '<div class="vfCols'+(split?' vfParts':'')+'">'+rows.map(([label,vals,tag,c],i)=>
+      '<div><div class="vfPillar" style="height:'+sums[i]/max*78+'%"><b>'+type(tag??fmt(sums[i]))+'</b>'+
+      vals.map((v,k)=>'<i style="height:'+(v/(sums[i]||1)*100)+'%;background:'+swatch(c||keys[k]?.[1])+'"></i>').join('')+'</div><span>'+type(label)+'</span>'+
+      (split?'<div class="vfBreak">'+vals.map((v,k)=>'<span '+ink(keys[k][1])+'><span class="sr">'+type(keys[k][0])+' </span>'+fmt(v)+'</span>').join('<i aria-hidden="true">+</i>')+'</div>':'')+'</div>').join('')+'</div>'+
+      (keys.length?legend(keys):'');
+  }
+  function blocks(rows){
+    return wrap('Blocks',rows.map(([label,count,total,c])=>wrap('Block',wrap('Row','<span>'+type(label)+'</span><b>'+type(total)+'</b>')+
+      '<div aria-hidden="true" '+ink(c)+'>'+seq(count,()=>'<i></i>').join('')+'</div>')).join(''));
+  }
+  function layers(idx){
+    const names=['Erős','Félerős','Gyenge'],words=['Belső információk is','Minden nyilvános információ','Korábbi piaci adatok'];
+    return wrap('Layers',names.reduceRight((s,n,i)=>'<div '+ink([P,B,G][i])+(i===idx?' class="vfActive"':'')+'><b>'+n+'</b> '+words[i]+s+'</div>',''));
+  }
+
+  // Continuous lines use SVG coordinates. All text is HTML, so it remains
+  // legible under browser zoom and on narrow review cards.
+  const interactive=new Map();
+  const pc=v=>round(v*100,5)+'%';
+  function plot({x,y,lines=[],dots=[],rules=[],alt,live,shade}){
+    const [xa,xb,xt,xn]=x,[ya,yb,yt,yn]=y;
+    const X=n=>(n-xa)/(xb-xa),Y=n=>(yb-n)/(yb-ya);
+    const coords=(a,b)=>'left:'+pc(X(a))+';top:'+pc(Y(b));
+    const pin=([a,b,c=B,shape=''])=>'<i class="vfPoint '+shape+'" style="'+coords(a,b)+';--tone:'+swatch(c)+'"></i>';
+    const edge=(t,f)=>Array.isArray(t)?t:[t,f(t)];
+    const axis=(ticks,xf,attr,cls)=>ticks.map(t=>{
+      const [v,s]=edge(t,fmt);
+      return '<span class="vfTick '+cls+(v===0?' vfZero':'')+'" style="'+attr+':'+pc(xf(v))+'"><span>'+type(s)+'</span></span>';
+    }).join('');
+    const mark=([axis,v,c])=>'<i class="vfGuide '+(axis==='x'?'vx':'vy')+'" style="--tone:'+swatch(c||N)+';'+(axis==='x'?'left:'+pc(X(v)):'top:'+pc(Y(v)))+'"></i>';
+    const paths=lines.map(([,c,pts,dash])=>'<polyline points="'+pts.map(([a,b])=>round(1000*X(a),3)+','+round(500*Y(b),3)).join(' ')+'" fill="none" stroke="'+swatch(c)+'" stroke-width="2.6" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"'+(dash?' stroke-dasharray="6 5"':'')+'/>').join('');
+    const key=lines.filter(l=>l[0]).map(([lab,c,,dash])=>[lab,c,dash?'dashed':'solid']);
+    const bg=shade?'<div class="vfShade" style="left:'+pc(X(shade[0]))+';width:'+pc(X(shade[1])-X(shade[0]))+';--tone:'+swatch(shade[2])+'"></div>':'';
+    const drawing=bg+axis(xt,X,'left','vfX')+axis(yt,Y,'top','vfY')+rules.map(mark).join('')+
+      '<svg viewBox="0 0 1000 500" preserveAspectRatio="none" focusable="false" aria-hidden="true">'+paths+'</svg>'+dots.map(pin).join('');
+    let cursor='',control='';
+    if(live){
+      const [id,initial,step,f,unit='']=live;
+      const render=n=>{
+        const values=f(n);
+        const value=live[6]?live[6](n):fmt(n,4)+unit;
+        const cursor='<i class="vfGuide vx vfCursor" style="left:'+pc(X(n))+'"></i>'+values.filter(v=>v[0]!=null).map(([v,,c])=>pin([n,v,c,'vfFocus'])).join('');
+        const output=values.map(([,s,c])=>'<b '+ink(c)+'>'+type(s)+'</b>').join('');
+        return {value,cursor,output};
+      };
+      interactive.set(id,{initial,render});
+      const init=render(initial);
+      cursor=wrap('Markers',init.cursor);
+      control='<div class="vfTry" data-vf="'+id+'"><div class="vfRow"><div><span>'+type(live[5]||xn)+'</span> <b class="vfNow">'+type(init.value)+'</b></div>'+
+        '<button type="button" class="vfReset" aria-label="Visszaállítás a kezdeti értékre">Visszaállítás</button></div>'+
+        '<input type="range" min="'+xa+'" max="'+xb+'" step="'+step+'" value="'+initial+'" aria-label="'+type(live[5]||xn)+'" aria-valuetext="'+type(init.value)+'">'+
+        '<output aria-live="polite" aria-atomic="true">'+init.output+'</output></div>';
+    }
+    const plotArea='<div class="vfPlot" role="img" aria-label="'+esc(alt)+'"><div aria-hidden="true">'+wrap('AxisY',type(yn))+
+      wrap('Canvas',drawing+cursor)+wrap('AxisX',type(xn))+'</div></div>';
+    return '<div class="vfGraph'+(live?' vfLive':'')+'">'+wrap('GraphLeft',plotArea+(key.length?legend(key):''))+control+'</div>';
+  }
+  function refresh(range,n){
+    const block=range.closest('.vfTry'),cfg=interactive.get(block.dataset.vf);
+    const {value,cursor,output}=cfg.render(n);
+    block.querySelector('.vfNow').textContent=value;
+    range.setAttribute('aria-valuetext',value);
+    block.querySelector('output').innerHTML=output;
+    block.closest('.vfGraph').querySelector('.vfMarkers').innerHTML=cursor;
+  }
+  document.addEventListener('input',e=>{
+    if(e.target.matches('.vfTry input[type=range]'))refresh(e.target,Number(e.target.value));
+  });
+  document.addEventListener('click',e=>{
+    const button=e.target.closest('.vfReset');if(!button)return;
+    const input=button.closest('.vfTry').querySelector('input');input.value=input.defaultValue;
+    refresh(input,Number(input.value));
+  });
+  function npvCurve(end,rate,id){
+    const cash=r=>end/(1+r/100)-100,irr=end-100;
+    return plot({x:[0,20,[0,5,10,15,20],'Diszkontráta (%)'],y:[-10,15,[-10,-5,0,5,10,15],'NPV (egység)'],
+      lines:[['NPV',B,sample(0,20,cash,80)]],rules:[['x',irr,G]],dots:[[irr,0,G]],
+      alt:'A 100 egységnyi kiadás és '+end+' egységnyi bevétel nettó jelenértéke '+irr+'%-nál nulla, ennél nagyobb hozam mellett negatív.',
+      live:[id,rate,.5,r=>[[cash(r),'NPV '+sign(cash(r)),cash(r)<-1e-8?R:G],[null,'IRR '+irr+'%',G]],'%','Diszkontráta']
+    });
+  }
+  function irrPair(){
+    const npv=r=>-100+230/(1+r/100)-132/(1+r/100)**2;
+    return plot({x:[5,25,[5,10,15,20,25],'Diszkontráta (%)'],y:[-.75,.3,[-.6,-.3,0,.3],'NPV (egység)'],
+      lines:[['−100, +230, −132',B,sample(5,25,npv,100)]],dots:[[10,0,G],[20,0,G]],rules:[['x',10,G],['x',20,G]],shade:[10,20,G],
+      alt:'A görbe 10 és 20 százaléknál metszi a nulla vonalát. Közöttük pozitív, a két szélen negatív az NPV.',
+      live:['02e07',10,.5,r=>[[npv(r),'NPV '+sign(npv(r),3),npv(r)<-1e-8?R:G],[null,'IRR-ek 10% és 20%',B]],'%','Ráta']});
+  }
+
+
+  function payback(id){
+    const full=id==='02i07',t=full?4:3,C=full?40:30,cost=full?100:90;
+    const series=seq(t+1,i=>[i,C*(1-1.1**-i)/.1]),nominal=seq(t+1,i=>[i,C*i]);
+    return plot({x:[0,t,seq(t+1,i=>i),'Év vége'],y:full?[0,165,[0,50,100,150],'Összes bevétel eddig']:[0,98,[0,30,60,90],'Összes bevétel eddig'],
+      lines:[['Névértéken',B,nominal],['Mai értéken',G,series,true],['Kiadás '+cost,A,[[0,cost],[t,cost]],true]],
+      dots:[...nominal.slice(1).map(p=>[...p,B]),...series.slice(1).map(p=>[...p,G])],
+      alt:full?'Az induló 100-as kiadást a 3. év végén a 120 bevétel már fedezi, ennek 99,47-es jelenértéke még kevés. A 4. év végén már a diszkontált összeg is elég.':'A 90 kiadást a harmadik évig beérkező háromszor 30 fedezi, de a pénzek mai értéke csak 74,61.'});
+  }
+
+
+  function amort(principal,rate,n,kind){
+    const base=principal/n,ann=principal*rate/(1-(1+rate)**-n);
+    let bal=principal;
+    const rows=seq(n,i=>{
+      const coupon=bal*rate,pay=kind==='fixed'?base:kind==='level'?ann-coupon:i===n-1?principal:0;
+      bal-=pay;
+      return [(i+1)+'. év',[pay,coupon]];
+    });
+    return cols(rows,[['Tőketörlesztés',B],['Kamat',A]]);
+  }
+  function bond(r,c=6,t=3){
+    return seq(t,i=>(c+(i===t-1?100:0))/(1+r/100)**(i+1)).reduce((a,b)=>a+b,0);
+  }
+  function bondGraph(id,rate){
+    return plot({x:[0,14,[0,3,6,9,12,14],'Piaci hozam (%)'],y:[75,120,[80,90,100,110,120],'Árfolyam (névérték = 100)'],
+      lines:[['Árfolyam',B,sample(0,14,bondRate=>bond(bondRate),84)],['Névérték',N,[[0,100],[14,100]],true]],
+      dots:[[6,100,G]],rules:[['x',6,G]],
+      alt:'A hároméves, évi 6 kuponú kötvény pontosan 6%-os hozamnál ér 100-at. Kisebb hozamnál drágább, nagyobbnál olcsóbb.',
+      live:[id,rate,.5,r=>[[bond(r),'Ár '+fmt(bond(r)),B],[null,r===6?'Névértéken':r>6?'Névérték alatt':'Névérték felett',G]],'%','Piaci hozam']});
+  }
+
+
+  function optionChart(id,kind,K,fee,initial){
+    const short=kind==='shortPut',call=kind==='call',adjust=short?fee:-fee;
+    const gross=s=>call?Math.max(s-K,0):short?Math.min(s-K,0):Math.max(K-s,0);
+    const net=s=>gross(s)+adjust,zero=K+(call?fee:-fee);
+    const a=K-16,b=K+16,pts=f=>[a,K,b].map(n=>[n,f(n)]);
+    return plot({x:[a,b,short?[64,70,76,80,88,96]:[a,K-8,K,K+8,b],'Lejárati ár, S'],y:short?[-18,7,[-16,-12,-8,-4,0,4],'Kiírói eredmény']:[-10,18,[-8,0,8,16],'Egységenkénti összeg'],
+      lines:[[short?'Kiírói kifizetés':'Kifizetés',B,pts(gross),true],['Díj utáni eredmény',G,pts(net)]],
+      rules:[['x',K,N]],dots:[[K,0,B],[zero,0,G]],shade:call?[K,zero,A]:[zero,K,A],
+      alt:'A töréspont '+K+', a díj utáni eredmény '+zero+'-nál nulla. A kezdetben kijelölt pontban a kifizetés '+fmt(gross(initial))+', az eredmény '+sign(net(initial))+'.',
+      live:[id,initial,1,s=>[[gross(s),'Kifizetés '+sign(gross(s)),B],[net(s),'Eredmény '+sign(net(s)),G],
+        [null,s===K?'A jog értéke nulla':(call?s>K:s<K)?(short?'A vevő lehívja':'Érdemes lehívni'):'Nincs lehívás',N]],'','Lejárati ár']
+    });
+  }
+  function hedgeGraph(id,put){
+    const K=put?100:400,from=K-40,to=K+40;
+    const protectedValue=s=>put?Math.max(s,K):Math.min(s,K);
+    return plot({x:[from,to,[from,K-20,K,K+20,to],put?'Részvényár lejáratkor':'Dollárárfolyam (Ft/USD)'],
+      y:[from-5,to+5,[from,K-20,K,K+20,to],put?'Eladási ár a díj előtt':'Beszerzési ár a díj előtt (Ft/USD)'],
+      lines:[['Fedezet nélkül',N,[[from,from],[to,to]],true],[put?'Részvény + put':'Dollárvétel callal',B,[from,K,to].map(s=>[s,protectedValue(s)])]],
+      rules:[['x',K,N]],alt:put?'A vételi árfolyamtól függetlenül a 100-as put védelmével legalább 100-ért adható el a részvény, a magasabb piaci árat is ki lehet használni.':'400-as kötési árnál az importőr a 400-nál olcsóbb dollárt a piacon veszi meg, efölött 400-ért vehet az opcióval. A díj külön költség.',
+      live:[id,put?80:420,1,s=>[[protectedValue(s),(put?'Eladási ár ':'Vételi ár ')+protectedValue(s)+(put?'':' Ft'),B],[null,s===K?'Az árak azonosak':(put?s<K:s>K)?'Opció lehívása':put?'Piaci eladás':'Piaci vétel',G]],put?'':' Ft','Piaci ár']
+    });
+  }
+
+
+  function crossProjects(id){
+    const a=r=>121/(1+r/100)-100,b=r=>66/(1+r/100)-50;
+    return plot({x:[0,20,[0,5,10,15,20],'Tőkeköltség (%)'],y:[0,23,[0,5,10,15,20],'NPV (millió Ft)'],
+      lines:[['A projekt',B,sample(0,20,a)],['B projekt',G,sample(0,20,b),true]],
+      dots:[[10,10,N]],rules:[['x',10,N],['y',10,N]],alt:'10%-os keresztrátánál a két NPV 10 millió. Kisebb rátánál A, nagyobbnál B teremt több értéket.',
+      live:id?[id,9,.5,r=>[[a(r),'A · '+fmt(a(r))+' M Ft',B],[b(r),'B · '+fmt(b(r))+' M Ft',G],[null,r===10?'Azonos NPV':r<10?'A előnyösebb':'B előnyösebb',N]],'%','Tőkeköltség']:undefined
+    });
+  }
+
+
+  function frontier(tangent=false){
+    // σ² = 12² + 4(μ − 8.5)², for percentage-point coordinates.
+    const sigma=r=>Math.sqrt(144+4*(r-8.5)**2);
+    const high=sample(8.5,20,r=>sigma(r),80).map(([v,u])=>[u,v]);
+    const low=sample(1,8.5,r=>sigma(r),60).map(([v,u])=>[u,v]);
+    const lines=[['Hatékony ág',B,high]];
+    if(tangent)lines.push(['Érintő',G,[[0,4],[28,21.5]],true]);
+    else lines.push(['Alsó ág',N,low,true]);
+    return plot({x:[0,28,[0,8,12,16,20,24,28],'Szórás (%)'],y:[0,23,[0,4,8,12,16,20],'Várható hozam (%)'],lines,
+      dots:tangent?[[0,4,G],[20,16.5,G]]:[[15,4,R],[15,13,B]],rules:tangent?[['x',20,N]]:[['x',15,N]],
+      alt:tangent?'A 4%-os kockázatmentes pontból húzott egyenes 20%-os szórásnál és 16,5%-os hozamnál érinti a kockázatos portfóliók határát.':'Azonos 15%-os szórással a felső ágon 13%, az alsón 4% a várható hozam. A felső pont a kedvezőbb.'});
+  }
+  function riskMix(){
+    const v=rho=>Math.sqrt(125+100*rho);
+    return plot({x:[-1,1,[-1,-.5,0,.5,1],'Korreláció (ρ)'],y:[4,16,[5,10,15],'Portfólió szórása (%)'],
+      lines:[['Fele-fele arány',B,sample(-1,1,v,100)]],dots:[[.8,v(.8),N],[.2,v(.2),G]],
+      alt:'10 és 20 százalékos egyedi szórások mellett a korrelációt 0,8-ról 0,2-re csökkentve a szórás 14,32%-ról 12,04%-ra csökken.',
+      live:['08e06',.2,.1,rho=>[[v(rho),'Szórás '+pct(v(rho)),B],[null,'Várt hozam 10%',G]],'','Korreláció']
+    });
+  }
+  function riskCancel(){
+    const risk=x=>Math.abs(10-10*x);
+    return plot({x:[0,3,[[0,'0%'],[1,'⅓'],[2,'⅔'],[3,'100%']],'B részvény súlya'],y:[0,21,[0,5,10,15,20],'Portfólió szórása (%)'],
+      lines:[['ρ = −1',B,[[0,10],[1,0],[3,20]]]],dots:[[1,0,G]],rules:[['x',1,G]],
+      alt:'Egyharmad B és kétharmad A részvény mellett a portfólió szórása nulla. B kisebb vagy nagyobb súlya esetén a szórás pozitív.',
+      live:['08e07',1,.05,v=>[[risk(v),'Szórás '+pct(risk(v)),G],[null,'A súlya '+pct(100*(3-v)/3),B]],'','B súlya',n=>pct(100*n/3)]
+    });
+  }
+
+
+  function sml(id,rf,premium,beta){
+    const negative=beta<0,lo=negative?-1:0,hi=negative?1.5:2;
+    const required=v=>rf+v*premium;
+    return plot({x:[lo,hi,negative?[-1,-.5,0,.5,1,1.5]:[0,.5,1,1.5,2],'Béta (β)'],
+      y:negative?[-2,16,[0,2,5,8,11,14],'Elvárt hozam (%)']:[0,17,[0,3,6,9,12,15],'Elvárt hozam (%)'],
+      lines:[['SML',B,[[lo,required(lo)],[hi,required(hi)]]],['Biztos hozam',N,[[lo,rf],[hi,rf]],true]],
+      dots:[[0,rf,N],[1,rf+premium,B]],rules:[['x',1,N]],
+      alt:'A biztos hozam '+pct(rf)+', a piaci prémium '+premium+' százalékpont. A '+fmt(beta)+' értékű bétához '+pct(required(beta))+' elvárt hozam tartozik.',
+      live:id?[id,beta,.1,b=>[[required(b),'Elvárt hozam '+pct(required(b)),G],[null,'Prémium '+sign(b*premium)+' százalékpont',B]],'','Béta']:undefined
+    });
+  }
+  function shiftSml(id){
+    const fixedMarket=id==='09e05',base=b=>3+(fixedMarket?6:5)*b,after=b=>fixedMarket?4+5*b:3+6*b;
+    return plot({x:[0,2,[0,.5,1,1.5,2],'Béta (β)'],y:[2,16,[3,6,9,12,15],'Elvárt hozam (%)'],
+      lines:[['Korábbi SML',N,[[0,base(0)],[2,base(2)]],true],['Új SML',B,[[0,after(0)],[2,after(2)]]]],
+      dots:fixedMarket?[[1,9,G]]:[[0,3,G]],rules:fixedMarket?[['x',1,N]]:[],
+      alt:fixedMarket?'A piaci pont változatlan. Az 1,5-ös béta hozama 12%-ról 11,5%-ra csökken.':'Az SML a 3%-os biztos hozam körül meredekebbé válik. 1,4-es bétánál 10%-ról 11,4%-ra nő az elvárt hozam.',
+      live:[id,fixedMarket?1.5:1.4,.1,b=>[[base(b),'Régi '+pct(base(b)),N],[after(b),'Új '+pct(after(b)),B],
+        [null,'Változás '+sign(after(b)-base(b))+' százalékpont',after(b)<base(b)?R:G]],'','Béta']
+    });
+  }
+  function alphaChart(above){
+    const rate=above?13:8,c=above?G:R;
+    return plot({x:[0,2,[[0,'0'],[1,'Adott β']],'Béta (sematikus)'],y:[4,18,[5,8,11,13,16],'Várható hozam (%)'],
+      lines:[['SML',B,[[0,6],[2,16]]],['Eltérés',c,[[1,11],[1,rate]],true]],
+      dots:[[1,11,B],[1,rate,c,'square']],rules:[['y',rate,c],['y',11,B]],
+      alt:'A papír azonos bétájánál a modell 11%-os hozamot ír elő, az elemző '+rate+'%-ot vár. A becslés '+(above?'az SML fölé':'az SML alá')+' esik.'});
+  }
+  function smlVsCml(){
+    return wrap('Twin',plot({x:[0,2,[0,.5,1,1.5,2],'Béta (β)'],y:[0,17,[0,3,6,9,12,15],'Elvárt hozam (%)'],
+      lines:[['SML',B,[[0,3],[2,15]]]],dots:[[1,9,G,'square']],rules:[['y',9,N],['x',1,N]],
+      alt:'A részvény bétája 1, várható hozama 9%, így rajta van az értékpapír-piaci egyenesen.'})+
+      plot({x:[0,30,[0,10,15,20,25,30],'Teljes szórás (%)'],y:[0,17,[0,3,6,9,12,15],'Várható hozam (%)'],
+      lines:[['CML',P,[[0,3],[30,15]]]],dots:[[25,9,G,'square'],[25,13,P]],rules:[['y',9,N],['x',25,N]],
+      alt:'A részvény teljes szórása 25%, a hozama változatlanul 9%. Ilyen teljes szóráshoz a tőkepiaci egyenes 13%-ot ad.'}));
+  }
+
+
+  function mmChart(id,variable){
+    const fixed=x=>12+6*x,cost=x=>6+x,equity=x=>12+(12-cost(x))*x;
+    const lines=[['Saját tőke fix hitelkamatnál',B,[[0,12],[2,24]]],['Eszközök',N,[[0,12],[2,12]],true]];
+    if(variable)lines.push(['Saját tőke dráguló hitelnél',G,sample(0,2,equity,80),true],['Dráguló hitel',A,[[0,6],[2,8]]]);
+    else lines.push(['Hitel',A,[[0,6],[2,6]]]);
+    return plot({x:[0,2,[0,.5,1,1.5,2],'Hitel / saját tőke (D/E)'],y:[4,26,[6,9,12,15,18,21,24],'Elvárt hozam (%)'],lines,
+      alt:variable?'12%-os eszközhozamnál és 2-es D/E aránynál 6%-os hitelköltség mellett 24%, 8%-os hitelköltségnél 20% az elvárt részvényhozam.':'Az eszközök hozama 12%, a hitelé 6%. A részvényesi hozamelvárás 0,5-ös D/E aránynál 15%, 1-nél 18%.',
+      live:id?[id,variable?1.5:.5,.1,x=>variable?[[fixed(x),'Fix kamatnál '+pct(fixed(x)),B],[equity(x),'Dráguló hitelnél '+pct(equity(x)),G],[cost(x),'Új hitelköltség '+pct(cost(x)),A]]:
+        [[fixed(x),'Részvényhozam '+pct(fixed(x)),B],[null,'Többlet '+fmt(6*x)+' százalékpont',G]],'','D/E']:undefined
+    });
+  }
+  function epsChart(id){
+    return plot({x:[0,20,[0,5,10,15,20],'Üzemi eredmény (EBIT)'],y:[-.13,.33,[-.1,0,.1,.2,.3],'EPS (egység/részvény)'],
+      lines:[['100 részvény, hitel nélkül',N,[[0,0],[20,.2]],true],['50 részvény, 5 kamat',B,[[0,-.1],[20,.3]]]],
+      dots:[[10,.1,G]],rules:[['x',10,G]],alt:'10-es üzemi eredménynél mindkét EPS 0,1. Hitel mellett az egy részvényre jutó nyereség érzékenyebben változik az üzemi eredménnyel.',
+      live:id?[id,15,1,x=>[[x/100,'Hitel nélkül '+fmt(x/100),N],[(x-5)/50,'Hitellel '+fmt((x-5)/50),B]],'','EBIT']:undefined
+    });
+  }
+
+  const cards={
+'01i03':()=>fig('Közös beruházás, eltérő fogyasztás',fork('Pozitív NPV-jű projekt',[['Aki ma költene','Hitelt vehet fel',B],['Aki később költene','Megtakaríthat',G]]),'A két tulajdonos ugyanazt a döntést támogathatja. A fogyasztás időpontját külön alakítják.'),
+    '01i06':()=>ex('Mi kamatozik a következő évben?',plot({
+      x:[0,8,[0,2,4,6,8],'Eltelt évek'],y:[100,220,[100,140,180,220],'Egyenleg 100 egységből'],
+      lines:[['Kamatos kamat',B,seq(9,t=>[t,100*1.1**t])],['Csak a tőke kamatozik',N,[[0,100],[8,180]],true]],
+      alt:'Évi 10%-nál az újra befektetett kamat miatt az egyenleg nyolc év alatt 214,36-ra nő. Egyszerű kamattal 180 lenne.',
+      live:['01i06',4,1,t=>[[100*1.1**t,'Kamatosan '+fmt(100*1.1**t),B],[null,'Egyszerűen '+fmt(100+10*t),N],[null,'Különbség '+fmt(100*1.1**t-100-10*t),G]],' év','Időtáv']
+    }),'Évi 10% mellett az első év végén még egyezik a két összeg. A második évtől a korábbi kamatok is hoznak pénzt.'),
+    '01i07':()=>ex('Egy évvel visszafelé',time([['Ma','0,91 Ft',B,'mai érték'],['1 év múlva','1 Ft',G,'kifizetés']]),'10%-os hozamnál 1 ÷ 1,10 ≈ 0,91. Ez a szorzó minden egy év múlva járó forintra érvényes.'),
+    '01i08':()=>ex('Mennyit ér ma ugyanaz a 100 Ft?',cols([1,2,3,4,5].map(t=>[t+'. év',[100/1.1**t],fmt(100/1.1**t,1)])),'A kifizetés éve változik, az éves kamat végig 10%. Az ötödik évben érkező 100 Ft-hoz ma elég 62,09 Ft-ot félretenni.'),
+    '01i09':()=>ex('Mi marad a kiadás fedezése után?',stacks([['Bevételek mai értéke',[[100,'Kezdő kiadás 100',N],[20,'NPV +20',G]],'PV = 120']]),'A teljes sáv a beérkező pénzek mai értéke. Csak a kiadáson felüli rész növeli a vagyont.'),
+    '01i10':()=>ex('Két dátum, egy közös értéknap',time([['Ma','+10',G,'−100 + 110'],['1. év','−110',R,'ma −100'],['2. év','+133,10',B,'ma +110']]),'10%-nál a kiadást egyszer, a bevételt kétszer osztod 1,10-zel. Az előjelek mindvégig megmaradnak.'),
+    '01i11':()=>ex('Ahol a nettó jelenérték nulla',npvCurve(110,10,'01i11'),'Ma 100-at adsz ki, egy év múlva 110-et kapsz. A görbe 10%-nál metszi a nulla vonalát, ez a projekt IRR-je.'),
+    '01i12':()=>ex('Két ráta, azonos végösszeg',fork('Ma 100 Ft',[['Éves effektív ráta 10%','100 × 1,10 = 110 Ft',B],['Folytonos ráta ≈ 9,531%','100 × e^(0,09531) ≈ 110 Ft',G]]),'A folytonos ráta a növekedési tényező természetes logaritmusa. Mindkét ág egy évet mutat.'),
+    '01e01':()=>fig('Merre megy a pénz a kötvény kibocsátásakor?',flow([['Befektető','Kötvényt vesz',N],['Pékség','Pénzt kap',G],['Gépgyártó','Eladja a kemencét',B]]),'Az első nyíl mutatja a forrás bevonását. A második már a pénz felhasználása.'),
+    '01e04':()=>fig('Melyik hozamot adod fel?',bands([['Bankhitel',6,N,'6%'],['Projekt',9,B,'9%'],['Hasonló kockázat',11,G,'11%']]),'A projekt 2 százalékponttal marad el a vele összevethető befektetéstől. A banki kamat a hitel árát mutatja.'),
+    '01e05':()=>ex('Évi 10% egyre nagyobb összegre',time([['Indulás','100 Ft',N],['1. év vége','110 Ft',B,'+10 Ft'],['2. év vége','121 Ft',G,'+11 Ft']]),'A második évben az első 10 Ft kamatra is kapsz 1 Ft-ot. Ezért lesz az éves kamat 11 Ft.'),
+    '01e06':()=>fig('Az 50 000 Ft mai megfelelője',stacks([['Egy év múlva 50 000 Ft',[[46000,'Ma 46 000 Ft',B],[4000,'Különbség 4 000 Ft',N]],'100%']]),'A 0,92-es szorzóval a teljes sáv 92%-át tartod meg. A maradék 8% a jövőbeli összeghez mért különbség.'),
+    '01e07':()=>ex('Mennyit ér ma a későbbi 100 000 Ft?',plot({
+      x:[0,20,[0,5,10,15,20],'Éves hozam (%)'],y:[35,105,[40,60,80,100],'Mai érték (ezer Ft)'],
+      lines:[['1 év múlva',B,sample(0,20,r=>100/(1+r/100))],['5 év múlva',G,sample(0,20,r=>100/(1+r/100)**5),true]],
+      alt:'5%-ról 10%-ra növelve a hozamot az egyéves jelenérték 4,55%-kal, az ötéves 20,75%-kal esik.',
+      live:['01e07',10,.5,r=>[1,5].map((t,i)=>[100/(1+r/100)**t,t+' év · '+fmt(100000/(1+r/100)**t,0)+' Ft',i?G:B]),'%','Éves hozam']
+    }),'Emeld a hozamot 5%-ról 10%-ra. Az egyéves pénz mai értéke kb. 4,55%-kal, az ötévesé 20,75%-kal csökken.'),
+    '01e08':()=>fig('A gép értéktöbblete ma',stacks([['Diszkontált bevételek',[[8,'A gép ára 8 millió',B],[1,'NPV +1 millió',G]],'9 millió Ft']]),'A 9 millióból nyolc fedezi a kiadást. A maradék egy az elvárt hozamon felüli érték.'),
+    '01e09':()=>fig('A kiadás lefelé viszi az értéket',bridge([['Bevételek PV-je',42],['Mai kiadás (C₀)',-30]],'NPV'),'A második sáv 42-től indul, és 30 egységgel balra lép. A mínuszjel már benne van a −30-ban.'),
+    '01e10':()=>fig('Az eladás időpontja dönti el, mi tartozik össze',time([['Ma','Jelenérték',N],['1. év vége','1. bérleti díj',B,'egy évet diszkontálsz'],['2. év vége','2. díj + eladási ár',G,'két évet diszkontálsz']]),'A második díjat még te kapod meg. Az aznapi eladási árral együtt egyetlen pénzáramként kezelheted.'),
+    '01e11':()=>ex('A 14%-os hozam már az IRR fölött van',npvCurve(112,14,'01e11'),'Egy lehetséges, 12%-os IRR-ű projekt ma 100-ba kerül, jövőre 112-t fizet. A görbén 14%-nál már a nulla alatt vagy. A feladatból az előjel határozható meg.'),
+    '01e12':()=>fig('Ugyanaz a másfélszeres végösszeg',plot({
+      x:[0,6,[0,1,2,3,4,5,6],'Évek'],y:[1,1.55,[[1,'1×'],[1.25,'1,25×'],[1.5,'1,5×']],'A kezdőösszeg többszöröse'],
+      lines:[['3 év · évi 14,47%',B,seq(4,t=>[t,1.5**(t/3)])],['6 év · évi 6,99%',G,seq(7,t=>[t,1.5**(t/6)]),true]],
+      dots:[[3,1.5,B],[6,1.5,G]],rules:[['y',1.5,N]],
+      alt:'A hároméves betét 14,47%-os, a hatéves 6,99%-os éves növekedéssel éri el az induló összeg másfélszeresét.'
+    }),'A cél mindkét betétnél 1,5-szeres összeg. A rövidebb pályán minden évben nagyobbat kell lépni.'),
+
+'02i01':()=>ex('Meddig érkezik azonos összeg?',grid(['Év vége','1.','2.','3.','4.','…'],[['3 éves sor','C','C','C','–','–'],['Örökjáradék','C','C','C','C','C…']],4),'Az első három évben egyezik a két sor. A negyedik évben már csak az örökjáradék fizet.'),
+    '02i02':()=>ex('Három év végi forint mai értéke',stacks([['Évi 10% mellett',[[1/1.1,'1. év 0,909',B],[1/1.1**2,'2. év 0,826',G],[1/1.1**3,'3. év 0,751',P]],'AF ≈ 2,487']]),'A sávok három külön egyforintos kifizetés mai értékei. A teljes hossz a kerekítés előtti diszkontfaktorok összege.'),
+    '02i03':()=>ex('Mit ad hozzá még egy év?',cols([1,2,3,4,5].map(t=>[t+'. év',[1/1.1**t],fmt(1/1.1**t,2)])),'10%-os kamat mellett minden új oszlop egy újabb diszkontfaktor. A teljes összeg nő, miközben az új oszlopok egyre kisebbek.'),
+    '02i04':()=>ex('Hová kerül a C/r?',time([['4. év vége','C/r',B,'itt értékelünk'],['5. év vége','C',G,'első pénz'],['6. év vége','C',G],['Később','C…',G]]),'A negyedik év végén még nincs kifizetés. A C/r az ezután induló összes pénz értéke ezen a napon.'),
+    '02i05':()=>ex('A növekvő összeg mai értéke csökkenhet',plot({
+      x:[1,6,[1,2,3,4,5,6],'Kifizetés éve'],y:[60,125,[60,80,100,120],'Pénzegység'],
+      lines:[['Kifizetés',B,seq(6,i=>[i+1,100*1.04**i])],['Mai érték',G,seq(6,i=>[i+1,100*1.04**i/1.1**(i+1)]),true]],
+      alt:'Ha az első kifizetés 100, a növekedés 4% és a hozam 10%, a kifizetések nőnek, a jelenértékük csökken.'
+    }),'Évi 4%-kal nő a kifizetés, de 10%-kal diszkontálsz. A jelenérték minden évben az előző 1,04/1,10-szerese. Ezért lehet véges a teljes összeg.'),
+    '02i07':()=>ex('Mikor éred el a 100-as kiadást?',payback('02i07'),'Évi 40 bevétellel a 3. év végén a névleges összeg 120. Évi 10%-kal diszkontálva csak 99,47 gyűlik össze. A két mérce más időpontban éri el a küszöböt.'),
+    '02i09':()=>ex('A záró kiadás újabb metszést okozhat',time([['Ma','−100',R,'beruházás'],['1. év','+230',G,'bevétel'],['2. év','−132',R,'lezárás']]),'Az előjel először negatívról pozitívra, majd ismét negatívra vált. Ennél a sornál 10% és 20% is IRR. Két előjelváltás önmagában még nem garantál két megoldást.'),
+    '02i10':()=>ex('A hitelfelvevő pénzáramai',time([['Ma','+100',G,'folyósítás'],['1 év múlva','−106',R,'visszafizetés']]),'Itt az IRR a 6%-os hitelköltség. Egy 8%-os kölcsönnél ugyanazért a 100-ért két egységgel többet kellene visszaadni.'),
+    '02i11':()=>ex('A nagyobb százalék és a nagyobb nyereség',bands([['A · IRR 30%',1.82,N,'NPV 1,82'],['B · IRR 20%',9.09,G,'NPV 9,09']]),'10%-os tőkeköltségnél az A projekt ma 10-be kerül és egy év múlva 13-at hoz. A B projekt ma 100-ba kerül és 120-at hoz. Elegendő tőkével B több vagyont teremt.'),
+    '02i12':()=>ex('Mi kerül az index számlálójába?',stacks([['Bevételek jelenértéke',[[100,'Befektetett tőke 100',B],[15,'Nettó többlet 15',G]],'115']]),'A kurzus szerinti PI = 15/100 = 0,15. Egy befektetett forintra 15 fillér nettó többlet jut.'),
+    '02e01':()=>fig('Az első pénztől egy évet lépj vissza',time([['Ma','PV',N],['1. év','–',N],['2. év','–',N],['3. év','C/r',B,'értéknap'],['4. év','C',G,'első pénz'],['5. év','C…',G]]),'A C/r már a harmadik év végén áll. Innen három osztás kell az éves kamattényezővel, így PV = (C/r)/(1+r)³.'),
+    '02e02':()=>fig('Hat fizetés, de csak öt jövőbeli részlet',time(seq(6,i=>[i?i+'. év':'Ma','C',i?B:G,i?'DF'+['','₁','₂','₃','₄','₅'][i]:'× 1'])),'A mai pénz szorzója 1. Az öt későbbi diszkontfaktor együtt adja az ötéves AF-et.'),
+    '02e03':()=>fig('A 60 ezer forint az első jövőbeli tag',time([['Ma','1 000',B,'mai érték'],['1. év','60',G],['2. év','61,2',G],['3. év','62,424',G]]),'Az összegek ezer Ft-ban szerepelnek. A sor 2%-kal nő tovább. Ma 60/(0,08 − 0,02) = 1 000 ezer Ft-ot ér.'),
+    '02e04':()=>ex('Ugyanaz a hitel, hosszabb futamidő',bands([['3 éves hitel',100*.1/(1-1.1**-3),B,'40,21/év'],['5 éves hitel',100*.1/(1-1.1**-5),G,'26,38/év']]),'100 egység hitelt vettél fel 10%-os éves kamattal. Öt évre kisebb az éves teher, de több alkalommal fizetsz.'),
+    '02e05':()=>ex('A harmadik év végén még hiányzik pénz',payback('02e05'),'Például 90 kiadásra évente 30 érkezik. A három bevétel együtt 90, de 10%-kal mai értékre számítva csak 74,61. A későbbi bevételeket nem ismerjük.'),
+    '02e06':()=>fig('Itt ér véget a megtérülési idő mérése',grid(['Projekt','1–2. év','3–7. év'],[['Egyik','Megtérül','Nincs több bevétel'],['Másik','Megtérül','Még 5 év bevétel']],1),'Az egyszerű megtérülési idő mindkét esetben ugyanott áll meg. A jobb oldali oszlopot már nem veszi figyelembe.'),
+    '02e07':()=>fig('Két kamatlábnál is nulla az NPV',irrPair(),'Állítsd a rátát előbb 10%-ra, majd 20%-ra. A két pont között pozitív az NPV. A 132 egységnyi záró kiadás miatt a görbe visszafordul.'),
+    '02e08':()=>fig('Mit kapsz a gépcserével?',bridge([['Többletbevétel PV-je',4.6],['Többletkiadás',-4]],'A váltás NPV-je',' M Ft'),'A két gép közös pénzáramai kiesnek az összehasonlításból. A drágább gép 600 ezer Ft-tal több mai értéket ad.'),
+    '02e09':()=>fig('Hogyan tölthető ki a 12 milliós keret?',stacks([['Csak A',[[9,'A költsége 9',B],[3,'Szabadon marad 3',N]],'NPV 8'],['B és C együtt',[[6,'B költsége 6',G],[6,'C költsége 6',P]],'NPV 5 + 5 = 10']]),'A sáv hossza a költségkeretet mutatja millió Ft-ban. Az A projekt mellett maradó 3 millióból már sem B, sem C nem fér el.'),
+    '02e11':()=>fig('Két gép, azonos éves összehasonlítás',fork('Költségek jelenértéke',[['3 évig működő gép','PV₃ ÷ AF(3, r)',B],['5 évig működő gép','PV₅ ÷ AF(5, r)',G]]),'Mindkét ágon egy évre jutó egyenértékű költséget kapsz. Azonos szolgáltatásért a kisebb éves kiadást válaszd.'),
+    '02e12':()=>fig('Minden pénzhez a saját lejárata tartozik',time([['Ma','PV',N,'a két mai érték összege'],['1. év','C₁',B,'osztó (1+r₁)'],['2. év','–',N],['3. év','C₃',G,'osztó (1+r₃)³']]),'A hároméves r₃ már évesített hozam. Három évre kell kamatosítani, hogy a megfelelő osztót kapd.'),
+
+'03i02':()=>fig('Két ráta, két külön lépés',flow([['Szerződéses kamat','Kamat összege',A],['Fizetési ütemezés','Kamat + tőke',B],['Piaci hozam','A sor mai ára',G]]),'A kupon és a törlesztés megadja, mit fizetnek. Ezekből a piaci hozammal számolod ki az árat.'),
+    '03i03':()=>ex('Egyenletes tőketörlesztés',amort(120,.1,3,'fixed'),'120 tőkéből évente 40 jár vissza. A 10%-os kamat alapja 120, majd 80, végül 40. Így a teljes részlet 52-ről 44-re csökken.'),
+    '03i04':()=>ex('Annuitásos törlesztés',amort(120,.1,3,'level'),'120 tőkére, 10%-os kamattal háromszor 48,25 körüli összeget fizetsz. A kamat egyre kisebb részt foglal el az azonos magasságú oszlopokból.'),
+    '03i05':()=>ex('Kupon nélkül is van hozam',time([['Vétel','−90',R],['Közben','0',N,'nincs kupon'],['Lejárat','+100',G]]),'Lejáratig tartva 10 egységgel többet kapsz vissza, mint amennyit befektettél.'),
+    '03i06':()=>ex('Különböző lejáratok ugyanazon a napon',plot({
+      x:[1,5,[1,2,3,4,5],'Hátralévő futamidő (év)'],y:[2,6,[2,3,4,5,6],'Éves hozam (%)'],
+      lines:[['Mai hozamgörbe',B,[[1,3],[2,4],[5,5]]]],dots:[[1,3,B],[2,4,B],[5,5,B]],
+      alt:'Egy adott napon egy évre 3, két évre 4, öt évre 5 százalékos hozamot olvasunk le.'
+    }),'Az ötéves pont is mai megfigyelés. A vízszintes tengelyen azt nézed, mennyi idő van hátra a kifizetésig.'),
+    '03i07':()=>ex('Egyetlen közös hozam az összes fizetéshez',time([['Ma','100',G,'bruttó ár'],['1. év','5',B,'÷ 1,05'],['2. év','105',B,'÷ 1,05²']]),'5/1,05 + 105/1,05² = 100. Ugyanaz az 5%-os ráta árazza be a teljes sort, így itt az YTM 5%.'),
+    '03i08':()=>fig('Külön hozamot rendelhetsz minden lejárathoz',grid(['Év vége','Pénzáram','Osztó'],[['1.','Kamat','1+r₁'],['2.','Kamat','(1+r₂)²'],['3.','Kamat + tőke','(1+r₃)³']],2),'Hároméves, végtörlesztéses papírnál az utolsó kuponhoz és a névértékhez ugyanaz a hároméves azonnali hozam tartozik.',true),
+    '03i09':()=>ex('Hogyan mozog az ár, ha a hozam változik?',bondGraph('03i09',9),'A kötvény három kifizetése végig 6, 6 és 106. Emeld a piaci hozamot 6%-ról 9%-ra. A mai ár 100 alá kerül, pedig a kifizetések változatlanok.'),
+    '03i10':()=>ex('Mikor fizetnél többet a névértéknél?',bands([['Piaci hozam 4%',bond(4),G,fmt(bond(4))],['Piaci hozam 6%',100,N,'100'],['Piaci hozam 8%',bond(8),B,fmt(bond(8))]]),'A hároméves papír névértéke 100, éves kuponja 6. Ha a piac beéri 4%-kal, a 6-os kuponért felárat is megéri adni.'),
+    '03i11':()=>ex('A jegyzéstől a tényleges vételárig',stacks([['Bruttó vételár',[[96,'Nettó jegyzés 96',B],[4,'Felhalmozott kamat 4',A]],'100']]),'Évi 8-as kuponnál fél év alatt 4 egység gyűlik fel lineárisan. A vevő ezt is kifizeti az eladónak.'),
+    '03i12':()=>fig('A vételtől az egy évvel későbbi eladásig',time([['Kupon után','−P₀',R,'vétel'],['Következő év','+C',G,'kupon'],['Rögtön utána','+P₁',B,'eladás']]),'A két befolyó tételt együtt méred a kezdeti befektetéshez. Az éves hozam (C + P₁ − P₀)/P₀.'),
+    '03e01':()=>fig('Miért csökken évről évre 2,5-del a részlet?',amort(100,.1,4,'fixed'),'Az alsó 25 mind a négy évben azonos. A kamat alapja rendre 100, 75, 50 és 25, ezért a felső rész minden évben 2,5-del kisebb.'),
+    '03e02':()=>fig('A 7% és a 9% feladata',flow([['Szerződés','7% kamat',A],['Éves kifizetés','Névérték ÷ AF(n, 7%)',B],['Mai ár','Részlet × AF(n, 9%)',G]]),'Az n a fizetendő részletek száma. A piaci 9% már az előző lépésben kiszámolt pénzsort értékeli.'),
+    '03e03':()=>fig('A névérték csak az utolsó évben jár vissza',amort(100,.06,3,'bullet'),'A 100-as tőke mindhárom évben kamatozik. A harmadik oszlopban az utolsó 6-os kupon és a teljes 100 együtt szerepel.'),
+    '03e04':()=>fig('A mai inverz hozamgörbe',plot({
+      x:[1,5,[1,3,5],'Lejárat (év)'],y:[4,8,[4,5,6,7,8],'Azonnali hozam (%)'],
+      lines:[['Mai hozamok',B,[[1,7],[3,6],[5,5]]]],dots:[[1,7,B],[3,6,B],[5,5,B]],
+      alt:'Az egyéves hozam 7%, a hároméves 6%, az ötéves 5%. A pontok balról jobbra alacsonyabbak.'
+    }),'A három pont ugyanahhoz a naphoz tartozik. Az ötéves hozam 2 százalékponttal alacsonyabb az egyévesnél.'),
+    '03e05':()=>fig('A 8 és a 108 más-más kamattal kerül vissza mára',time([['Ma','101,95',G,'a két PV együtt'],['1. év','8',B,'÷ 1,05 ≈ 7,62'],['2. év','108',P,'÷ 1,07² ≈ 94,33']]),'A második tételre két évig a kétéves, évesített 7%-ot használod.'),
+    '03e06':()=>fig('Az éves kuponból három hónap telt el',stacks([['Egyéves kamatperiódus',[[3,'3 hónap · 2 egység',A],[9,'9 hónap · 6 egység',N]],'Kupon 8']]),'A 97-es nettó árhoz most csak a már eltelt negyedév 2 egysége adódik hozzá. A vevő 99-et fizet.'),
+    '03e07':()=>fig('Mi lett a 105 egységnyi vagyonnal?',stacks([['Kuponfizetés előtt',[[105,'Kötvény 105',B]],'105'],['Kuponfizetés után',[[98,'Kötvény 98',B],[7,'Készpénz 7',G]],'105']]),'A 7 egység a papírból a befektető számlájára kerül. Ezért esik a bruttó ár 98-ra változatlan hozamoknál.'),
+    '03e08':()=>fig('A kupon mellett árfolyamnyereség is lesz',time([['Vétel','−96',R],['Évente','+5',G,'kupon'],['Lejáratkor','+100',B,'az utolsó kuponon felül']]),'100 névértékre vetítve a tőkén is nyersz 4-et. Ezért az YTM 5% fölé kerül. A pontos értékhez kellene a futamidő.'),
+    '03e09':()=>fig('A zérókupon-kötvény útja a névértékig',time([['Ma','100',N,'2 év van hátra'],['1. év vége','110',B,'+10'],['Lejárat','121',G,'+11']]),'Az első évben a papír ára emelkedik 10-zel. Pénzt csak a második év végén fizetnek.'),
+    '03e10':()=>fig('Két félév ad ki egy évet',time([['Ma','3,81',B,'az első kupon PV-je'],['½ év','4',G,'első kupon'],['1 év','4',N,'második kupon']]),'A kuponból 8/2 = 4 jár félévente. A piaci kamattényező félévre √1,10 ≈ 1,0488. Így 4/√1,10 ≈ 3,81.'),
+    '03e11':()=>fig('A kupon egy részét elviszi az árveszteség',bridge([['Kapott kamat',6,G,'+6'],['Eladás − vétel',-3,R,'95 − 98 = −3']],'Nyereség'),'A megmaradó 3 egységet a kezdetben befektetett 98-hoz mérd. Az egyéves hozam kb. 3,06%.'),
+    '03e12':()=>ex('Ha két év van hátra és a névérték 100',grid(['Törlesztés','1. év','2. év','Mai ár'],[['Egyenletes','56','53','95,99'],['Egy összegben','6','106','94,72']],3),'Az első változatban már egy év múlva 50 tőkét kapsz vissza. Ezt 9%-on fektetheted be, míg a kötvényben hagyva csak 6%-ot hozna.'),
+
+'04i03':()=>ex('Ugyanazt az árat mihez viszonyítod?',fork('Részvényár 1 200 Ft',[['EPS 100 Ft','P/E = 1 200 / 100 = 12',B],['Könyv szerinti érték 600 Ft részvényenként','P/B = 1 200 / 600 = 2',G]]),'A nyereség egy időszakra vonatkozik. A könyv szerinti saját tőkét egy adott napon olvasod le a mérlegből.'),
+    '04i05':()=>ex('Meddig illet meg téged az osztalék?',time([['Ma','P₀',N,'részvényérték'],['1. év','DIV₁',B],['2. év','DIV₂ + P₂',G,'eladás'],['3. év','DIV₃',N,'már a vevőé']]),'Ha a második év végén eladod a papírt, a későbbi osztalékok értéke már megjelenik P₂-ben. Külön hozzáadva kétszer számolnád őket.'),
+    '04i06':()=>ex('Mi történik, ha g közelít az elvárt hozamhoz?',plot({
+      x:[0,9,[0,3,6,9],'Növekedés, g (%)'],y:[0,1100,[0,250,500,750,1000],'Modell szerinti ár (Ft)'],
+      lines:[['Gordon-ár',B,sample(0,9,g=>1000/(10-g),180)]],
+      alt:'10 Ft következő osztalék és 10% elvárt hozam mellett g nulla százaléknál az ár 100 Ft, 9%-nál már 1 000 Ft.',
+      live:['04i06',5,.1,g=>[[1000/(10-g),'Ár '+fmt(1000/(10-g))+' Ft',B],[null,'r − g = '+fmt(10-g)+' százalékpont',G]],'%','Növekedés']
+    }),'DIV₁ = 10 Ft, r = 10%. Ha g elérné a 10%-ot, a nevező nulla lenne. A modell véges pozitív árat csak g < r esetén ad.'),
+    '04i07':()=>fig('Két nézőpont ugyanarra az osztalékra',fork('Várt osztalék egy részvényre',[['Befektető · Mekkora a befektetésem?','Osztalékhozam = DIV₁ / P₀',B],['Vállalat · Mennyi a nyereség?','Kifizetési ráta = DIV₁ / EPS₁',G]]),'A hozamhoz az árat keresd a feladatban, a kifizetési arányhoz az egy részvényre jutó nyereséget.'),
+    '04i08':()=>ex('Melyik rész termel újabb nyereséget?',stacks([['100 Ft nyereségből',[[40,'Kifizetik 40 Ft',N],[60,'Visszaforgatják 60 Ft',B]],'100%']]),'15%-os ROE mellett a bent maradó 60 Ft további 9 Ft nyereséget hozhat. Ez az eredeti 100 Ft-hoz képest 9% növekedés.'),
+    '04i10':()=>ex('Az ár két összetevője pozitív PVGO esetén',stacks([['Egy részvény értéke',[[400,'Növekedés nélkül 400 Ft',B],[100,'Új beruházások értéke 100 Ft',G]],'500 Ft']]),'Ha EPS₁ = 40 Ft és r = 10%, akkor az alapérték 400 Ft. Ha a tervezett beruházások értéket rombolnak, a PVGO akár negatív is lehet.'),
+    '04i11':()=>ex('Az elvárt hozam két forrása',stacks([['Gordon-modell',[[6,'Osztalékhozam 6%',B],[4,'Árnövekedés 4%',G]],'r = 10%']]),'Egy 1 000 Ft-os részvény 60 Ft következő osztalékot és 40 Ft várt áremelkedést ad. A két tétel együtt 100 Ft.'),
+    '04i12':()=>ex('Hol válik stabillá a növekedés?',time([['1. év','DIV₁',B,'külön becslés'],['2. év','DIV₂ + P₂',G,'a gyors szakasz vége'],['3. év','DIV₃',A,'az első stabil tag'],['4. év','DIV₃ × (1+g)',A]]),'A stabil osztalékok a harmadik évben indulnak. A P₂ = DIV₃/(r−g) értéket a második osztalékkal együtt hozd vissza mára.'),
+    '04e01':()=>fig('Melyik nyereséget nézed?',fork('Ár ma 1 200 Ft',[['Elmúlt év · 80 Ft','Visszatekintő P/E = 15',N],['Következő év · 100 Ft','Előretekintő P/E = 12',G]]),'A részvényár mindkét osztásban azonos. A kérdés a jövő évi 100 Ft-tal számolt mutatót kéri.'),
+    '04e02':()=>fig('Hová lett a 70 Ft osztalék egy része?',bridge([['Osztalék',70,G,'+70 Ft'],['Árváltozás',-40,R,'−40 Ft']],'Egyenleg',' Ft'),'Eladáskor 40 Ft-tal kevesebbet kapsz vissza a vételárnál. Így 30 Ft marad az 1 000 Ft befektetésre, ami 3%.'),
+    '04e03':()=>fig('Ki kapja meg a későbbi osztalékot?',time([['Ma','Vásárlás',N],['1. év vége','0 osztalék + P₁',G,'eladás'],['2. évtől','Osztalékok',B,'a vevőé']]),'A vevő a későbbi pénzeket árazza be. Te már az első év végén megkaphatod ezek akkori értékét az eladási árban.'),
+    '04e04':()=>fig('Melyik osztalék jár még a mai vevőnek?',time([['Most fizették','100 Ft',N,'DIV₀'],['1 év múlva','104 Ft',G,'DIV₁'],['2 év múlva','108,16 Ft',B,'DIV₂']]),'Az első még megszerezhető összeg a 104 Ft. A mai ár 104/(0,09 − 0,04) = 2 080 Ft.'),
+    '04e05':()=>fig('A 90 Ft-os osztalék helye az idővonalon',time([['1. év','DIV₁',N],['2. év','DIV₂',N],['3. év','DIV₃ + P₃',B,'P₃ = 90/(r−0,03)'],['4. év','90 Ft',G,'első stabil tag'],['5. év','92,70 Ft',G]]),'A P₃ csak a negyedik évtől járó pénzeket foglalja össze. A harmadik osztalék ezért még külön tétel.'),
+    '04e06':()=>fig('Mi marad a cégben a kifizetés után?',stacks([['Korábban',[[40,'Osztalék 40%',N],[60,'Visszaforgatás 60%',B]],'g = 9%'],['Emelés után',[[60,'Osztalék 60%',N],[40,'Visszaforgatás 40%',B]],'g = 6%']]),'A kék részt szorozd meg a 15%-os ROE-val. A 20 százalékponttal kisebb visszaforgatás 3 százalékponttal mérsékli a növekedést.'),
+    '04e07':()=>fig('A növekedés ára',bands([['Új beruházás',8,B,'8%'],['Hasonló kockázat',12,N,'12%']]),'Minden 100 Ft-on 8 Ft eredményt vársz, de az azonos kockázatú alternatíva 12 Ft-ot ígér. A 4 Ft-os elmaradás magyarázza, hogyan csökkenhet az érték növekvő EPS mellett.'),
+    '04e08':()=>fig('Mit fizetsz ki a 750 Ft-os árban?',stacks([['Részvényenként',[[600,'EPS₁/r = 600 Ft',B],[150,'PVGO = 150 Ft',G]],'750 Ft']]),'A növekedési lehetőségek a teljes ár ötödét adják. A másik négyötödöt a változatlan 60 Ft-os évi eredmény is indokolná.'),
+    '04e10':()=>fig('Ugyanaz a 40 Ft két különböző alaphoz mérve',stacks([['A részvény árához mérve',[[40,'40 Ft osztalék',G],[760,'760 Ft',N]],'40/800 = 5%'],['A nyereséghez mérve',[[40,'40 Ft osztalék',G],[60,'60 Ft marad bent',B]],'40/100 = 40%']]),'A két zöld szakasz ugyanazt a 40 Ft-ot jelöli. Az első sor teljes hossza 800 Ft, a másodiké csak 100 Ft.'),
+    '04e11':()=>ex('Miért nő a P/E, ha az EPS ugyanaz?',stacks([['A vállalat',[[500,'Alapérték 500',B],[50,'PVGO 50',G]],'P/E = 11'],['B vállalat',[[500,'Alapérték 500',B],[150,'PVGO 150',G]],'P/E = 13']]),'Mindkét cégnél EPS₁ = 50 és r = 10%. Ugyanazt az 50-et osztóként használva az 550-es árhoz 11-es, a 650-es árhoz 13-as mutató tartozik.'),
+    '04e12':()=>fig('Öt osztalékmentes év után indul a sor',time([['Ma','P₀',B],['1–4. év','0 Ft',N],['5. év vége','0 Ft + P₅',G,'a folytatás értéke'],['6. év','DIV₆',B,'első osztalék']]),'Az ötödik év végén összesíted a hatodik évtől várható pénzeket. A mai ár így P₅/(1+r)⁵.'),
+    '04e09':()=>ex('Több későbbi nyereség, azonos mai ár',grid(['Mit tesz a cég?','Mindent kifizet','Felét visszaforgatja'],[['Jövő évi osztalék','100 Ft','50 Ft'],['Növekedés','0%','5%'],['Mai ár','1 000 Ft','1 000 Ft']]),'Legyen a jövő évi EPS 100 Ft, az elvárt és az elért hozam egyaránt 10%. A 100/0,10 és az 50/(0,10 − 0,05) ugyanannyit ér. A PVGO így nulla.'),
+
+'05i02':()=>ex('Mikor ér valamit a vételi jog?',plot({
+      x:[70,130,[70,85,100,115,130],'Lejárati ár, S'],y:[-4,33,[0,10,20,30],'Long call kifizetése'],
+      lines:[['max(S − 100, 0)',B,[[70,0],[100,0],[130,30]]]],dots:[[100,0,N],[115,15,B]],rules:[['x',100,N]],
+      alt:'100-as kötési árnál a vételi jog 100-ig nulla kifizetést ad, 115-ös ár esetén 15-öt ér.'
+    }),'Ha a piacon 115 az ár, a 100-as vételi joggal 15-öt takarítasz meg. A grafikon a kifizetést mutatja, a díj még külön költség.'),
+    '05i03':()=>fig('Mi történik egy put lehívásakor?',grid(['Átadás','A put vevője','Te, a kiíró'],[['Alaptermék','Átadja →','Átveszed'],['Kötési ár','Megkapja','← Kifizeted']],2),'A jog tulajdonosa elad. A kiíró az ügylet másik oldalán a kötési árat fizeti ki és megkapja az eszközt.'),
+    '05i04':()=>fig('Mikor élhetsz a jogoddal?',grid(['Típus','Lejárat előtt','Lejáratkor'],[['Amerikai','Igen','Igen'],['Európai','Nem','Igen']],1),'A lejárat napján mindkét típus lehívható. A különbség a korábbi időszakban van.'),
+    '05i05':()=>ex('A prémium lefelé tolja a vevő eredményét',optionChart('05i05','put',100,8,96),'Egy 100-as kötésű putért 8-at fizettél. Ha az ár 96, a jog 4-et ér, így az eredmény −4. A két vonal közti távolság minden árnál a díj.'),
+    '05i06':()=>ex('A megvett eladási jog kifizetése',plot({
+      x:[70,130,[70,85,100,115,130],'Lejárati ár, S'],y:[-4,33,[0,10,20,30],'Long put kifizetése'],
+      lines:[['max(100 − S, 0)',B,[[70,30],[100,0],[130,0]]]],dots:[[85,15,B],[100,0,N]],rules:[['x',100,N]],
+      alt:'100-as kötési ár mellett 85-ös részvényárnál a put 15-öt fizet, 100-tól nulla a kifizetés.'
+    }),'Ha 85-öt ér a részvény, még mindig eladhatod 100-ért. A jog 15-öt ér. 100 fölött a piaci eladás kedvezőbb.'),
+    '05i08':()=>ex('Mi történik 100-as kötés alatt?',plot({
+      x:[70,130,[70,85,100,115,130],'Lejárati ár'],y:[-33,33,[-30,-15,0,15,30],'Lejárati kifizetés a díj előtt'],
+      lines:[['Határidős vétel',A,[[70,-30],[130,30]],true],['Long call',B,[[70,0],[100,0],[130,30]]]],
+      dots:[[85,-15,A],[85,0,B]],shade:[70,100,A],
+      alt:'85-ös lejárati árnál a határidős vétel kifizetése −15, a callé nulla. 100 fölött a két kifizetés megegyezik.'
+    }),'85-ös árnál a határidős vevő 15-öt veszít. A call vevője elengedheti a jogot, a korábban fizetett díj viszont őt terheli.'),
+    '05i09':()=>ex('Miért lehet jó egy veszteséges fedezet?',bridge([['Olcsóbb beszerzés',10,G,'+10'],['Határidős vétel',-10,R,'−10']],'Nettó eltérés'),'Ha a tervezett 100 helyett 90 a piaci ár, az árubeszerzésen nyert 10 éppen kiegyenlíti a 100-as határidős vétel veszteségét.'),
+    '05i10':()=>fig('Két út ugyanahhoz az egy részvényhez',fork('Lejáratkor egy részvényt tartasz',[['Ma hitelből veszed meg','A hitel végösszegét fizeted',B],['Ma határidős vételt kötsz','A rögzített F árat fizeted',G]]),'Osztalék nélkül a két út egyenértékű. Egy évre a hitel végösszege S₀ × (1+r), ennyi a határidős ár is.'),
+    '05i11':()=>ex('Az osztalék csökkenti a tartás költségét',bridge([['Hitel végösszege',105],['Osztalék lejárati értéke',-5]],'Határidős ár'),'100-as részvényár és évi 5% kamat mellett osztalék nélkül 105 lenne az egyéves ár. A részvény birtokosa 5 egységet már az osztalékból fedez.'),
+    '05i12':()=>fig('Ugyanazt az eurót kétféleképp kötheted le',fork('Ma 1 EUR = S Ft',[['Átváltod, majd forintban kamatozik','S × (1 + forintkamat) Ft',B],['Euróban kamatozik, majd F árfolyamon váltod','(1 + eurókamat) × F Ft',G]]),'Azonos lejárati forintösszeget kell kapnod. F kiszámításakor ezért kerül az euró kamattényezője a nevezőbe.'),
+    '05e01':()=>fig('A kötési ár 100, a nullszaldó 108',optionChart('05e01','call',100,8,105),'A színezett sávban már érdemes lehívni a callt, de a 8 egységnyi díj még nem térül meg teljesen. 105-nél a lehívással −3 az eredmény, kihagyva −8 lenne.'),
+    '05e02':()=>fig('A put kiírójának eredménye',optionChart('05e02','shortPut',80,4,70),'70-es árnál a kiíró kifizetése −10, a kapott díj +4. Az eredmény 76-nál nulla. 80 fölött legfeljebb a 4 egységnyi díj marad nála.'),
+    '05e03':()=>ex('A put alsó határt húz az eladási ár alá',hedgeGraph('05e03',true),'100-as kötési árnál 80 helyett is eladhatsz 100-ért. Ha az ár 120, a piacon adsz el 120-ért. A biztosítás díját mindkét esetben megfizetted.'),
+    '05e04':()=>ex('A malom három hónap múlva vevő lesz',plot({
+      x:[80,120,[80,90,100,110,120],'Búza piaci ára három hónap múlva'],y:[75,125,[80,90,100,110,120],'Egységnyi búza beszerzési ára'],
+      lines:[['Piaci vétel',N,[[80,80],[120,120]],true],['Határidős vétel',B,[[80,100],[120,100]]]],
+      alt:'Ha a malom előre 100-as árat rögzít, akkor 80-as és 120-as piaci ár mellett is 100-at fizet.'
+    }),'A vízszintes vonal az előre rögzített 100-as árat mutatja. A malom dráguláskor védett, de az olcsóbb piaci árat sem tudja kihasználni.'),
+    '05e05':()=>fig('A két euróáram fél év múlva találkozik',flow([['Külföldi vevő','Eurót utal',N],['Exportőr','Eurót ad el',B],['Határidős partner','Forintot fizet',G]]),'A beérkező euróból teljesíthető a határidős eladás. A mennyiséget és a féléves lejáratot a bevételhez kell igazítani.'),
+    '05e06':()=>ex('A call felső határt szab a dollár vételárának',hedgeGraph('05e06',false),'400 Ft-os kötésnél 420 helyett 400 Ft-ért vehetsz dollárt. Ha az ár 380 Ft, a piacon veszel. Az opció díja mindkét esetben hozzáadódik a költséghez.'),
+    '05e08':()=>fig('A 200-as részvény finanszírozása egy évre',time([['Ma','200',B,'hitelből megveszed'],['1 év múlva','210',G,'200 tőke + 10 kamat']]),'A 15%-ból számolt 230 a részvény várt árához tartozna. Az előre rögzített vétel költségét a biztos 5%-os finanszírozás határozza meg.'),
+    '05e09':()=>fig('Két út a 432 Ft-os végösszeghez',fork('Ma 1 EUR = 400 Ft',[['Forintbetét 8%-on','400 × 1,08 = 432 Ft',B],['Euróbetét 4%-on','1,04 EUR × F = 432 Ft',G]]),'A 432 Ft-hoz 1,04 eurót váltasz át. Egyetlen euró határidős ára ezért 432/1,04 ≈ 415,38 Ft.'),
+    '05e10':()=>ex('A független károk átlagának szórása',bands([['1 üzem',100,B,'100%'],['4 üzem',50,B,'50%'],['25 üzem',20,G,'20%'],['100 üzem',10,G,'10%']]),'Egyetlen üzem kárának szórását tekintjük 100%-nak. N azonos kockázatú, független üzemnél az átlagkár szórása az eredeti 1/√N-szerese.'),
+    '05e12':()=>fig('A Reeby új beruházásainak többlethozama',stacks([['Első hat év',[[10,'Elvárt 10%',N],[5,'Többlet 5 százalékpont',G]],'15%'],['A hetedik évtől',[[10,'Éppen az elvárt 10%',N]],'10%']]),'A hetedik évtől a plusz tőke még termel nyereséget. Az azonos kockázatú alternatívához képesti előny ekkorra eltűnik.'),
+
+'06i01':()=>fig('Két mérlegnap között egy egész év telik el',time([['Év eleje','Nyitómérleg',B,'állomány'],['Év közben','Eredmény és cash flow',G,'az év során összesítve'],['Év vége','Zárómérleg',B,'állomány']]),'Egy bankszámla év végi egyenlege a mérlegbe kerül. Az év összes be- és kifizetését a pénzáramoknál keresd.'),
+    '06i02':()=>ex('Ugyanaz a 100 két oldalról',stacks([['Eszközök',[[70,'Gép 70',B],[30,'Pénz 30',G]],'100'],['Források',[[40,'Hitel 40',A],[60,'Saját tőke 60',P]],'100']]),'Az első sorból látod, mije van a vállalatnak. A másodikból azt, hogy kik finanszírozzák.'),
+    '06i03':()=>ex('A gép vételára egyszerre távozik',grid(['Hatás','Vétel','1. év','2. év','3. év'],[['Pénzáram','−90','0','0','0'],['Eredmény','0','−30','−30','−30']],1),'90 egység vételár, három év használat és nulla maradványérték mellett a leírás évi 30. A táblázat csak a vásárlást és a leírást mutatja, adó nélkül.'),
+    '06i04':()=>ex('Mennyi adót takarít meg a leírás?',bands([['Adó leírás nélkül',20,N,'20'],['Adó leírás után',10,B,'10'],['Megtakarítás',10,G,'10']]),'200-as adóalapból a 100 egységnyi leírás után 100 marad. 10%-os adókulcs mellett 20 helyett csak 10-et fizetsz ki.'),
+    '06i05':()=>ex('Az amortizáció helye az eredményben',bridge([['EBITDA',80],['Amortizáció',-15]],'EBIT'),'Az eszköz használatának elszámolt költsége 15. Ettől az üzemi eredmény 65-re csökken.'),
+    '06i07':()=>ex('A működésbe kötött pénz',bridge([['Készlet',40,B],['Vevőkövetelés',20,B],['Szállítói tartozás',-25,A]],'NWC'),'A készlet és a vevő együtt 60-at köt le. Ebből 25-öt átmenetileg a szállító finanszíroz, így 35 marad a vállalatra.'),
+    '06i08':()=>ex('Miért lesz plusz a cash flow-ban?',flow([['Szállítói tartozás','+10',B],['NWC változása','−10',A],['OCF változása','+10',G]]),'A szállítót az NWC-ben levonod, a pénzáramban pedig az NWC változását vonod le. A két mínusz miatt most 10-zel több pénz marad.'),
+    '06i10':()=>ex('Az eredménytől a működési pénzáramig',bridge([['NOPLAT',60],['Leírás visszaadása',15,G],['NWC növekedése',-20,R]],'OCF'),'A 15-ös leírás már csökkentette az eredményt, pénz viszont most nem ment ki rá. A plusz 20 működőtőke ténylegesen pénzt köt le.'),
+    '06i11':()=>fig('Mikor kapod meg az FCFF-et?',flow([['Működés','Működési CF',B],['Beruházások','+ előjeles beruházási CF',A],['Együtt','FCFF',G]]),'A finanszírozók közötti felosztás csak ezután jön. A kapott hitelt és a tulajdonosi befizetést még hagyd ki.'),
+    '06e01':()=>ex('A decemberi eladás és a pénz beérkezése',grid(['100-as számla','December','Január'],[['Árbevétel','+100','0'],['Vevőállomány változása','+100','−100'],['Működési CF','0','+100']],1),'Decemberben a 100 nyereségből le kell vonni a vevőknél lekötött 100-at. A bankszámla ekkor még nem nő.'),
+    '06e02':()=>ex('Mi történik januárban a kifizetett számlával?',bridge([['Új árbevétel',0,N],['Vevőállomány csökkenése',100,G]],'Januári OCF'),'Egy 100-as decemberi számlánál a januári ΔNWC −100. A pénzáramhoz ezért +100 kerül, miközben az értékesítést csak egyszer számolod el.'),
+    '06e03':()=>fig('A három változás hatása a pénzre',bridge([['Készlet nő',-12,R],['Vevők nőnek',-5,R],['Szállítók nőnek',9,G]],'OCF változása'),'Az első két változás együtt 17-et von el. A későbbi szállítói fizetés ebből 9-et ellensúlyoz. Összesen 8 egységgel kevesebb pénz marad.'),
+    '06e04':()=>ex('Azonos nyitó és záró működőtőke',plot({
+      x:[0,4,[[0,'Nyitás'],[2,'Félév'],[4,'Zárás']],'Éven belüli időpont'],y:[20,100,[20,40,60,80,100],'NWC (millió Ft)'],
+      lines:[['Egy lehetséges évközi pálya',B,[[0,60],[1,90],[2,35],[3,80],[4,60]]]],dots:[[0,60,G],[4,60,G]],rules:[['y',60,G]],
+      alt:'Az NWC év közben lehet magasabb vagy alacsonyabb, a 60 milliós nyitó és záró állomány különbsége nulla.'
+    }),'Az évközi pontok csak a lehetséges ingadozást mutatják. Az éves változást a megadott 60 és 60 millió különbségéből kapod.'),
+    '06e05':()=>fig('A gép könyv szerinti értéke évről évre',cols([120,100,80,60,40,20].map((n,t)=>[t?t+'. év':'Vétel',[n],n,t===5?G:B])),'Az öt lépés mindegyike 20 egység. Az ötödik év végén megmaradó 20 a maradványérték, ezért csak 100-at írsz le.'),
+    '06e06':()=>fig('A 10 egységnyi többletleírás pénzhatása',bridge([['EBIT változása',-10,R],['Kevesebb fizetett adó',2,G],['Leírás visszaadása',10,B]],'OCF változása'),'A leírás két ellentétes tétele kioltja egymást. A 20%-os adókulcs miatt ténylegesen 2 egységgel kevesebb pénzt fizetsz be.'),
+    '06e07':()=>fig('Mitől nőtt 70-ről 90-re az eszközérték?',bridge([['Nyitó érték',70],['Beszerzés',35,G],['Éves leírás',-15,R]],'Záró érték','',B),'A 20 egységnyi nettó növekedéshez hozzá kell számolni a közben leírt 15-öt. Így jön ki a 35-ös beszerzés.'),
+    '06e08':()=>fig('A beruházás előjele már szerepel a táblában',bridge([['Működési CF',90],['Beruházási CF',-35]],'FCFF'),'A gépvétel 35 egységnyi pénzt visz el. A −35-öt előjelesen adod a 90-hez, így 55 marad.'),
+    '06e11':()=>fig('Mikor látszik a szoftverjog a két kimutatásban?',time([['Vásárlás','−Vételár',R,'beruházási CF'],['Használat','Leírás',B,'ráfordítás az eredményben'],['Később','További leírás',B,'a hasznos idő alatt']]),'A Green Piglet azonnal kifizeti a jogot. A később elszámolt ráfordítás már nem jelent újabb vételárfizetést.'),
+    '06e12':()=>ex('Hogyan fogyhat el a pozitív eredmény?',bridge([['NOPLAT',40],['Amortizáció',10,B],['Készletnövekedés',-30],['Gépvásárlás',-35]],'FCFF'),'Az első három sor után 20 a működési pénzáram. A 35-ös gépvásárlás után már 15 egység hiányzik.'),
+    '06i09':()=>ex('Két út ugyanahhoz az 50-es pénzáramhoz',fork('Működési CF = 50',[['Direkt út · 80 befolyt, 30-at kifizettek','80 − 30 = 50',B],['Indirekt út · 70 eredmény, 20 új követelés','70 − 20 = 50',G]]),'A cég 100-at számláz, ebből 80 folyik be. Az azonnal fizetett költsége 30. Adó és más korrekció nélkül mindkét út ugyanazt adja.'),
+    '06e09':()=>fig('Veszteségnél a fizetendő adó megáll nullánál',plot({
+      x:[-60,60,[-40,-20,0,20,40,60],'EBIT (egység)'],y:[-1,7,[0,2,4,6],'Fizetendő adó (egység)'],
+      lines:[['Adó 10%-os kulccsal',B,[[-60,0],[0,0],[60,6]]]],dots:[[-40,0,G]],rules:[['x',-40,N]],
+      alt:'Negatív EBIT mellett a fizetendő adó nulla. A megjelölt mínusz 40-es EBIT-hez így nincs adó és nincs visszatérítés sem.'
+    }),'A megjelölt pontban az EBIT −40, az adó 0. Az adott feltételek mellett a NOPLAT így −40 marad.'),
+
+'07i01':()=>ex('Hol egyenlő a két projekt értéke?',crossProjects(),'Az A projekt ma 100 millióba kerül és jövőre 121 milliót hoz. A B projekt ma 50 millióba kerül és jövőre 66 milliót hoz. A 10%-os keresztrátánál mindkét NPV +10 millió.'),
+    '07i02':()=>ex('Mikor fordul meg a projektek sorrendje?',crossProjects('07i02'),'Az A projekt 100 milliós kiadása egy év múlva 121-et hoz, a B projekt 50 milliója 66-ot. Mozgasd a tőkeköltséget 9%-ról 11%-ra. A 10%-os metszés két oldalán másik projekt kerül előre.'),
+    '07i03':()=>ex('Hány feltevés változik egyszerre?',grid(['Vizsgálat','Eladási ár','Kereslet'],[['Csak az ár hatása','Csökken','Változatlan'],['Visszaesés','Csökken','Csökken']],2),'A két sorban ugyanaz az áresés szerepelhet. A forgatókönyv a vele együtt járó keresletcsökkenést is beépíti.'),
+    '07i04':()=>ex('Az új információ két folytatást nyit meg',fork('Próbaüzem indítása',[['Jól sikerül a próba','Lehet bővíteni',G],['Gyenge az eredmény','Lehet leállítani',A]]),'A próba kimenetele bizonytalan, az utána következő lépés viszont a vállalat döntése.'),
+    '07i05':()=>ex('Mit látsz száz szimulált eredményből?',cols([['−2',[6],6,R],['−1',[14],14,R],['0',[20],20,N],['1',[36],36,B],['2',[24],24,B]]),'Alul az NPV lehetséges értékei, felül az előfordulások száma látható. A két negatív érték együtt 6 + 14 = 20 eset, azaz a futások 20%-a.'),
+    '07i06':()=>ex('Amikor az ár és a kereslet együtt mozog',plot({
+      x:[60,140,[60,80,100,120,140],'Kereslet (darab)'],y:[7,15,[7,9,11,13,15],'Eladási ár (egység)'],
+      dots:[[68,8,R],[76,9,R],[83,8.5,R],[92,10,B],[100,11,B],[112,10.5,B],[120,13,B],[130,14,B]],shade:[60,87,R],
+      alt:'A bal alsó sarokban a gyenge kereslet több esetben alacsony árral párosul. Az ár és a kereslet együtt nőhet.'
+    }),'Minden pont egy lehetséges pár. Bal alul egyszerre kevés darabot adsz el és keveset kapsz értük. A közös előfordulás számít a bevétel kockázatánál.'),
+    '07i10':()=>ex('Mi van az ADSCR nevezőjében?',stacks([['Törlesztésre elérhető pénz',[[120,'CADS 120',G]],'120'],['Éves adósságszolgálat',[[75,'Tőke 75',B],[25,'Kamat 25',A]],'100']]),'A felső sort az alsó sor teljes összegével osztod. 120/(75 + 25) = 1,2, vagyis a fizetnivaló 1,2-szerese áll rendelkezésre.'),
+    '07i12':()=>ex('Mekkora kiadottságnál van meg a fedezet?',plot({
+      x:[50,100,[50,60,70,80,90,100],'Kiadottság (%)'],y:[30,150,[40,60,80,100,120,140],'Éves pénzösszeg'],
+      lines:[['Elérhető pénz',B,[[50,40],[100,140]]],['Kamat és tőke',A,[[50,100],[100,100]],true]],dots:[[80,100,G]],rules:[['x',80,G]],
+      alt:'80%-os kiadottságnál pontosan 100 a rendelkezésre álló pénz és a fizetnivaló. Alatta hiány, felette tartalék van.',
+      live:['07i12',80,1,x=>[[2*x-60,'ADSCR '+fmt((2*x-60)/100),B],[null,'Egyenleg '+sign(2*x-160),x<80?R:G]],'%','Kiadottság']
+    }),'Ebben a példában 100%-os kiadottságnál 200 a bérleti bevétel, az éves költség 60. A 100-as adósságszolgálathoz 160 bevétel kell, ez 80%-os kiadottság.'),
+    '07e01':()=>fig('A két projekt mellett van egy harmadik lehetőség',bands([['A projekt',-2,R,'−2 millió'],['B projekt',-2,R,'−2 millió'],['Nincs beruházás',0,G,'0 millió']]),'A két azonos NPV 9%-nál egyaránt a nullától balra van. A beruházás elhagyása 2 millió Ft veszteséget kerül el.'),
+    '07e03':()=>fig('A próbaüzem után a kereslet ismeretében döntesz',fork('Ma elindul a próbaüzem',[['Egy év múlva nagy a kereslet','Bővítés vagy leállítás?',G],['Egy év múlva kicsi a kereslet','Bővítés vagy leállítás?',B]]),'Mindkét ágon akkor választasz, amikor már ismered a keresletet. A legjobb folytatás az adott ág költségeitől és bevételeitől függ.'),
+    '07e04':()=>fig('A 10 000 futás megoszlása',stacks([['Szimulált kimenetek',[[1800,'Negatív NPV · 1 800',R],[8200,'Nulla vagy pozitív NPV · 8 200',B]],'10 000']]),'A piros rész a futások 18%-a. A sávból a veszteséges esetek gyakoriságát látod, a veszteség nagyságát külön kellene mérni.'),
+    '07e05':()=>fig('Mire elég a 125 egység?',stacks([['Fizetnivaló és maradék',[[80,'Tőke 80',B],[20,'Kamat 20',A],[25,'Marad 25',G]],'125']]),'Az első két szakasz együtt 100. Az ADSCR a teljes 125 és ennek a 100-nak az aránya, a 25 pedig a megmaradt pénz.'),
+    '07e06':()=>fig('A szálloda bevételei később érkeznek',time([['Március','Törlesztés',R,'most kell fizetni'],['Nyár','Bevételek zöme',G,'később folyik be'],['Év vége','ADSCR 1,4',B,'éves arány']]),'A márciusi fizetéshez csak az addig elérhető pénz használható fel. A nyári bevétel az éves arányt javítja, a korábbi hiányt önmagában nem oldja meg.'),
+    '07e07':()=>fig('Mi történik az újrakiadásig?',stacks([['A bérlő távozása előtt',[[50,'Nagy bérlő 50%',B],[50,'Többiek 50%',G]],'100%'],['Az üres időszakban',[[50,'A többi bérlő bevétele',G]],'50% marad']]),'A többi bérlő változatlan fizetése mellett a havi bevétel fele kiesik. Minél több hónapig üres a helyiség, annál nagyobb a teljes kiesés.'),
+    '07e08':()=>fig('Hogyan jutsz az idei eredménytől a jövő évi pénzig?',flow([['Idei EBITDA','Egyszeri nyereséggel',N],['Ismétlődő működés','Gépeladási nyereség nélkül',B],['Elérhető pénz','A gépvételt is levonod',G]]),'A gépeladás nyeresége az idei eredményt növelte. A pótló beruházás a jövő évi fizetőképességet érinti.'),
+    '07e10':()=>fig('A fatelep két részletét külön dátumra tedd',time([['Első fizetés','−1. részlet',R,'beruházási CF'],['Második fizetés','−2. részlet',R,'beruházási CF'],['Később','Leírás indul',B,'eredményhatás']]),'A két kiadás eltérő ideig diszkontálandó. Az értékcsökkenés indulásakor már nem fizeted ki újra a gépet.'),
+    '07e11':()=>ex('A fatelep lezárásakor felszabadul a pénz',flow([['Működés alatt','NWC = 10',N],['Lezáráskor','NWC = 0',B],['Záró pénzáram','+10',G]]),'A változás 0 − 10 = −10. A cash flow-ban ennek az ellentettjét veszed, ezért a teljes felszabadulás 10-zel növeli a záró pénzt.'),
+
+'08i01':()=>ex('Nyereség mellett is ingadozhat a hozam',bands([['Gyengébb év',2,N,'+2%'],['Jobb év',12,B,'+12%']]),'Egyforma eséllyel a két érték átlaga 7%. Mindkettő 5 százalékpontra van ettől, így a szórás pozitív.'),
+    '08i02':()=>ex('Más a két összehasonlítás alapja',fork('Nominális hozam 10%',[['Infláció 5%','Reálhozam ≈ 4,76%',B],['Biztos hozam 3%','Prémium 7 százalékpont',G]]),'A vásárlóerőhöz 1,10-et osztasz 1,05-tel, majd levonsz 1-et. A prémiumhoz a két hozam különbségét veszed.'),
+    '08i04':()=>ex('A nagyobb befektetés hozama többet számít',stacks([['Portfólió megoszlása',[[75,'A súlya 75%',B],[25,'B súlya 25%',G]],'100%'],['Hozamhoz való hozzájárulás',[[9,'A · 0,75 × 12% = 9 százalékpont',B],[1,'B · 0,25 × 4% = 1 százalékpont',G]],'10%']].map((r,i)=>i?[r[0],r[1].map(([n,s,c])=>[10*n,s,c]),r[2]]:r)),'A felső sáv a pénz megoszlását, az alsó a 10%-os várható hozam összetételét mutatja. Az A papír adja a vagyon háromnegyedét és a hozam kilenctizedét.'),
+    '08i06':()=>ex('Lehet kapcsolat nulla korreláció mellett is',plot({
+      x:[-2.25,2.25,[-2,-1,0,1,2],'A hozama (%)'],y:[-.5,4.5,[0,1,2,3,4],'B hozama (%)'],
+      dots:[-2,-1,0,1,2].map(n=>[n,n*n,B]),
+      alt:'Öt azonos esélyű pont U alakban helyezkedik el. A mínusz kettő és plusz kettő százalékos A hozamhoz egyaránt 4%-os B hozam tartozik, a korreláció nulla.'
+    }),'Az öt kimenet egyformán valószínű. A −2% és +2% mellé is 4% tartozik. A szimmetria miatt a lineáris korreláció nulla, mégis meg tudod mondani A hozamából B hozamát.'),
+    '08i07':()=>ex('Hogyan csökkenti a kockázatot a keverés?',plot({
+      x:[7,21,[8,10,12,15,18,20],'Portfólió szórása (%)'],y:[5,15,[6,8,10,12,14],'Várható hozam (%)'],
+      lines:[['ρ = +1',N,[[10,6],[20,14]],true],['ρ = 0',B,seq(61,i=>{const w=i/60;return [Math.hypot((1-w)*10,w*20),6+8*w]})]],
+      dots:[[15,10,N],[Math.sqrt(125),10,B]],rules:[['y',10,N]],
+      alt:'A két 50–50 százalékos portfólió hozama 10%. Tökéletes együttmozgás mellett a szórás 15%, nulla korrelációnál 11,18%.'
+    }),'Azonos, fele-fele súlyokkal a két pont hozama 10%. A szórás 15%-ról 11,18%-ra esik. Ez még mindig nagyobb a kevésbé kockázatos papír 10%-os szórásánál.'),
+    '08i08':()=>ex('Amikor a két ingadozás kioltja egymást',grid(['Eltérés az átlagtól','A papír','B papír','Fele-fele kosár'],[['Első helyzet','+6','−6','0'],['Második helyzet','−6','+6','0']],3),'A táblázat százalékpontokat mutat. Azonos szórásnál és −1 korrelációnál azonos súly kell a kioltáshoz. Eltérő szórásoknál a súlyokat is módosítani kell.'),
+    '08i09':()=>ex('Mi marad sok részvény mellett is?',plot({
+      x:[1,30,[1,5,10,20,30],'Különböző részvények száma'],y:[0,28,[0,5,10,15,20,25],'Portfólió szórása (%)'],
+      lines:[['Teljes szórás',B,seq(30,i=>[i+1,Math.sqrt(100+576/(i+1))])],['Közös piaci rész',A,[[1,10],[30,10]],true]],
+      alt:'Egyenlő súlyú részvényeknél az egyedi hatások kiegyenlítik egymást, de a közös 10%-os piaci szórás megmarad.'
+    }),'Minden papír ugyanazt a 10%-os piaci ingadozást viseli, a 24%-os egyedi hatásaik függetlenek. A kosár szórása a közös részhez közelít.'),
+    '08i10':()=>ex('Azonos szórásnál melyik pont jobb?',frontier(),'A függőleges segédvonalon mindkét kosár szórása 15%. Felül 13%, alul csak 4% a várható hozam. Ez az alsó pontot kizárja a hatékonyak közül.'),
+    '08i11':()=>ex('A legmeredekebb elérhető egyenes',frontier(true),'A biztos hozam 4%. Az érintési pontban a szórás 20%, a várható hozam 16,5%, így a meredekség (16,5 − 4)/20 = 0,625. Ez a legnagyobb elérhető Sharpe-ráta.'),
+    '08i12':()=>ex('A kockázatos kosár közös, a súlya eltér',stacks([['Óvatosabb befektető',[[70,'Betét 70%',N],[30,'Közös kosár 30%',B]],'100%'],['Több kockázatot vállal',[[20,'Betét 20%',N],[80,'Közös kosár 80%',B]],'100%']]),'A kék részen belül ugyanazokat az eszközöket tartják ugyanabban az arányban. A teljes vagyonból más összeget bíznak erre a kosárra.'),
+    '08e01':()=>fig('A teljes hozam két része',stacks([['200-ról 220-ra nőtt az index',[[10,'Árfolyamhozam 10%',B],[3,'Osztalékhozam 3%',G]],'13%']]),'A 20 pontos emelkedést a 200-as kezdőértékhez méred. Az árindexből hiányzó osztalék 3 százalékponttal egészíti ki a hozamot.'),
+    '08e02':()=>ex('Hány kosárra elég a pénzed?',bands([['Induló pénz',100,N,'100 Ft'],['Kosár új ára',110,A,'110 Ft'],['Pénz év végén',121,B,'121 Ft']]),'A végén megveszel egy kosarat 110 Ft-ért, és marad 11 Ft. Ez egy újabb kosár tizede, így a vásárlóerő 10%-kal nőtt.'),
+    '08e03':()=>ex('Az esés már a magasabb összeget felezi',cols([['Indulás',[100],100,N],['+50%',[150],150,G],['−50%',[75],75,R]]),'100-ról indulva előbb 50-et nyersz, majd 75-öt veszítesz. A végeredmény 75, azaz a kezdővagyon háromnegyede.'),
+    '08e04':()=>fig('A két kimenet súlya a várható hozamban',bridge([['75% × 12%',9,G,'+9 százalékpont'],['25% × (−4%)',-1,R,'−1 százalékpont']],'Várható hozam','%'),'A kedvező eset 9 százalékponttal emeli, a veszteséges 1 százalékponttal csökkenti a várható hozamot.'),
+    '08e06':()=>ex('Csökkenő korreláció, változatlan várható hozam',riskMix(),'Fele-fele súlyokkal, 10% és 20% szórással, 8% és 12% várt hozammal számolunk. A korrelációt 0,8-ról 0,2-re állítva a szórás 14,32%-ról 12,04%-ra csökken.'),
+    '08e07':()=>fig('A két súlyozott szórás egyenlő a mélyponton',riskCancel(),'A kosár kétharmada az A, egyharmada a B papír. A ⅔ × 10% éppen ugyanakkora, mint az ⅓ × 20%. A −1 korreláció miatt a két hatás ellentétes irányú.'),
+    '08e08':()=>fig('Tökéletes együttmozgásnál a két rész összeadódik',stacks([['Szórás 50–50%-os súlyokkal',[[5,'A · 0,5 × 10% = 5%',B],[10,'B · 0,5 × 20% = 10%',G]],'15%']]),'A +1-es korreláció miatt a két rész azonos irányba hat. A portfólió szórása éppen a súlyozott átlag.'),
+    '08e10':()=>fig('Azonos hozammal balra léphetsz P-ből',plot({
+      x:[12,24,[14,16,18,20,22],'Szórás (%)'],y:[8,14,[9,10,11,12,13],'Várható hozam (%)'],
+      lines:[['Azonos 11%-os hozam',N,[[16,11],[18,11]],true]],
+      dots:[[18,11,R,'square'],[16,11,G],[18,10,N],[14,9,N],[22,13,N]],rules:[['x',16,G],['x',18,R]],
+      alt:'A P portfólió 18%-os szórása mellett 11%-ot várunk. A tőle balra eső pont ugyanezt a hozamot 16%-os szórással kínálja.'
+    }),'A négyzet P. A tőle balra lévő zöld pontnál ugyanaz a 11% a várható hozam, miközben a szórás 18%-ról 16%-ra csökken.'),
+    '08e11':()=>fig('A meredekebb egyenesé a nagyobb Sharpe-ráta',plot({
+      x:[0,22,[0,6,12,16,20],'Szórás (%)'],y:[3,16,[4,7,10,13,16],'Várható hozam (%)'],
+      lines:[['X · 0,50',B,[[0,4],[12,10],[22,15]]],['Y · 0,45',A,[[0,4],[20,13],[22,13.9]],true]],
+      dots:[[0,4,N],[12,10,B],[20,13,A]],rules:[['x',12,B],['x',20,A]],
+      alt:'A 4%-os biztos hozamtól X felé 6/12, Y felé 9/20 a meredekség. X meredekebb.'
+    }),'Az X pont 12% szórásnál 10% hozamot, az Y pont 20% szórásnál 13%-ot ad. X minden egységnyi szórásért több várható többlethozamot kínál.'),
+    '08e12':()=>fig('A vagyonod mekkora része ingadozik?',stacks([['A teljes befektetés',[[60,'Érintési portfólió 60%',B],[40,'Biztos betét 40%',N]],'100%']]),'A 20%-os szórás csak a kék részre jut. A teljes vagyonra vetítve így 20% × 0,60 = 12% a szórás.'),
+    '08i05':()=>ex('A skála változik, az együttmozgás iránya marad',wrap('Twin',
+      plot({x:[-3,3,[-2,0,2],'A hozama (%)'],y:[-4,4,[-3,0,3],'B hozama (%)'],dots:[[-2,-3,B],[0,0,B],[2,3,B]],alt:'A három egyformán valószínű pont egy emelkedő egyenesen van. A korreláció plusz egy.'})+
+      plot({x:[-3,3,[-2,0,2],'A hozama (%)'],y:[-8,8,[-6,0,6],'B hozama megduplázva (%)'],dots:[[-2,-6,G],[0,0,G],[2,6,G]],alt:'B minden hozamát megduplázzuk. A kovariancia kétszereződik, a korreláció továbbra is plusz egy.'})),
+      'A három helyzet egyformán valószínű. Ha B értékeit duplázod, a kovariancia és B szórása is duplázódik. A két hatás az osztáskor kiesik, így mindkét ábrán ρ = +1.'),
+
+'09i01':()=>ex('Mennyire érzékeny a részvény a piacra?',plot({
+      x:[-4,4,[-4,-2,0,2,4],'Piaci hozam változása (százalékpont)'],y:[-7,7,[-6,-3,0,3,6],'Becsült hozamváltozás (százalékpont)'],
+      lines:[['β = 0,5',N,[[-4,-2],[4,2]],true],['β = 1,5',B,[[-4,-6],[4,6]]]],
+      dots:[[2,1,N],[2,3,B]],rules:[['x',2,N]],
+      alt:'Ha a piac hozama két százalékponttal nő, a 0,5-ös béta egy, az 1,5-ös béta három százalékpontos várható elmozdulást jelent.'
+    }),'Ha a piac 2 százalékponttal jobban teljesít, a laposabb egyenes mentén 1, a meredekebb mentén 3 százalékpont a becsült emelkedés.'),
+    '09i03':()=>ex('A piaci érték dönti el a súlyt',stacks([['Három kockázatos eszköz piaca',[[60,'A · 60 milliárd Ft',B],[30,'B · 30 milliárd Ft',G],[10,'C · 10 milliárd Ft',A]],'100 milliárd Ft']]),'Ebből a piacból egy 100 Ft-os kosárba 60 Ft-nyi A, 30 Ft-nyi B és 10 Ft-nyi C kerülne.'),
+    '09i04':()=>ex('A két biztos tájékozódási pont az SML-en',sml(null,3,6,1),'A 0 bétájú kockázatmentes eszköz hozama itt 3%. A piac bétája 1, így a 6 százalékpontnyi piaci prémium egészét megkapja.'),
+    '09i05':()=>ex('A varianciák adódnak össze',stacks([['Teljes variancia',[[144,'Piaci rész 12² = 144',B],[81,'Egyedi rész 9² = 81',G]],'225']]),'Százalékpontokban számolva a két szórás 12 és 9. A teljes szórás √225 = 15 százalékpont, mert a két rész korrelálatlan.'),
+    '09i06':()=>ex('A béta az illesztett egyenes meredeksége',plot({
+      x:[-5,5,[-4,-2,0,2,4],'Piac hozama (%)'],y:[-7,9,[-6,-3,0,3,6,9],'Részvény hozama (%)'],
+      lines:[['Illesztett egyenes',B,[[-5,-6.5],[5,8.5]]],['2 jobbra, 3 felfelé',G,[[0,1],[2,1],[2,4]],true]],
+      dots:[-.5,1,-1,.5,0,.5,-1,1,-.5].map((e,i)=>[i-4,1+1.5*(i-4)+e,N]),
+      alt:'A megfigyelések köré illesztett egyenesen a piac 0%-ról 2%-ra változásához a részvény 1%-ról 4%-ra emelkedése tartozik, így a béta 1,5.'
+    }),'A piaci hozam 2 százalékpontos emelkedéséhez az egyenesen 3 százalékpont társul. A becsült béta 3/2 = 1,5. A pontok ettől még szóródhatnak az egyenes körül.'),
+    '09i08':()=>ex('Hogyan skálázza a béta a prémiumot?',bands([['β = 0,5',3,N,'3%'],['Piac · β = 1',6,B,'6%'],['β = 1,5',9,G,'9%']]),'A sávok csak a biztos hozam feletti részt mutatják. A teljes elvárt hozamhoz a kockázatmentes kamatot még hozzá kell adni.'),
+    '09i09':()=>ex('Bétából elvárt hozam az SML-en',sml('09i09',3,6,.5),'A biztos hozam 3%, a piaci prémium 6 százalékpont. Ha a bétát 0,5-del emeled, a vonalon 3 százalékponttal kerülsz feljebb.'),
+    '09i10':()=>ex('A becslés az SML fölött van',alphaChart(true),'A négyzet 13%-os becslést jelez, az alatta lévő pontban az elvárás 11%. A 2 százalékpontos előny a megadott feltevésekkel alulértékeltségre utal.'),
+    '09e01':()=>fig('Az 1,5-ös béta másfélszeres prémiumot ad',sml('09e01',3,6,1.5),'A piaci pont β = 1-nél 9%-on van. Az 1,5-ös bétához még 3 százalékpont hozzáadódik, így az elvárt hozam 12%.'),
+    '09e02':()=>ex('A részvény ingadozik, de a piaci érzékenysége nulla',plot({x:[0,12,[0,3,6,9,12],'Piaci hozam (%)'],y:[-30,35,[-21,4,29],'Részvényhozam (%)'],lines:[['Átlaghozam 4%',B,[[0,4],[12,4]],true]],dots:[[3,-21,N],[3,29,B],[9,-21,N],[9,29,B]],alt:'A négy egyforma esélyű helyzetben a részvény mindkét piaci hozamnál 25 százalékponttal tér el a 4%-os átlagtól felfelé vagy lefelé.'}),'A négy helyzet egyformán valószínű. A részvény mindkét piaci hozamnál −21%-ot vagy +29%-ot adhat. Az átlag 4%, a szórás 25%, a béta mégis nulla.'),
+    '09e03':()=>fig('Negatív bétával a biztos hozam alá kerülsz',sml('09e03',5,6,-.5),'β = 0 mellett 5% a hozam. Fél egységgel balra a prémium −3 százalékpont, ezért marad 2%.'),
+    '09e04':()=>fig('A biztos hozam rögzített, a vonal meredekebb lesz',shiftSml('09e04'),'A két egyenes β = 0-nál ugyanabból a 3%-ból indul. β = 1,4 mellett az elvárt hozam 10%-ról 11,4%-ra emelkedik.'),
+    '09e05':()=>ex('A két egyenes a piaci pontban metszi egymást',shiftSml('09e05'),'A piaci hozam itt végig 9%, a biztos hozam 3%-ról 4%-ra nő. β = 1-nél nincs változás. β = 1,5-nél az új egyenes 0,5 százalékponttal lejjebb kerül.'),
+    '09e06':()=>fig('Mennyit ad a két papír a kosár bétájához?',stacks([['Összesített béta',[[.2,'0,40 × 0,5 = 0,2',B],[.9,'0,60 × 1,5 = 0,9',G]],'1,1']]),'A második papír a pénz 60%-át kapta, de a teljes béta több mint négyötödét adja.'),
+    '09e07':()=>fig('100 egységnyi saját pénzre 130 egységnyi kitettség jut',stacks([['Források',[[100,'Saját pénz 100',B],[30,'Biztos hitel 30',A]],'130'],['Befektetés',[[130,'Piaci portfólió 130',G]],'130']]),'A piac 1%-os elmozdulása 1,3 egységgel változtatja a pozíció értékét. A saját 100-hoz mérve ez 1,3%, ezért a béta 1,3.'),
+    '09e08':()=>fig('A szórásarányt a korrelációval súlyozod',bands([['Piaci szórás',15,N,'15%'],['Részvény szórása',30,B,'30%'],['Piaccal közös rész szórása',12,G,'12%']]),'A közös rész szórása itt 0,4 × 30% = 12%. Ezt a piac 15%-os szórásával osztva lesz a béta 0,8.'),
+    '09e09':()=>fig('A 25%-os szórás felbontása négyzetekkel',stacks([['Teljes variancia',[[225,'Piaci 15² = 225',B],[400,'Egyedi 20² = 400',G]],'25² = 625']]),'A 625-ből 225 a piaci rész. A maradék 400 még variancia, így az egyedi szóráshoz gyököt kell vonni. Az eredmény 20%.'),
+    '09e10':()=>fig('A 8%-os becslés az SML alatt van',alphaChart(false),'A négyzet a becsült 8%, a fölötte lévő pont a bétához tartozó 11%. A becslés 3 százalékponttal marad el az elvárt hozamtól. A becslés mellett a mai ár túl magas.'),
+    '09e11':()=>ex('Ugyanaz a részvény két kockázati tengelyen',smlVsCml(),'A zöld négyzet mindkét ábrán ugyanaz a 9%-os részvény. A β = 1 megmagyarázza a 9%-ot. A teljes, 25%-os szóráshoz viszont a CML-en 13% tartozna. A különbséget az egyedi kockázat okozza.'),
+    '09e12':()=>fig('Ha drága a hitelből növelt piaci kitettség',flow([['Nagyobb kitettség','Magasabb béta',B],['Nő a kereslet','Az ár emelkedhet',A],['Azonos kifizetések','Kisebb várt hozam',G]]),'A kereslet növekedése emelheti a mai vételárat. Így a magas bétájú részvény várt hozama a CAPM szerinti szint alá kerülhet.'),
+
+'10i03':()=>fig('Milyen információig terjed a félerős hatékonyság?',layers(1),'Az árfolyamtörténeten kívül a közzétett beszámolók és a nyilvános hírek is ide tartoznak. Egy még titkos tárgyalás tartalma már kívül esik ezen a körön.'),
+    '10i04':()=>fig('Egymásba ágyazott információkörök',layers(),'A külső keret minden belső szintet tartalmaz. Az erős forma ezért magában foglalja a félerőset, azon keresztül pedig a gyengét is.'),
+    '10i05':()=>ex('Mi marad a referenciahozam levonása után?',bridge([['Tényleges hozam',7,B,'+7%'],['Referencia levonása',-4,N,'−4%']],'Abnormális hozam','%'),'A papír 7%-ot emelkedett, ebből a szokásos piaci és kockázati hatások 4%-ot indokolnak. A fennmaradó 3 százalékpont az eseményvizsgálatban mért többlet.'),
+    '10i07':()=>ex('Hogyan alakul a teljes vagyon kifizetéskor?',stacks([['Kifizetés előtt',[[100,'Részvény 100',B]],'100'],['Kifizetés után',[[90,'Részvény 90',B],[10,'Készpénz 10',G]],'100']]),'Változatlan beruházási és hitelpolitika mellett a részvényből kivont összeg készpénzként jelenik meg a tulajdonosnál.'),
+    '10i08':()=>fig('Melyik napon jár még az osztalék?',time([['Utolsó jogosító nap','Vétel joggal',G],['Ex-dividend nap','Vétel jog nélkül',B],['Kifizetés','A jogosult pénzt kap',N]]),'Ha a jog leválásakor veszed meg a papírt, a mostani osztalék már a korábbi tulajdonost illeti.'),
+    '10i09':()=>ex('Az arány megmarad, amikor mindenki több papírt kap',stacks([['Kiosztás előtt',[[2,'Nálad 2 db',B],[8,'Másoknál 8 db',N]],'2/10 = 20%'],['Kiosztás után',[[4,'Nálad 4 db',B],[16,'Másoknál 16 db',N]],'4/20 = 20%']]),'Ha minden részvényre egy új jut, a saját darabszámod és a teljes darabszám is duplázódik. A kék rész aránya változatlan.'),
+    '10i10':()=>ex('Ugyanaz az ár kevesebb részvényre',bands([['Visszavásárlás előtt',500,B,'50 × 10'],['Visszavásárlás után',400,G,'40 × 10']]),'A cég 100-at költ tíz darab részvényre. A teljes saját tőke 500-ról 400-ra csökken, az egy papírra jutó érték továbbra is 10.'),
+    '10e01':()=>fig('A záróárak már a legbelső körben benne vannak',layers(2),'A múltbeli árfolyamokból kiinduló szabályhoz nincs szükség vállalati hírekre vagy belső adatokra. Ezért már a gyenge forma is érintett.'),
+    '10e02':()=>fig('A még titkos információ csak a külső körben van',layers(0),'A félerős forma az információ nyilvánosságra kerülésétől veszi azt figyelembe. A korábbi, kizárólag belső előny az erős formát cáfolja.'),
+    '10e03':()=>fig('Mi volt az új hír a piac számára?',bands([['Beárazott növekedés',30,N,'+30%'],['Bejelentett növekedés',20,B,'+20%'],['Meglepetés',-10,R,'−10 százalékpont']]),'A profit valóban nőtt. A várakozáshoz képest viszont 10 százalékponttal gyengébb a növekedés. A részvényár esésének mértéke ebből még nem számítható ki.'),
+    '10e04':()=>fig('A költség átlépi a teljes árkülönbséget',bridge([['Érték − ár',.1,B,'+0,10'],['Ügyleti költség',-.15,R,'−0,15']],'Nettó eredmény'),'A költség sávja a nulla vonalán is túlnyúlik. Még a teljes 0,10-es eltérést kihasználva is 0,05 egység lenne a veszteség.'),
+    '10e05':()=>fig('Pozitív árfolyamváltozás, negatív meglepetés',bands([['Indokolt hozam',3,N,'+3%'],['Tényleges hozam',2,B,'+2%'],['Eltérés',-1,R,'−1 százalékpont']]),'A két pozitív hozam különbségét a ténylegesből indulva számold. Az eseménynapi eredmény 1 százalékponttal elmaradt a mércétől.'),
+    '10e06':()=>fig('A 2 000 Ft-os érték felosztása leváláskor',stacks([['Egy részvényhez tartozó érték',[[1850,'Ex-dividend ár 1 850 Ft',B],[120,'Rendes osztalék 120 Ft',G],[30,'Rendkívüli osztalék 30 Ft',A]],'2 000 Ft']]),'Mindkét osztalékjog egyszerre válik le. A két kisebb szakasz együttesen 150 Ft, ennyivel csökken az ár.'),
+    '10e07':()=>ex('A bejelentés és a leválás két külön esemény',time([['Előtte','1 000 Ft',B],['Bejelentés','1 000 Ft',B,'a várt 100 Ft'],['Leválás','900 Ft',G,'a jog lekerül']]),'A 100 Ft-os osztalékot már várták. Az ár akkor változik mechanikusan, amikor az új vevőt már nem illeti meg ez az összeg.'),
+    '10e08':()=>fig('Ugyanakkora csomag több darabra osztva',blocks([['10 × 1 100 Ft',10,'11 000 Ft',B],['11 × 1 000 Ft',11,'11 000 Ft',G]]),'Minden téglalap egy részvény. A második sorban eggyel több van, így ugyanaz a 11 000 Ft kisebb darabokra oszlik.'),
+    '10e09':()=>fig('Hová kerül a 20 visszavásárolt részvény értéke?',stacks([['Visszavásárlás előtt',[[1000,'100 részvény × 10',B]],'1 000'],['A művelet után',[[800,'80 részvény × 10',B],[200,'Az eladóknál 200 pénzben',G]],'800 + 200']]),'A cégben a kék 800 marad. A 200 az eladó tulajdonosoké, így az egy forgalomban maradó részvényre jutó érték 800/80 = 10.'),
+    '10e10':()=>ex('Így készíthetsz magadnak osztalékot',stacks([['Eladás előtt',[[10,'10 részvény',B]],'1 000 Ft'],['Egy részvény eladása után',[[9,'9 részvény értéke 900 Ft',B],[1,'Készpénz 100 Ft',G]],'1 000 Ft']]),'Darabonként 100 Ft-os áron egy részvényt pénzzé tettél. A vállalatnak ehhez nem kellett osztalékot fizetnie.'),
+    '10e11':()=>fig('Milyen áron adhatók el az új papírok?',flow([['Régi papír joggal','1 000 Ft',N],['Leválik az osztalék','−100 Ft',A],['Új papír jog nélkül','900 Ft',G]]),'Az új befektető darabonként 900 Ft-ot fizet. A 900 000 Ft-hoz pontosan 1 000 ilyen részvényt kell eladni.'),
+    '10e12':()=>ex('Egyszeri többlet változatlan alapszint mellett',cols([['Előző év',[50,0]],['Most',[50,30]],['Jövőre',[50,0]]],[['Rendes osztalék',B],['Rendkívüli osztalék',G]]),'A szokásos 50 megmaradhat. Az eszközeladásból kifizetett 30 külön jelenik meg, így nem kell a rendszeres összeget jövőre visszavágni.'),
+
+'11i02':()=>ex('Minden eszközt a tulajdonosok finanszíroznak',stacks([['Eszközök',[[100,'A vállalat eszközei',B]],'100'],['Források',[[100,'Kizárólag saját tőke',G]],'100']]),'Hitel nélkül a részvényeseké az összes kockázat és hozam. A súlyuk 100%, ezért rA = rE.'),
+    '11i03':()=>ex('Mekkora részt viselnek a finanszírozók?',stacks([['Piaci súlyok',[[25,'Hitel 25%',A],[75,'Saját tőke 75%',B]],'100%']]),'0,2-es hitelbéta és 1,4-es részvénybéta mellett az eszközbéta 0,25 × 0,2 + 0,75 × 1,4 = 1,10.'),
+    '11i04':()=>ex('Mindkét súly nevezőjében a teljes érték van',stacks([['V = D + E',[[30,'Hitel D = 30',A],[70,'Saját tőke E = 70',B]],'V = 100']]),'A két arány itt 30/100 és 70/100. A teljes sáv 100%-át kapod vissza, ha összeadod a súlyokat.'),
+    '11i06':()=>ex('Az ígéret és a várható fizetés nem ugyanaz',fork('Ma 100-at adsz kölcsön',[['90% eséllyel rendben fizet','110 érkezik',G],['10% eséllyel csak részben fizet','60 érkezik',R]]),'Egy év múlva átlagosan 0,9 × 110 + 0,1 × 60 = 105 várható. Ez 5%-os várható hozam, miközben az ígért fizetésből 10% adódna.'),
+    '11i07':()=>ex('MM I. szerint a teljes érték változatlan',stacks([['Hitel nélkül',[[100,'Saját tőke 100',B]],'V = 100'],['Több hitellel',[[40,'Hitel 40',A],[60,'Saját tőke 60',B]],'V = 100']]),'Azonos eszközök és adómentes tökéletes piac mellett a teljes sáv hossza ugyanaz marad. A finanszírozók között változik a felosztás.'),
+    '11i08':()=>ex('MM II. állandó hitelköltségnél',mmChart(null,false),'Ha az eszközhozam 12% és a hitelköltség 6%, a részvényesi egyenes 12%-ról indul. A D/E minden egy egységnyi növekedése 6 százalékponttal emeli az elvárást.'),
+    '11i09':()=>ex('Kevesebb részvényre nagyobb ingadozás jut',epsChart('11i09'),'Az egyszerű, adómentes példában a cég hitelből visszavásárol 50-et a 100 részvényéből. Az éves kamat 5. Ha az EBIT eggyel változik, az EPS változása 0,01 helyett 0,02.'),
+    '11i10':()=>ex('Ha a hitel is kockázatosabbá válik',mmChart(null,true),'Ebben a példában az eszközök hozama 12%. D/E = 2 mellett a 6%-os fix hitellel 24% a részvényesi elvárás. Ha a hitel költsége 8%-ra nő, az elvárás 20%.'),
+    '11i11':()=>fig('A kamat adóelőnye csak a hitel ágán jelenik meg',fork('Adózás utáni WACC',[['Hitel hozzájárulása','D/V × hitelköltség × (1−T)',A],['Részvény hozzájárulása','E/V × részvényesi hozamelvárás',B]]),'A két ág eredményét add össze. A teljes WACC újbóli szorzása (1−T)-vel a saját tőke költségét is tévesen csökkentené.'),
+    '11i12':()=>ex('Ki veszi fel a hitelt?',fork('100 értékű eszköz, 60 saját pénz',[['A vállalat vesz fel 40 hitelt','A részvényesé a maradék',B],['A befektető vesz fel 40 hitelt','A saját hitelét törleszti',G]]),'Ha azonosak a hitelfeltételek, ugyanabból az eszközpénzáramból mindkét úton ugyanazt a törlesztést kell levonni.'),
+    '11e01':()=>ex('A túl alacsony hozam rossz döntéshez vezethet',plot({
+      x:[6,16,[6,9,11,13,16],'Diszkontráta (%)'],y:[-5,6,[-4,-2,0,2,4,6],'NPV (egység)'],
+      lines:[['NPV',B,sample(6,16,r=>111/(1+r/100)-100)]],dots:[[9,111/1.09-100,G],[13,111/1.13-100,R]],rules:[['x',9,G],['x',13,R]],
+      alt:'Ha a projekt 100-ba kerül és egy év múlva 111-et fizet, az NPV 9%-kal plusz 1,83, a helyes 13%-kal mínusz 1,77.'
+    }),'Ha a mai kiadás 100, a jövő évi bevétel 111, akkor 9%-nál az NPV +1,83. A kockázathoz illő 13%-nál viszont −1,77.'),
+    '11e02':()=>fig('A piaci értékekből épül fel a 100-as összeg',stacks([['Piaci összérték',[[40,'Hitel 40',A],[60,'Saját tőke 60',B]],'100']]),'A 80-as könyv szerinti adatot hagyd ki a súlyozásból. A részvények piaci része 60 a 100-ból.'),
+    '11e03':()=>fig('Fele-fele súlyú források bétája',stacks([['Hozzájárulás az eszközbétához',[[.1,'Hitel 0,5 × 0,2 = 0,1',A],[.7,'Részvény 0,5 × 1,4 = 0,7',B]],'0,8']]),'A két finanszírozó ugyanannyi tőkét biztosít, de a 0,8-as eszközbétából a részvényesek viselnek nagyobb részt.'),
+    '11e04':()=>fig('Mihez méred a 30 egység hitelt?',stacks([['A teljes vállalat',[[30,'D = 30',A],[70,'E = 70',B]],'V = 100']]),'D/V esetén a teljes 100 az osztó. Az MM II. képletében D/E kell, így csak a kék 70-hez méred a 30-at.'),
+    '11e05':()=>fig('A részvényes hozama D/E = 0,5 mellett',mmChart('11e05',false),'A 12%-os eszközhozam és a 6%-os hitelköltség különbsége 6 százalékpont. Ennek felét kell a 12%-hoz hozzáadni.'),
+    '11e06':()=>fig('Az 500 milliós vállalat a visszavásárlás után',stacks([['Előtte',[[500,'Saját tőke 500 millió',B]],'V = 500'],['Utána',[[200,'Hitel 200 millió',A],[300,'Saját tőke 300 millió',B]],'V = 500']]),'A felvett 200 millió teljesen kiment az eladó részvényeseknek. A vállalatban az eredeti eszközök maradtak.'),
+    '11e07':()=>ex('A magasabb EPS mögött nagyobb kockázat lehet',epsChart(null),'Ha az EBIT 15, az EPS a visszavásárlás után 0,15 helyett 0,20. Ha az EBIT 5-re esik, a 0,05 helyett már nulla marad. A részvényes a rosszabb év következményét is viseli.'),
+    '11e08':()=>fig('Az összes piaci kockázatot a részvényesek viselik',stacks([['D/E = 1',[[50,'Hitel · β = 0',A],[50,'Saját tőke · β = 1,8',B]],'Fele-fele súly']]),'A kockázatmentes fél nem ad hozzá a bétához. A másik félnek ezért kétszeres bétát kell hordoznia ahhoz, hogy az átlag 0,9 legyen.'),
+    '11e09':()=>fig('Két lépés a 10%-tól a WACC-ig',flow([['Adózás előtt','10%',N],['20% adó után','10% × 0,8 = 8%',B],['40% hitelsúllyal','3,2 százalékpont',G]]),'A 8% az adózás utáni hitelköltség. Ennek csak a 40%-a kerül bele a vállalati átlagba.'),
+    '11e10':()=>fig('Hogyan adódik össze a 10%-os WACC?',stacks([['Súlyozott hozzájárulások',[[9,'Saját tőke 0,75 × 12% = 9%',B],[1,'Hitel 0,25 × 4% = 1%',A]],'10%']]),'A hitel a vállalat negyedét finanszírozza. Kisebb költsége miatt a 10%-os átlagból csak 1 százalékpontot ad.'),
+    '11e12':()=>ex('Mindkét finanszírozói csoportból 2% a tiéd',fork('A vállalat 100-at fizet ki',[['A hitelezőké 40','A te részed 40 × 2% = 0,8',A],['A részvényeseké 60','A te részed 60 × 2% = 1,2',B]]),'Ha az összes kifizetés 100, a tied 0,8 + 1,2 = 2. Bármilyen a két csoport aránya, mindkettőből 2%-ot kapva az egésznek is 2%-a jut neked.'),
+    '11e11':()=>ex('Az üzleti kockázat változása nélkül is nőhet a részvénybéta',grid(['Kockázatmentes hitel','Korábban','Később'],[['D/E','0,25','1'],['Részvénybéta','1,0','1,6'],['Eszközbéta','0,8','0,8']]),'Nulla hitelbéta mellett a részvénybétát 1 + D/E-vel osztva mindkét időpontban 0,8-at kapsz. A becslések bizonytalanságát ezután is ellenőrizd.'),
+
+'12i02':()=>ex('Mekkora a hiány a jó beruházásokhoz?',stacks([['Beruházási igény',[[70,'Belső forrás 70',B],[30,'Hiány 30',A]],'100']]),'Ha csak 70-et termelt meg a cég, 30 értékű beruházásra még forrás kell. Külső pénz nélkül a megvalósítás egy része elmaradhat.'),
+    '12i03':()=>ex('A részvényes a hitelező után kap pénzt',stacks([['Gyengébb év',[[60,'Hitelező 60',A],[10,'Tulajdonos 10',B]],'70'],['Jobb év',[[60,'Hitelező 60',A],[50,'Tulajdonos 50',B]],'110']]),'A szerződéses 60-at mindkét helyzetben ki tudja fizetni a cég. A két év közötti 40-es különbség így teljesen a tulajdonoshoz kerül.'),
+    '12i04':()=>fig('Mi lehet az átváltható kötvényből?',fork('Kezdetben kötvény',[['Nincs átváltás','Hitelezői követelés marad',A],['A feltételek szerint átváltják','A befektető részvényessé válik',B]]),'Az átváltási jog adja a részvényhez vezető második lehetőséget. A papír induláskor még hitelviszonyt testesít meg.'),
+    '12i05':()=>ex('Azonos osztalék, eltérő szavazati jog',grid(['Egy részvény','A osztály','B osztály'],[['Osztalék','50 Ft','50 Ft'],['Szavazat','1','10']]),'Egy-egy papír ugyanannyi pénzt fizet, de a második tízszer akkora súllyal számít egy szavazáskor.'),
+    '12i08':()=>fig('Ki áll a megtakarító és a vállalat között?',fork('Megtakarító pénze',[['Közvetlenül vállalati kötvényt vesz','A vállalat tartozik neki',B],['Bankbetétet helyez el','A bank tartozik neki',G]]),'A bank a betét mellett saját nevében külön hitelt adhat a cégnek. Ebben az esetben két külön követelés keletkezik.'),
+    '12i12':()=>fig('Kinek a számlájára érkezik az IPO bevétele?',fork('A nyilvános ajánlat vevője fizet',[['Új részvényt vásárol','A vállalat kapja a pénzt',G],['Meglévő részvényt vásárol','Az eladó tulajdonos kapja a pénzt',B]]),'Mindkét út szerepelhet ugyanabban az ajánlatban. Friss vállalati forrást csak az első ad.'),
+    '12e01':()=>fig('Ugyanaz a tulajdonos két különböző szerepben',fork('A vállalat nézőpontja',[['Megtermelt pénzből gépet vesz','Belső forrás',B],['Tagi kölcsönt kap','Külső forrás, hiteltartozás',A]]),'A tagi kölcsönnél új pénz érkezik a vállalathoz, és visszafizetési kötelezettség is keletkezik.'),
+    '12e02':()=>fig('A vállalatok oldaláról nézett részvényügyletek',bridge([['Kibocsátás',90,G,'+90'],['Visszavásárlás',-125,R,'−125']],'Nettó kibocsátás'),'A visszavásárlás 35-tel nagyobb a beáramlásnál. Ami a vállalatoknál −35, az a tulajdonosoknál +35.'),
+    '12e03':()=>fig('Az alapító 20%-os tulajdona többségi szavazatot ad',stacks([['Osztalékjog',[[20,'Alapító 20%',B],[80,'Többiek 80%',N]],'20 / 100'],['Szavazati arány',[[200/2.8,'Alapító 71,43%',B],[80/2.8,'Többiek 28,57%',N]],'200 / 280']]),'100 részvényből 20 az alapítóé, ez 20 × 10 = 200 szavazat. A további 80 részvény együtt 80 szavazatot ad.'),
+    '12e04':()=>fig('Melyik kifizetéshez kell devizát váltani?',fork('Euróban befolyó bevétel',[['Euróhitel törlesztése','EUR → EUR, közvetlenül fizethető',G],['Forintbérek kifizetése','EUR → Ft, számít az árfolyam',A]]),'A hitelre szánt eurót felhasználhatod átváltás nélkül. A forintbérhez szükséges euró mennyisége viszont függ az árfolyamtól.'),
+    '12e05':()=>fig('A pénz útja a bankon keresztül',flow([['Háztartás','Betétet helyez el',B],['Bank','Hitelt folyósít',A],['Vállalat','Hitelt kap',G]]),'Visszafizetéskor az irány megfordul. A vállalat a banknak törleszt, a betétes a banktól kérheti vissza a pénzét.'),
+    '12e07':()=>fig('Miért érdemes két részletben befektetni?',fork('Az első részletből prototípus készül',[['A prototípus működik','Megnyílhat a következő részlet',G],['A prototípus nem működik','A befektető megállhat',A]]),'A második részletről már a fejlesztés eredményének ismeretében döntenek.'),
+    '12e08':()=>fig('A 100 millió Ft két külön címzetthez kerül',stacks([['A teljes ajánlat',[[60,'Új részvények · cég 60 millió',G],[40,'Régi részvények · eladó 40 millió',B]],'100 millió Ft']]),'A vállalat a saját 60 000 új papírját adja el darabonként 1 000 Ft-ért. A másik 40 000 részvény eladásából a régi tulajdonos kap pénzt.'),
+    '12e09':()=>fig('Melyik két ár különbsége a spread?',time([['A cég kap','950 Ft',N],['Ajánlati ár','1 000 Ft',B,'+50 Ft spread'],['Első záróár','1 080 Ft',G,'+80 Ft áremelkedés']]),'Az első 50 Ft a közvetítő árrése. A következő 80 Ft már az ajánlati áron vásárló befektető árfolyamnyeresége.'),
+    '12e10':()=>fig('Mikor derülhet ki az alulárazás?',time([['Kibocsátás előtt','Tájékoztató',B,'prospectus'],['Értékesítés','Ajánlati ár',N],['Első tőzsdenap','Magasabb záróár',G,'lehetséges alulárazás']]),'A tájékoztató a döntéshez ad információt. Az alulárazásra az ajánlati és az első piaci ár összevetése utalhat.'),
+    '12e11':()=>ex('Mi tűnik el a Garmin adómentességével?',bands([['20% adókulcs',2,B,'2 egység'],['0% adókulcs',0,N,'0 egység']]),'Ha a levonható kamat 10, akkor 20%-os társasági adónál 2 egység lenne a megtakarítás. Adómentesen ugyanez a kamat nulla társasági adót takarít meg.'),
+    '12e12':()=>ex('Garmin fix és emelkedő hitelköltséggel',mmChart('12e12',true),'Az eszközhozam a példában végig 12%. Az egyik hitelköltség fix 6%, a másik minden egységnyi D/E-emelkedéssel 1 százalékponttal nő. Az rE = rA + (rA − rD) × D/E képletet mindkét pályán újra alkalmazni kell.'),
+
+  };
+  return id=>Object.hasOwn(cards,id)?'<figure class="vf" data-visual="'+id+'">'+cards[id]()+'</figure>':'';
+})();
+
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const main=$('#main'),topbar=$('#top'),foot=$('#foot'),modal=$('#dialog');
 const ic=(id,size=20,cls='')=>'<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="ic '+cls+'">'+(icons[id]||'')+'</svg>';
@@ -1915,7 +2790,7 @@ function feedback(t,full=false){
   return '<div class="feedback '+(ok?'good':'bad')+'" '+(full?'':'id="feedback" tabindex="-1"')+'><div class="fbTitle">'+
     (ok?ic('CircleCheck',20)+'Helyes válasz!':ic('CircleX',20)+withArticle(letter)+' válasz a helyes.')+
     '</div>'+(ok?'':'<p class="specific">'+math(q.h[t.pick])+'</p>')+
-    '<p class="why">'+math(q.e)+'</p><details class="other"><summary>'+ic('ChevronDown',16)+'Miért hibás a többi válasz?</summary><div>'+others+'</div></details>'+
+    '<p class="why">'+math(q.e)+'</p>'+theoryVisual(q.id)+'<details class="other"><summary>'+ic('ChevronDown',16)+'Miért hibás a többi válasz?</summary><div>'+others+'</div></details>'+
     refrow(q)+'</div>';
 }
 function examBar(s){
