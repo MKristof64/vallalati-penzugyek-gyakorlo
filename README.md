@@ -1,10 +1,10 @@
 # Vállalati pénzügyek
 
-**[Gyakorlás indítása a böngészőben](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/)**
+**[Elméleti tesztek](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/)** · **[Számolós feladatok](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos)**
 
 A 12 hét mindegyikéhez 24 kérdés tartozik. Hetenként 12 feladatban négy hasonló állítás közül kell kiválasztanod az igazat, a másik 12-ben egy helyzetre kell alkalmaznod a tanultakat. Mind a 288 kérdéshez rövid magyarázat tartozik.
 
-## Gyakorlás
+## Elméleti tesztek
 
 1. Válassz hetet az **Elméleti tesztek** fülön. A **Gyorsismétlés** felidézi a legfontosabb összefüggéseket.
 2. A **Gyakorlás indítása** rögtön elindítja a teljes, 24 kérdéses sort. Az **A**, **B**, **C** vagy **D** billentyűvel is válaszolhatsz. Az **Enter** a következő kérdésre lép, az **M** megjelöli a feladatot.
@@ -12,8 +12,24 @@ A 12 hét mindegyikéhez 24 kérdés tartozik. Hetenként 12 feladatban négy ha
 
 A **Próbavizsga** 15 kérdésből áll. A válaszaidat a leadásig módosíthatod. A részletes megoldások a végén jelennek meg.
 
+## Számolós feladatok
+
+Az öt vizsgatémához tíz-tíz önálló szöveges feladat tartozik, összesen 160 alponttal. A korábbi ZH-khoz hasonló felépítésű példákat külön is megtalálod a témák mellett.
+
+| Tananyag | Feladatsor | Mit gyakorolhatsz? |
+| --- | --- | --- |
+| 3. hét | [Kötvények](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek) | Pénzáramok, törlesztés, nettó és bruttó ár, tartási hozam |
+| 4–5. hét | [Részvényértékelés](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/reszvenyek) | Osztalék, növekedési szakaszok, visszaforgatás, PVGO |
+| 8–9. hét | [Portfóliók és CAPM](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/portfolio) | Kovariancia, szórás, béta, hatékonyság, SML és CML |
+| 10. hét | [Osztalékpolitika](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/osztalek) | Árfolyam a kifizetés előtt és után, kibocsátás, visszavásárlás |
+| 11–12. hét | [Tőkeszerkezet](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/tokeszerkezet) | Piaci súlyok, tőkeáttétel, EPS, P/E, MM-tételek és WACC |
+
+Kattints egy feladatra, és számolj papíron. Semmit sem kell beírnod vagy bejelölnöd. A **Mintamegoldás megtekintése** gombbal előhívhatod a szövegből kigyűjtött adatokat, a jelöléseket, a képleteket, a behelyettesítést és az eredmények magyarázatát. Az egyes feladatok pontszámai a gyakorlást segítő javaslatok.
+
+A szem ikon mutatja, melyik megoldást nézted meg. A **Képlettár** az adott témához tartozó összefüggéseket foglalja össze. Nyomtatásnál a megoldás akkor kerül a feladat mellé, ha előtte kinyitod.
+
 ## Mentés és offline használat
 
 Az [index.html](./index.html) fájlt letöltve internet nélkül is gyakorolhatsz. A böngésződben mentett előzmények a **Haladás** fülön érhetők el. A webes és a letöltött változat külön tárolja az adatokat. Átvitelhez használd a **Mentés fájlba**, majd a másik változatban a **Visszatöltés** gombot.
 
-A feladatok a Corvinus 2026/27-es tanévének első félévi tananyaga alapján készült, önálló gyakorlókérdések. A gyakorló nem hivatalos vizsgafelület. A forrásként megjelölt Moodle-oldalakhoz egyetemi hozzáférés szükséges.
+Az önálló gyakorlófeladatok a Corvinus 2026/27-es tanévének első félévi tananyagához készültek. A gyakorló nem hivatalos vizsgafelület. A hivatkozott Moodle-anyagokhoz internet és egyetemi hozzáférés szükséges. A beépített képlettár és az összes megoldás internet nélkül is használható.
