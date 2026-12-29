@@ -1,8 +1,14 @@
 # Vállalati pénzügyek
 
-**[Elméleti tesztek](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/)** · **[Számolós feladatok](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos)**
+**[Elméleti tesztek](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/)** · **[Számolós feladatok](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos)** · **[Összefoglalók](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#osszefoglalok)**
 
 A 12 hét mindegyikéhez 24 kérdés tartozik. Hetenként 12 feladatban négy hasonló állítás közül kell kiválasztanod az igazat, a másik 12-ben egy helyzetre kell alkalmaznod a tanultakat. Mind a 288 kérdéshez rövid magyarázat tartozik.
+
+## Összefoglalók
+
+Minden hét lényegét három rövid pontban és egy ábrán ismételheted át. A [Hetenként](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#osszefoglalok) nézetben lapozhatsz a témák között. Telefonon a hét sorszámára koppintva választhatsz másik hetet. A [Mind a 12 hét](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#osszefoglalok/mind) nézetben az egész anyagot végigolvashatod.
+
+A **Gyorsismétlés** megnyitja a részletes vázlatot a képletekkel. A **Gyakorlás · 24 kérdés** rögtön elindítja a kiválasztott hét teljes kérdéssorát.
 
 ## Elméleti tesztek
 
