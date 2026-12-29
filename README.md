@@ -56,7 +56,9 @@ A [nyomtatható feladatsorban](./komplex-vizsgafeladatok.pdf) oldalanként egy t
 
 Kattints egy feladatra, és számolj papíron. Semmit sem kell beírnod vagy bejelölnöd. A **Mintamegoldás megtekintése** gombbal előhívhatod a szövegből kigyűjtött adatokat, a jelöléseket, a képleteket, a behelyettesítést és az eredmények magyarázatát. Az egyes feladatok pontszámai a gyakorlást segítő javaslatok.
 
-A szem ikon mutatja, melyik megoldást nézted meg. A **Képlettár** az adott témához tartozó összefüggéseket foglalja össze. Nyomtatásnál a megoldás akkor kerül a feladat mellé, ha előtte kinyitod.
+Az **Adatok a feladat szövegéből** részben minden jelölés mellett ott a neve és az értéke. A képletek alatt és a behelyettesítéseknél is látod a jelölések jelentését. Például a [részvényértékelési vizsgafeladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/reszvenyek/11) külön neve van a régi és az új növekedési értéknek, valamint a kettő különbségének. Telefonon a nevek a számítási sorok fölött jelennek meg.
+
+A szem ikon mutatja, melyik megoldást nézted meg. A **Képlettár** az adott téma összefüggéseit és a bennük szereplő jelölések jelentését foglalja össze. Nyomtatásnál a megoldás akkor kerül a feladat mellé, ha előtte kinyitod.
 
 ## Mentés és offline használat
 
