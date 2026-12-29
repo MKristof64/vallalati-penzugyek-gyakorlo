@@ -20,9 +20,11 @@ A **Gyorsismétlés** megnyitja a részletes vázlatot a képletekkel. A **Gyako
 2. A **Gyakorlás indítása** rögtön elindítja a teljes, 24 kérdéses sort. Az **A**, **B**, **C** vagy **D** billentyűvel is válaszolhatsz. Az **Enter** a következő kérdésre lép, az **M** megjelöli a feladatot.
 3. Ha bepipálod az **Elrontott kérdések újra** lehetőséget, a kör végén csak a hibásan megoldott feladatok térnek vissza. A javítás addig tart, amíg mindegyikre jól nem válaszolsz. Az első eredményed megmarad.
 
-A válaszadás után 239 kérdésnél ábra is segít megérteni a megoldást. A 24 interaktív grafikonon csúszkával változtathatod az adatokat. A **Visszaállítás** gombbal visszakapod a kiinduló értékeket. A **Szemléltető példa** felirat jelzi, ha az ábra a feladatban nem szereplő számokat is használ.
+A válaszadás után 246 kérdésnél ábra is segít megérteni a megoldást. A 24 interaktív grafikonon csúszkával változtathatod az adatokat. A **Visszaállítás** gombbal visszakapod a kiinduló értékeket. A **Szemléltető példa** felirat jelzi, ha az ábra a feladatban nem szereplő számokat is használ.
 
-A **Próbavizsga** 15 kérdésből áll. A válaszaidat a leadásig módosíthatod. A részletes megoldások és az ábrák a leadás után jelennek meg.
+A [7. heti esettanulmány](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#osszefoglalok/7) 24 kérdése a fatelep pénzáramait dolgozza fel. A feladatokban gyakorolhatod a megtakarítások, az adó, a működőtőke és a beruházási kiadások elszámolását. A korábbi eredményeid pontszáma megmarad. A gyakorlóból kikerült kérdéseket a rendszer ismétlésre sem adja fel.
+
+A **Próbavizsga** 15 kérdésből áll. A cash flow-t a 6. hét kérdéseiből gyakorolhatod benne. A válaszaidat a leadásig módosíthatod. A részletes megoldások és az ábrák a leadás után jelennek meg.
 
 ## Számolós feladatok
 
