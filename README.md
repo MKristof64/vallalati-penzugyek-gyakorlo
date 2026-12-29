@@ -38,6 +38,12 @@ Az öt témához egyenként tíz gyakorlófeladat és egy **komplex vizsgafelada
 | 10. hét | [Osztalékpolitika](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/osztalek) | Árfolyam a kifizetés előtt és után, kibocsátás, visszavásárlás |
 | 11–12. hét | [Tőkeszerkezet](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/tokeszerkezet) | Piaci súlyok, tőkeáttétel, EPS, P/E, MM-tételek és WACC |
 
+### Kötvények papíron, számológéppel
+
+A [2.](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/2) és a [8. feladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/8) az állandó részlet és a tőketörlesztés egész forintra jön ki. A 7. és a 10. feladatban negyedévekben számolhatsz. A 9. feladatban a vételár és a névérték arányából pontosan meghatározható az éves hozam.
+
+A [3. feladat](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/3) névleges éves hozamot ad meg féléves tőkésítéssel. A [11. feladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/11) közvetlenül a féléves hozamot kapod meg. A mintamegoldásokban a képletgyűjteményhez hasonlóan **C** jelöli az állandó részletet. Az annuitásfaktor első adata a részletek száma, a második az egy időszakra jutó kamat vagy hozam.
+
 ### Komplex vizsgafeladatok
 
 A **11. Komplex vizsgafeladat** gomb minden témában egy összefüggő esetet nyit meg. A hat alpontban (a–f) először a szövegből kell kiválasztanod az adatokat, majd a saját eredményeid alapján egy állítást vagy döntést is értékelned kell.
