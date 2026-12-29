@@ -1390,6 +1390,106 @@ dialog::backdrop{background:#121f436e;backdrop-filter:blur(3px)}
   .brParts,.brReturns i,.brLegend i,.brBefore i{forced-color-adjust:none}
 }
 
+/* Reveal only the distinctions that belong to this particular week. */
+.briefTail{min-width:0;margin-top:14px}
+.briefTail .briefButtons,.briefAll .briefTail .briefButtons{padding-top:14px}
+.brExtra{border-radius:11px;border:1px solid #dfe5f4;background:#fff;min-width:0}
+.brExtra>summary{display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:46px;color:var(--deep);font-weight:640;font-size:14px;line-height:1.42;border-radius:inherit}
+.brExtra>summary:hover,.brExtra[open]>summary{background:#f5f7ff}
+.brExtra>summary .ic:last-child{margin-left:auto}
+.brExtra[open]>summary .ic:first-child{transform:none}
+.brExtra[open]>summary .ic:last-child{transform:rotate(180deg)}
+.briefOverview .sectionHead p{display:block;margin:0}
+.briefOverview button.briefFold{padding:5px 0;min-height:36px;font-size:14px;gap:7px;line-height:1.35;text-align:left;color:var(--deep)}
+@media(max-width:860px){
+  .briefOverview .sectionHead{gap:4px}
+  .briefOverview button.briefFold{font-size:13.5px}
+}
+@media print{.briefOverview .sectionHead p{display:none}}
+.brExtra[open]>summary{border-radius:10px 10px 0 0;border-bottom:1px solid var(--soft)}
+.brExtraBody{padding:0 16px 13px}
+.brExtraBody dl{margin:0}
+.brExtraBody dl>div{padding-block:12px}
+.brExtraBody dl>div+div{border-top:1px solid var(--soft)}
+.brExtraBody dt{font-weight:680;line-height:1.4;font-size:14.5px}
+.brExtraBody dd{margin:4px 0 0;font-size:14px;line-height:1.54;color:#40516d;text-wrap:pretty}
+.brExtraBody dd b{font-weight:680;color:var(--ink)}
+.brDrills{display:flex;align-items:flex-start;flex-flow:row wrap;gap:6px;margin-top:3px}
+.brDrills p{flex-basis:100%;font-size:12.5px;font-weight:630}
+.brTask{display:flex;gap:8px;align-items:center;background:var(--light);font-weight:590;font-size:13px;border-radius:8px;line-height:1.4;padding:9px 10px;color:var(--deep);max-width:100%}
+.brTask:hover{background:#e2eaff;text-decoration:none}
+.brTask b{font-weight:730}
+.brTask .ic{margin-left:auto}
+.brSources{display:flex;flex-flow:row wrap;gap:8px 14px;border-top:1px solid var(--soft);padding-top:10px;margin-top:9px}
+.brSources .source{color:var(--sub);font-weight:540;display:inline-flex;align-items:center;gap:4px;font-size:12px;white-space:normal;line-height:1.45}
+.brSources .source:hover{color:var(--deep)}
+.briefAll .briefTail{align-self:start}
+.briefAll .brDrills{display:grid;grid-template-columns:minmax(0,1fr)}
+.briefAll .brExtra>summary{font-size:13.6px}
+.briefAll .brTask{width:100%}
+
+/* The same firm under three returns on the reinvested share of its earnings. */
+.briefPic.brPic4{padding-block:15px}
+.brPic4 figcaption{margin-bottom:5px}
+.brPic4 .brStockInputs{margin-top:0;font-size:13.5px;line-height:1.48}
+.brRoe{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:7px 14px;margin:12px auto}
+.brRoe>span{font-size:13px;font-weight:600}
+.brRoeSet{display:flex;gap:4px;border:1px solid #d9e1f4;padding:3px;background:white;border-radius:10px}
+.brRoeSet button{font-weight:660;font-size:13.5px;color:var(--sub);padding:6px 13px;min-height:34px;min-width:52px;border-radius:7px}
+.brRoeSet button:hover{background:var(--light)}
+.brRoeSet button[aria-pressed=true]{background:var(--deep);color:#fff}
+.brStockBars{display:grid;gap:7px}
+.brStockRow{display:grid;grid-template-columns:125px minmax(0,1fr) 74px;gap:10px;text-align:left;align-items:center;font-size:13px;font-weight:550}
+.brStockRow b{font-size:14px;font-variant-numeric:tabular-nums;text-align:right}
+.brStockRail{height:13px;display:block;background:#dfe6f5;border-radius:4px}
+.brStockRail i{display:block;height:100%;border-radius:4px;background:var(--br-blue)}
+.brStockBars.plus .current i{background:var(--br-teal)}
+.brStockBars.minus .current i{background:#bc4255}
+.brStockFormula{margin-top:12px;color:var(--sub);font-size:13px;font-weight:610}
+.brStockValue{font:740 19px/1.35 var(--display);margin-top:3px;letter-spacing:-.02em}
+.brStockValue b{font-weight:820;color:var(--deep)}
+.brStockValue.plus b{color:#086a53}
+.brStockValue.minus b{color:#ae293e}
+.briefPic .brStockExplain{font-size:13.5px;margin-top:6px}
+.brStockSteps{font-size:13.5px;padding:12px 14px;background:#f5f8fe;margin-top:12px;border-radius:9px}
+.brStockSteps>span{font-size:14px;font-weight:670;display:block;margin-bottom:8px}
+.brStockSteps>div{display:flex;justify-content:space-between;align-items:baseline;gap:1px 9px;flex-wrap:wrap;color:var(--sub);padding:3px 0}
+.brStockSteps b{color:var(--deep)}
+@container (max-width:375px){
+  .brStockRow{grid-template-columns:minmax(0,1fr) max-content;gap:3px 8px;font-size:12.5px}
+  .brStockRow b{grid-area:1/2}
+  .brStockRail{height:9px;grid-area:2/1/3/3}
+  .brStockValue{font-size:17px}
+  .brStockBars{gap:9px}
+  .brRoeSet button{min-width:55px;min-height:36px}
+}
+@media(max-width:640px){
+  .briefTail{margin-top:11px}
+  .brExtra>summary{padding:11px 10px;font-size:13.5px;gap:7px}
+  .brExtraBody{padding:0 11px 12px}
+  .brExtraBody dt{font-size:14px}
+  .brDrills{display:grid;grid-template-columns:minmax(0,1fr)}
+  .brTask{min-height:42px}
+  .brStockSteps{padding:10px}
+  .brStockSteps>div{display:grid;grid-template-columns:minmax(0,1fr);padding-block:4px}
+  .brSources .source{padding-block:4px}
+}
+@media print{
+  .briefTail{margin-top:8pt}
+  .brExtra:not([open]),.brExtra>summary .ic,.brDrills,.brSources,.brRoeSet button[aria-pressed=false]{display:none}
+  .brExtra>summary{padding:7pt;font-size:11pt}
+  .brExtraBody dl>div{padding-block:6pt;break-inside:avoid}
+  .brExtraBody :is(dt,dd){font-size:10pt}
+  .brStockSteps{break-inside:avoid}
+  .briefPage .briefCard:has(.brExtra[open]){break-inside:auto}
+  .briefVisual,.brExtra>summary{break-inside:avoid}
+  .brExtra>summary{break-after:avoid}
+}
+@media(forced-colors:active){
+  .brRoeSet button[aria-pressed=true]{outline:2px solid ButtonText;outline-offset:-2px}
+  .brStockRail,.brStockRail i{forced-color-adjust:none}
+}
+
 </style>
 </head>
 <body>
@@ -1439,14 +1539,14 @@ const topics = [
    sheet:[
     ['Hozam vagy kifizetés?','Az osztalékhozam nevezője a mai ár, az osztalékfizetési rátáé az adott évi EPS. A teljes hozamhoz az árfolyamváltozás is hozzátartozik.','dy = DIV₁/P₀     ·     dp = DIV/EPS'],
     ['Állandó növekedés','A Gordon-képletben a következő osztalék szerepel. Ha a negyedik osztalékkal indul a stabil szakasz, a képlet a harmadik év végi értéket adja.','P₀ = DIV₁/(r−g)     ·     r > g'],
-    ['Növekedés és érték','A bent hagyott eredmény növeli a tőkealapot. A többletberuházás akkor teremt értéket, ha a hozama meghaladja az azonos kockázat melletti elvárást.','g = ROE × (1−dp)     ·     P₀ = EPS₁/r + PVGO'],
-    ['Piaci szorzók','A P/E egy forint nyereséget, a P/B egy forint könyv szerinti saját tőkét áraz. Az előretekintő P/E számításakor várt eredménnyel dolgozz.']
+    ['A növekedési lehetőségek jelenértéke (PVGO)','Az EPS₁/r a növekedés nélküli érték. Visszaforgatáskor az új beruházások hozama dönti el a PVGO előjelét. Az elvárt hozam felett pozitív, azzal azonos hozamnál nulla, alatta negatív.','g = ROE × (1−dp)     ·     P₀ = EPS₁/r + PVGO'],
+    ['Piaci szorzók','A P/E egy forint nyereséget, a P/B egy forint könyv szerinti saját tőkét áraz. Változatlan pozitív EPS₁ és elvárt hozam mellett nagyobb PVGO-hoz magasabb előretekintő P/E tartozik.']
    ]},
   {n:'Kockázatkezelés',desc:'Opciók, forward és futures',icon:'ShieldCheck',tone:'violet',
    focus:'Ki dönthet, ki köteles teljesíteni, és milyen ármozgást szeretnél kivédeni?',
    sheet:[
     ['Az opció két oldala','A vevő díjat fizet és dönthet. A kiíró díjat kap és lehíváskor teljesít. A call vevője vehet, a put vevője eladhat. Az amerikai típus lejárat előtt is lehívható.'],
-    ['Kifizetés és eredmény','A lejárati kifizetésből a vevőnél még le kell vonni a díjat, ha az időértékét elhanyagoljuk. Pozitív kifizetés mellett is lehet veszteség.','Long call = max(S−K, 0)     ·     Long put = max(K−S, 0)'],
+    ['Kifizetés és eredmény','A lejárati kifizetésből a vevőnél még le kell vonni a díjat, ha az időértékét elhanyagoljuk. Pozitív kifizetés mellett is lehet veszteség.','Long call = max(S−K, 0)     ·     Long put = max(K−S, 0)\nS a lejáratkori árfolyam, K a kötési ár'],
     ['A fedezet iránya','A jövőbeli vevő drágulástól tart, a jövőbeli eladó áreséstől. A forward egyedileg alakítható, a futures szabványosított. Mindkettő kötelezettség.'],
     ['Határidős ár','Osztalék nélküli részvénynél a mai árat a kockázatmentes kamattal kamatoztasd a lejáratig. Devizánál a két kamatot a jegyzés irányának megfelelően használd.','Egy évre, Ft/euró egységben     F = S × (1+rHUF)/(1+rEUR)']
    ]},
@@ -1493,7 +1593,7 @@ const topics = [
   {n:'Tőkeköltség és tőkeszerkezet',desc:'MM-tételek, tőkeáttétel, WACC',icon:'Scale',tone:'teal',
    focus:'Különítsd el az eszközök kockázatát és a részvényesekre jutó kockázatot.',
    sheet:[
-    ['A megfelelő ráta','A projekt pénzáramainak kockázatához válassz hozamot. A cég átlagos rátája túl kedvezőnek mutathat egy kockázatosabb projektet.'],
+    ['A megfelelő ráta','A projekt pénzáramainak kockázatához válassz hozamot. A cég átlagos rátája túl kedvezőnek mutathat egy kockázatosabb projektet. Az eszközbétához a források piaci értékével súlyozz.','βA = βD × D/V + βE × E/V'],
     ['MM I. adómentes piacon','Változatlan működéssel, az MM feltételei mellett a hitel és saját tőke arányának cseréje nem változtatja meg a vállalat összértékét. Piaci értékekkel súlyozz.','V = D + E     ·     rA = rD × D/V + rE × E/V'],
     ['MM II. adómentes piacon','A tőkeáttétel a részvényeseknél koncentrálhatja a kockázatot. A plusz hozamelváráshoz a hitelt a saját tőkéhez viszonyítod.','rE = rA + (rA − rD) × D/E'],
     ['Adózott tőkeköltség','A teljesen levonható kamat társaságiadó-előnyét a hitel költségénél érvényesítsd. A részvényesi komponenst nem szorzod meg az adótényezővel.','WACC = rD × (1−T) × D/V + rE × E/V']
@@ -2646,76 +2746,314 @@ const theoryVisual=(()=>{
   return id=>Object.hasOwn(cards,id)?'<figure class="vf" data-visual="'+id+'">'+cards[id]()+'</figure>':'';
 })();
 
-// Three takeaways per week. Emphasis is limited to the concepts worth recalling.
+// The first three points are always visible. The worked examples below
+// distinguish nearby concepts using the conventions of this course.
 const weeklyBriefs=[null,
   [
-    'Ha kamatot kapsz rá, *ma többet ér* 100 Ft, mint egy év múlva.',
-    'A *jelenérték (PV)* azt mutatja, mennyit ér ma a később érkező pénz.',
-    'A *nettó jelenérték (NPV)* a későbbi pénzáramok mai értéke mínusz a kezdő kiadás. Ha pozitív, a beruházás értéket teremt.'
+    'A *beruházás* arról szól, mire költesz. A *finanszírozás* arról, honnan van rá pénzed.',
+    'A *jelenérték (PV)* a későbbi pénz mai értéke. Azonos kockázatú befektetés hozamával számolj.',
+    'A *nettó jelenérték (NPV)* a későbbi pénzáramok jelenértéke mínusz a kezdő kiadás. Ha pozitív, a beruházás növeli a részvényesek vagyonát.'
   ],
   [
-    'Az *annuitásnál* rendszeresen ugyanannyit kapsz egy ideig. Az *örökjáradék* sosem ér véget.',
+    'Az *annuitás* azonos összegű, rendszeres kifizetés adott ideig. Az *örökjáradék* sosem ér véget.',
     'A szokásos képlet *egy időszakkal az első kifizetés előtt* értékeli a járadékot.',
-    'A *belső megtérülési ráta (IRR)* az a hozam, amelynél az NPV nulla. Két egymást kizáró, egyszeri beruházásnál a nagyobb pozitív NPV dönt.'
+    'A *belső megtérülési ráta (IRR)* mellett az NPV nulla. Két egymást kizáró, egyszeri beruházásnál a nagyobb pozitív NPV dönt.'
   ],
   [
-    'Kötvényvásárlással *te adsz kölcsön* a kibocsátónak. A kamat neve kupon.',
-    'Ha a kifizetések fixek, a *piaci hozam* emelkedésekor a kötvény ára csökken.',
-    'Vevőként a *bruttó árat* fizeted. Ez a nettó ár és a felhalmozott kamat összege.'
+    'Kötvényvásárlással kölcsönt adsz. A *kupont* a még vissza nem fizetett tőkére számítják.',
+    'A *bruttó ár* a hátralévő kifizetések jelenértéke. Fix kifizetéseknél a piaci hozam emelkedése csökkenti az árat.',
+    'A *nettó ár* a bruttó ár mínusz a felhalmozott kamat. Vevőként a bruttó árat fizeted.'
   ],
   [
-    'A részvénnyel *tulajdonos* leszel. A hozamodba az osztalék és az árváltozás is beleszámít.',
-    'A *Gordon-modellhez* a következő osztalék kell. Az elvárt hozam legyen nagyobb az állandó növekedési ütemnél.',
-    'A *visszaforgatott nyereség* akkor teremt értéket, ha az új beruházás az elvártnál többet hoz.'
+    'A részvény *teljes hozamába* az osztalék és az árváltozás is beleszámít.',
+    'A *Gordon-modellhez* a következő osztalék kell. Az állandó növekedés üteme (g) legyen kisebb az elvárt hozamnál (r).',
+    'A *PVGO* a növekedési lehetőségek jelenértéke. Megmutatja, mennyivel változtatják meg az új beruházások egy részvény értékét.'
   ],
   [
     'A *határidős ügyletben* ma rögzítitek a későbbi árat. Mindkét félnek teljesítenie kell.',
-    'Az *opció vevője* díjat fizet, és dönthet a lehívásról. Lehíváskor az eladó köteles teljesíteni.',
+    'Az *opció vevője* díjat fizet, és dönthet a lehívásról. Lehíváskor a kiíró köteles teljesíteni.',
     'A *call* vételi jog, drágulás ellen véd. A *put* eladási jog, áresés ellen véd.'
   ],
   [
-    'A *nyereség* és a *pénzáram* eltérhet. Az értékcsökkenés például költség, de nem jár pénzkiadással.',
-    'A készlet és a vevők tartozása *pénzt köt le*. Ha később fizetsz a szállítónak, addig több pénzed marad.',
+    'A *mérleg* pillanatkép. Az eredménykimutatás egy időszak eredményét mutatja, a cash flow a pénzmozgásait.',
+    'A *működőtőke változása* számít. A készlet és a vevőkövetelés növekedése pénzt köt le, a szállítói tartozásé pénzt hagy nálad.',
     'A működés és a beruházások után megmaradó pénz a *vállalati szabad pénzáram (FCFF)*.'
   ],
   [
     'A bank azt nézi, *időben tudsz-e fizetni* a gyengébb hónapokban is.',
     'Az *érzékenységvizsgálatnál* egy feltételt változtatsz. Egy *forgatókönyvben* több dolog is változhat egyszerre.',
-    'Az *ADSCR* megmutatja, hányszor fedezi a rendelkezésre álló pénz az éves tőketörlesztést és kamatot.'
+    'Az *ADSCR* azt méri, hányszor fedezi a rendelkezésre álló pénz az éves tőketörlesztést és kamatot. Ha 1 alatti, nincs rá elég pénz.'
   ],
   [
     'A *portfólió várható hozama* súlyozott átlag. Amibe több pénzt tettél, annak nagyobb a súlya.',
-    'A *szórás* az ingadozást méri. Ha két befektetés eltérően mozog, kiegyenlíthetik egymást.',
-    'A *Sharpe-ráta* megmutatja, egységnyi szórás mellett mennyivel több hozamot vársz a kockázatmentes hozamnál.'
+    'A *szórás* az ingadozást méri. A portfólió szórása az együttmozgástól, a *korrelációtól* is függ.',
+    'A *Sharpe-ráta* azt mutatja, mennyi várható többlethozam jut egységnyi szórásra a kockázatmentes hozam felett.'
   ],
   [
-    'A *béta* azt méri, mennyire érzékeny a befektetés a piac mozgására. A piac bétája 1.',
-    'A *CAPM* szerint a piaci kockázatért jár többlethozam. Az egyedi kockázatot sokféle részvénnyel csökkentheted.',
-    'Az *SML* a bétát használja. A *CML* csak hatékony portfóliókra vonatkozik, és a teljes szórást használja.'
+    'A *béta* azt méri, mennyire érzékeny a befektetés a piac mozgására. A piac bétája 1, a kockázatmentes befektetésé 0.',
+    'A *CAPM* szerint csak a piaci kockázatért jár többlethozam. Az egyedi kockázat sokféle részvénnyel csökkenthető.',
+    'Az *SML* a bétát használja, a *CML* a hatékony portfóliók teljes szórását.'
   ],
   [
-    'Hatékony piacon az ismert hírek már benne vannak az árban. A *meglepetés* mozdítja el.',
-    'Az *osztalék leválásának napján* az új vevő már nem kapja meg az adott osztalékot.',
-    'Készpénzosztaléknál a részvények száma változatlan. *Visszavásárláskor* kevesebb részvény marad forgalomban.'
+    'A *bejelentéskor* az új információ számít. Ha mindenki erre az osztalékra számított, önmagában a hír nem változtat az áron.',
+    'A *leválás napjától* az új vevő már nem kapja meg ezt az osztalékot.',
+    'Tökéletes piacon a *kifizetés módja* önmagában nem változtatja meg a részvényes vagyonát.'
   ],
   [
-    'Az *adómentes MM-modellben* a hitel aránya önmagában nem változtatja meg a cég értékét.',
-    'A kamatot gyenge évben is fizetni kell. Több hitellel nőhet a *részvényes kockázata*.',
-    'A *WACC* a hitel és a saját tőke átlagos költsége. A piaci értékük alapján súlyozunk.'
+    'Az *MM I.* szerint adómentes, tökéletes piacon a hitel aránya önmagában nem változtatja meg a cég értékét.',
+    'Az *MM II.* szerint több hitellel nőhet a részvényes kockázata és elvárt hozama.',
+    'A *WACC* a hitel és a saját tőke költségének piaci értékkel súlyozott átlaga.'
   ],
   [
-    'A cég felhasználhatja a *bent hagyott nyereséget*, felvehet hitelt vagy bevonhat új tulajdonost.',
-    'A *hitelt* vissza kell fizetni. A *kockázati tőkés* a pénzéért tulajdonrészt kap.',
-    'Az *IPO* a részvények első nyilvános értékesítése. Új és régi részvényeket is eladhatnak.'
+    'A működésből megtartott pénz *belső forrás*. A hitel és az új tulajdonosi befizetés külső forrás.',
+    'A hitelt vissza kell fizetni. A *kockázati tőkés* tulajdonrészt kap, és több lépésben is beszállhat.',
+    'Az *IPO* az első nyilvános részvényértékesítés. Csak az új részvények ára kerül a céghez.'
   ]
 ];
+
+// Keep the exam distinctions and an application next to the example they explain.
+// The page numbers refer to the lecture decks, not to the textbook.
+const briefKeys=[null,
+  {
+    label:'Tőkeköltség, kamatos kamat és vállalati döntések',
+    slides:'18–23., 29–43.',seminar:'2.6. és 2.13. feladat',
+    rows:[
+      ['Melyik hozammal számolj?', 'Ha hasonló kockázattal máshol 10%-ot kereshetnél, ez a *tőke alternatív költsége*. Akkor is számít, ha a saját pénzedet költöd.'],
+      ['Melyik időpontra számolsz?', 'Kamatos kamatnál a kamat is kamatozik. Évi 10%-kal két év alatt 100 × 1,10² = *121 Ft*. Visszafelé osztasz 1,10²-tel. Ez a diszkontálás.'],
+      ['Mikor adhatsz össze két összeget?', 'Ha már ugyanarra a napra számoltad őket. Az eleve negatív induló pénzáramot egyszer add hozzá a későbbi pénzek jelenértékéhez.'],
+      ['Mit választ szét Fisher?', 'Jól működő tőkepiacon a cég a legnagyobb értéket teremtő beruházást választja. A részvényes megtakarítással vagy hitellel dönthet arról, mikor költi el a pénzét.'],
+      ['Kinek az érdeke számít?', 'A cél a tulajdonosok vagyonának növelése. Ha a vezető a saját bónusza miatt egy értékes projektet elutasít, az a *megbízó–ügynök probléma* egyik példája.']
+    ]
+  },
+  {
+    label:'Járadékok, megtérülési idő, IRR és PI',
+    slides:'4–11., 23–27., 29–52.',seminar:'2.5. és 2.18–2.21. feladat',
+    rows:[
+      ['Mi az annuitásfaktor?', 'Az *AF* az évenkénti diszkontfaktorok összege. Ha az első részlet egy év múlva esedékes, *PV = éves részlet × AF*. A ma esedékes pénzt teljes értéken vedd figyelembe.'],
+      ['Melyik gép olcsóbb évente?', 'Ha a két gép ugyanazt tudja, eltérő ideig működik és ugyanígy pótolható, a költségek jelenértékét oszd el a saját futamidőhöz tartozó AF-fel. A kisebb *éves egyenértékes* a kedvezőbb.'],
+      ['Mi változik, ha örökké nő?', 'Ha az első kifizetés 10 Ft, a hozam 10%, a növekedés 2%, az érték *10 ÷ (0,10 − 0,02) = 125 Ft*. Ehhez r > g kell.'],
+      ['PP vagy DPP?', 'A *PP* a beérkező összegeket, a *DPP* azok jelenértékét gyűjti a megtérülésig. Mindkettő figyelmen kívül hagyhatja a későbbi pénzeket.'],
+      ['Mikor csalóka az IRR?', 'Egy kezdeti kiadást követő bevételeknél *IRR > r* esetén az NPV pozitív. Hitelfelvevőként az alacsonyabb kamat kedvező. Több előjelváltásnál több IRR is lehet.'],
+      ['Mi van, ha kevés a pénz?', 'A tárgyban *PI = NPV ÷ induló befektetés nagysága*. Oszthatatlan projekteknél hasonlítsd össze a keretbe férő kombinációk összes NPV-jét.']
+    ]
+  },
+  {
+    label:'Kupon, YTM, törlesztés és felhalmozott kamat',
+    slides:'8–18., 23–40., 45–51.',seminar:'3.1–3.2., 3.9–3.10. feladat',
+    drills:['K02','K03'],
+    rows:[
+      ['Mi marad állandó?', 'Fix kamatnál az annuitásos kötvény *teljes részlete* azonos. Egyenletes tőketörlesztésnél a *tőkerész* azonos, a kamat csökken. Végtörlesztésnél a tőke a végén jár vissza.'],
+      ['Melyik rátát használd?', 'A kuponráta a kamatot adja. A kifizetéseket a hátralévő idejükhöz tartozó piaci hozammal értékeld. A *lejáratig számított hozam (YTM)* az az egyetlen ráta, amellyel kijön a bruttó ár.'],
+      ['Miért ér kevesebbet a névértéknél?', 'A fenti kötvény 6%-os kupont fizet, de a piac 8%-ot vár el. Ezért csak kedvezménnyel kel el. A *zérókupon-kötvény* egyetlen kifizetése a lejáratkori névérték.'],
+      ['Melyik idő kell?', 'Két kamatnap között az *eltelt idő* adja a felhalmozott kamatot. Évi 6 Ft kamatból 4 hónap alatt 2 Ft gyűlik fel. A következő kifizetésig még *8 hónap* van.'],
+      ['Mennyit kerestél rajta?', 'Ha 100 Ft-ért vetted, egy év múlva 6 Ft kupont kaptál és utána 98 Ft-ért eladtad, a hozamod *(6 + 98 − 100) ÷ 100 = 4%*.']
+    ]
+  },
+  {
+    label:'PVGO, osztalék és több szakaszban változó növekedés',
+    slides:'8., 14–34., 38–40.',seminar:'16., 4.2. és 4.3. feladat',
+    drills:['R02','R04','R09'],
+    rows:[
+      ['Mi a növekedés nélküli érték?', 'Ha a cég évente a teljes, változatlan nyereséget kifizeti, egy részvény *EPS₁ ÷ r* összeget ér. A *PVGO* az ehhez képest mért különbség. Ha a régi árban is volt PVGO, az árváltozás eltérhet az új PVGO-tól.'],
+      ['Mikor éri meg visszaforgatni?', 'Az új beruházások hozamát hasonlítsd az elvárt hozamhoz. Ha nagyobb, a *PVGO pozitív*. Ha egyenlő, nulla. Ha kisebb, negatív. Visszaforgatás nélkül ebben a modellben szintén nulla.'],
+      ['Mitől nő az osztalék?', 'Az adózott nyereséget a részvények számával osztva kapod az EPS-t. Az *osztalékfizetési ráta dp = DIV/EPS*. A többit visszaforgatják. Állandó feltételekkel *g = ROE × (1 − dp)*, ahol ROE a saját tőke hozama.'],
+      ['Melyik osztalék kell?', 'Ha most fizettek 100 Ft-ot és a növekedés 4%, a következő osztalék 104 Ft. A Gordon-modellben 9% elvárt hozammal *P₀ = 104 ÷ (0,09 − 0,04) = 2 080 Ft*.'],
+      ['Mikortól állandó a növekedés?', 'Ha a stabil sor a 4. osztalékkal indul, *P₃ = DIV₄ ÷ (r − g)*. Ezt három évvel hozd vissza mára. Az első három osztalék jelenértékét külön add hozzá.'],
+      ['Mit osztasz mivel?', 'A Gordon-modellben *r = osztalékhozam + g*, ahol az osztalékhozam DIV₁/P₀. A *P/E* az ár osztva az EPS-sel, a *P/B* az ár osztva az egy részvényre jutó könyv szerinti saját tőkével.']
+    ]
+  },
+  {
+    label:'Call, put, forward és futures',
+    slides:'3–5., 10–12., 20–25., 31–34.',seminar:'Reeby Sports',drills:['R07'],
+    rows:[
+      ['Mi a származtatott termék?', 'A *derivatíva* értéke más terméktől függ. Például egy osztalékot nem fizető, ma 100 Ft-os részvény egyéves *határidős ára* 5% kockázatmentes kamatnál 100 × 1,05 = 105 Ft.'],
+      ['Ki mit vállal?', 'A vett opció a *long*, a kiírt a *short* oldal. Ha lehívják a callt, a kiíró elad. Ha lehívják a putot, a kiíró vesz.'],
+      ['Mikor hívod le?', 'A vételi jogot lejáratkor a kötési ár felett, az eladásit alatta éri meg lehívni. Az európai opció csak lejáratkor, az amerikai korábban is lehívható.'],
+      ['Hogyan védekezhetsz a drágulás ellen?', 'Az importőr határidőre eurót vesz, így előre rögzíti a vételárat. A *forward* egyedi megállapodás, a *futures* szabványosított tőzsdei ügylet napi elszámolással.'],
+      ['Melyik kamat kerül felülre?', 'Egyéves Ft/euró jegyzésnél a forintkamat kerül felülre. 400 Ft-os euró, 5% forintkamat és 2% eurókamat mellett *400 × 1,05 ÷ 1,02 ≈ 411,76 Ft/euró*.'],
+      ['Miért fontos a Reeby-eset?', 'Ha az új beruházások hozama az elvárt hozamra csökken, a további visszaforgatás már nem teremt pluszértéket. A nyereség ettől még nőhet.']
+    ]
+  },
+  {
+    label:'Az eredménytől a pénzáramig · EBIT, NOPLAT, FCFF',
+    slides:'2., 8., 13., 18–23., 29–30.',seminar:'6.1. feladat',
+    rows:[
+      ['Honnan indulsz?', 'A mérlegben *eszközök = források*. A pénzáramot direkt módon a tényleges be- és kifizetésekből kapod. Az alábbi *indirekt* példában az eredményből indulunk ki.'],
+      ['Hogyan jutsz az adózott üzemi eredményig?', 'Legyen az EBITDA 100 Ft és az értékcsökkenés 20 Ft. Az *EBIT = 100 − 20 = 80 Ft*. Ha az erre jutó adó 8 Ft, a *NOPLAT = 72 Ft*.'],
+      ['Mennyi pénzt kötöttél le?', 'Ha a készlet 10 Ft-tal, a vevők tartozása 5 Ft-tal, a szállítói tartozás 8 Ft-tal nőtt, a nettó működőtőke változása *ΔNWC = 10 + 5 − 8 = 7 Ft*.'],
+      ['Miért adod vissza az értékcsökkenést?', 'Már levontad az eredményből, pedig most nem fizettél miatta. A működési pénzáram így *OCF = 72 + 20 − 7 = 85 Ft*.'],
+      ['Mit vonj le a végén?', '30 Ft gépvásárlás mellett *FCFF = 85 − 30 = 55 Ft*. Ha a beruházás eleve −30 Ft-ként szerepel, ezt add a 85-höz. A hitelfelvétel finanszírozási tétel.']
+    ]
+  },
+  {
+    label:'A fatelep pénzárama és a banki kockázat',
+    slides:'4–9., 14–17., 30–36.',seminar:'a fatelep esete',
+    rows:[
+      ['Mit ad hozzá a beruházás?', 'A fatelepnél a megtakarítás és az új eladások többletbevétele is számít. Vond le a többletköltségeket, a beruházási kiadást pedig akkor vedd figyelembe, amikor fizetsz.'],
+      ['Mi történik a végén?', 'Ha a projekt 12 millió Ft működőtőkét kötött le, és a végén ez teljesen felszabadul, az utolsó pénzáram *12 millió Ft-tal nő*.'],
+      ['Azonos az NPV. Megéri?', 'A *keresztrátánál* két projekt NPV-je ugyanakkora. Ha mindkettő negatív, egyik sem teremt értéket.'],
+      ['Melyik módszert válaszd?', 'A *döntési fa* egymásra épülő döntéseket mutat. A *Monte Carlo-szimuláció* sok lehetséges kimenetből becsüli meg például a veszteség esélyét.'],
+      ['Mire nem ad választ az éves ADSCR?', 'Hiába van egész évre elég pénz, ha tavasszal kell törleszteni, és ősszel fizetnek a vevők. Ellenőrizd a fizetés időpontját is.']
+    ]
+  },
+  {
+    label:'Korreláció, diverzifikáció, reálhozam és Sharpe-ráta',
+    slides:'9–16., 22–37., 41–48.',seminar:'1., 19. és 21. feladat',drills:['P02','P07'],
+    rows:[
+      ['Reálhozam vagy prémium?', 'Ha az ár 10%-kal nő, az osztalékhozam 3%, a teljes hozam 13%. 5% kockázatmentes hozam mellett a prémium *8 százalékpont*. 8% inflációnál a reálhozam *1,13 ÷ 1,08 − 1 ≈ 4,63%*.'],
+      ['Mit jelent a nulla korreláció?', 'A *kovariancia* a korreláció és a két szórás szorzata. Nulla korrelációnál ez a tag kiesik. Ha két, egyenként 10%-os szórású részvénybe ugyanannyit fektetsz, a kosár szórása ekkor *10% ÷ √2 ≈ 7,07%*.'],
+      ['Mikor tűnhet el az ingadozás?', 'Két pozitív súlynál és +1-es korrelációnál a szórások súlyozott átlaga adódik. *−1-nél* a két ingadozás kiolthatja egymást, ha a súlyozott szórások azonosak.'],
+      ['Mikor hatékony egy portfólió?', 'Adott szórás mellett a lehető legnagyobb várható hozamot adja. A *diverzifikáció* az egyedi kockázatot csökkentheti, a piaci kockázat megmarad.'],
+      ['Mit választ szét a kétalapos szeparáció?', 'A modellben azonos várakozások mellett mindenki ugyanazt a kockázatos kosarat választja. Aki óvatosabb, a pénze nagyobb részét tartja a kockázatmentes eszközben.'],
+      ['Melyik kosár mellé tegyél kockázatmentes eszközt?', 'A legnagyobb *Sharpe-rátájú* kockázatos kosár az érintési portfólió. Például 11% várt hozam, 3% biztos hozam és 16% szórás mellett a ráta *(11% − 3%) ÷ 16% = 0,5*.']
+    ]
+  },
+  {
+    label:'Béta a mátrixból, egyedi kockázat, SML és CML',
+    slides:'6–7., 9–12., 23–31., 40., 44–47.',seminar:'9.1., 9.6. és 9.10. feladat',drills:['P03','P05'],
+    rows:[
+      ['Mit tartanak a befektetők a CAPM szerint?', 'A modellben azonosak a hozamra és a kockázatra vonatkozó várakozások. A *piaci portfólió* minden kockázatos eszközt piaci értéke arányában tartalmaz. Ezt kombinálják a kockázatmentes eszközzel.'],
+      ['Hogyan olvasd a mátrixot?', 'Az átlóban varianciák, azon kívül kovarianciák vannak. A bétához a papír és a piac kovarianciáját oszd a piac varianciájával. *β = 0,06 ÷ 0,04 = 1,5*.'],
+      ['Hogyan lesz ebből portfólióbéta?', 'A béták súlyozott átlagát vedd. Ha fele-fele arányban tartasz 1,5 és 0,5 bétájú részvényeket, a portfóliód bétája *1*. Ettől még maradhat egyedi kockázata.'],
+      ['Hogyan válaszd szét a kockázatot?', 'A varianciákat bontsd fel. Az előbbi 1,5 bétájú papír piaci része *1,5² × 0,04 = 0,09*. Ha a teljes variancia 0,10, az egyedi 0,01. Az egyedi szórás ennek gyöke, *10%*.'],
+      ['Mi kerül a CAPM-be?', 'A *piaci prémium* a piac várt hozama mínusz a kockázatmentes hozam. Ha eleve prémiumot kapsz, azt rögtön szorozd a bétával. *Nulla bétánál* a prémium nulla, egyedi kockázat még maradhat.'],
+      ['Mit mond a két egyenes?', 'Az *SML* egy részvényre is használható. Ha a várt hozama az egyenes fölött van, a modell szerint alulértékelt lehet. A *CML* alatti portfólió ugyanakkora szórással javítható.']
+    ]
+  },
+  {
+    label:'Piaci hatékonyság, részvényosztalék és visszavásárlás',
+    slides:'4–15., 22–36., 40–47., 55–57.',seminar:'15.11. és 15.14. feladat',drills:['O03','O10'],
+    rows:[
+      ['Mi épült már be az árba?', '*Gyenge* hatékonyságnál a múltbeli piaci adatok, *közepesnél (félerősnél)* minden nyilvános információ, *erősnél* a nem nyilvános információk is.'],
+      ['Mitől hatékony a piac?', '*Fama* szerint az ár tükrözi a rendelkezésre álló információkat. *Jensen* azt nézi, marad-e a kockázaton és a költségeken felül többlethozam. Egy 5 Ft-os áreltérést 6 Ft költséggel már nem éri meg kihasználni.'],
+      ['Mennyi válik le?', 'Készpénzosztaléknál a rendes és a rendkívüli összeg is számít. 70 + 30 Ft osztalék mellett az ár más hatás és adó nélkül *100 Ft-tal esik*. A darabszám és a tulajdoni arány marad.'],
+      ['Mi változik részvényosztaléknál?', 'Ha mindenki tíz részvényenként egy újat kap, a 10 darab 1 100 Ft-os részvényedből *11 darab 1 000 Ft-os* lesz. A tulajdoni arányod változatlan.'],
+      ['Mi történik visszavásárláskor?', 'Piaci áras visszavásárlásnál a cég az eladóknak fizet. Kevesebb papír marad, így ha te nem adsz el, *nő a tulajdoni arányod*.'],
+      ['Mikor közömbös a kifizetés módja?', 'Az MM-modellben a beruházások és a hitelpolitika adottak. A valóságban az adók és a befektetők eltérő igényei miatt egyesek előnyben részesíthetik az osztalékot. Ez az *ügyfélköri hatás*.']
+    ]
+  },
+  {
+    label:'D/V vagy D/E, hitelből visszavásárlás, adózott WACC',
+    slides:'5–18., 27–29., 37–49., 55–58.',seminar:'9.4., 16.4. és 16.21. feladat',drills:['T03','T08'],
+    rows:[
+      ['Mi a nevező?', 'Ha a hitel D = 25, a saját tőke E = 75, akkor a cégérték V = 100. A hitel súlya *D/V = 25%*, a tőkeáttétel *D/E = 25 ÷ 75 ≈ 33,33%*.'],
+      ['Mi történik a részvényesi hozammal?', 'Adómentes MM II. mellett a részvényes többlethozama a vállalati hozam és a hitelköltség különbsége szorozva D/E-vel. A fenti példában *10% + (10% − 4%) × 25/75 = 12%*.'],
+      ['Magasabb EPS, értékesebb cég?', 'Ha a cég hitelből vásárol vissza részvényeket, a kamat után maradó nyereséget kevesebb részvényre osztod. Az *EPS* nőhet változatlan részvényár mellett is. Ilyenkor a *P/E csökken*.'],
+      ['Hol jelenik meg a kamat adóelőnye?', 'Ha a kamat teljesen levonható és az adókulcs 20%, az adó utáni hitelköltség 4% × 0,8 = 3,2%. A fenti súlyokat és 12% részvényesi hozamot feltételezve *WACC = 0,25 × 3,2% + 0,75 × 12% = 9,8%*.'],
+      ['Melyik béta méri a működés kockázatát?', 'Az *eszközbéta* a hitel és a részvény bétájának piaci értékkel súlyozott átlaga. Ha a hitel bétája 0, a részvényé 1,2, a fenti arányokkal *βA = 0,25 × 0 + 0,75 × 1,2 = 0,9*.'],
+      ['Melyik hozammal értékeld a projektet?', 'A projekt kockázata dönt. Eltérő üzletágnál hasonló tevékenységű cégek eszközbétájából indulj ki. Túl alacsony rátával túlértékeled a későbbi bevételeket.']
+    ]
+  },
+  {
+    label:'Részvényjogok, kibocsátás és a Garmin-eset',
+    slides:'4–6., 12–20., 28–33.',seminar:'Garmin',drills:['T09'],book:'BMAE 14.3–14.4.',
+    rows:[
+      ['A tulajdonostól kapott pénz mindig saját tőke?', 'A tulajdonos is adhat kölcsönt. Ha vissza kell fizetni, *idegen tőke*. A friss tulajdonosi befizetés külső saját tőke.'],
+      ['Mitől hibrid az átváltható kötvény?', 'Eleinte a befektető hitelező. Ha él az átváltás jogával, a kötvényéért részvényt kap, és tulajdonossá válik.'],
+      ['Minden részvény ugyanazt a jogot adja?', 'Azonos tulajdoni hányad mellett eltérhet a szavazati jog. Az *osztalékelsőbbségi részvény* a törzsrészvény előtt részesül az osztalékból.'],
+      ['Ki vehet az új részvényekből?', 'A *jegyzési jog* lehetővé teszi a régi tulajdonosnak, hogy megőrizze a részesedését. *Zártkörű kibocsátásnál* előre kiválasztott befektetőknek kínálják a papírt.'],
+      ['Mi a közvetítő árrése?', 'Ha a kibocsátó 950 Ft-ot kap egy részvényért, a nyilvános ajánlati ár pedig 1 000 Ft, a különbség, vagyis a *spread 50 Ft részvényenként*.'],
+      ['Miért különleges a Garmin-eset?', 'A példában a társasági adó nulla, így a kamat nem hoz adómegtakarítást. Ha megváltozik a hitel aránya vagy költsége, számold újra a részvényesek elvárt hozamát is.']
+    ]
+  }
+];
+
+// Expansions and the selected comparison last for this visit only.
+// They have no effect on saved tests, marks or calculation progress.
+const briefExpanded=new Set();
+let briefRoe=15;
+const briefInline=s=>esc(s).replace(/\*([^*]+)\*/g,'<b>$1</b>');
+function briefExtra(w){
+  const k=briefKeys[w];
+  const drills=(k.drills||[]).map(id=>{
+    const group=exercises.findIndex(set=>set.some(q=>q.id===id));
+    const q=exercises[group].find(item=>item.id===id);
+    return '<a class="brTask" href="#szamolos/'+calcTopics[group].slug+'/'+q.no+'"><b>'+esc(id)+'</b><span>'+esc(q.title)+'</span>'+ic('ArrowRight',15)+'</a>';
+  }).join('');
+  return '<details class="brExtra" id="briefExtra'+w+'" data-brief="'+w+'"'+(briefExpanded.has(w)?' open':'')+'>'+
+    '<summary>'+ic('Lightbulb',18)+'<span>'+esc(k.label)+'</span>'+ic('ChevronDown',19)+'</summary>'+
+    '<div class="brExtraBody">'+(w===4?'<div class="brStockSteps">'+briefShareSteps()+'</div>':'')+'<dl>'+k.rows.map(([prompt,answer])=>'<div><dt>'+esc(prompt)+'</dt><dd>'+briefInline(answer)+'</dd></div>').join('')+'</dl>'+
+    (drills?'<div class="brDrills"><p>Kapcsolódó számolós feladat'+(k.drills.length>1?'ok':'')+'</p>'+drills+'</div>':'')+
+    '<div class="brSources">'+link(resourceURL(lectures[w]),w+'. előadás · '+k.slides+' dia')+
+      link(resourceURL(seminars[w]),w+'. szeminárium · '+k.seminar)+(k.book?link(sectionURL(w),k.book):'')+'</div>'+
+    '</div></details>';
+}
+function briefRemember(){
+  for(const el of $$('.brExtra')){
+    const w=Number(el.dataset.brief);
+    if(el.open)briefExpanded.add(w);else briefExpanded.delete(w);
+  }
+}
+function briefSyncFolds(){
+  const control=$('[data-act="briefFold"]');
+  if(!control)return;
+  const expanded=!$('.brExtra:not([open])');
+  if(control.dataset.expanded===String(expanded))return;
+  control.dataset.expanded=String(expanded);
+  control.innerHTML=ic('Lightbulb',17)+(expanded?'Magyarázatok összecsukása':'Összes magyarázat megnyitása');
+}
+function briefToggleFolds(){
+  const expand=!!$('.brExtra:not([open])');
+  for(const fold of $$('.brExtra'))fold.open=expand;
+  briefSyncFolds();
+  speak(expand?'Mind a 12 hét magyarázata megnyílt.':'Mind a 12 hét magyarázata becsukva.');
+}
+
+// A fixed EPS and payout isolate the effect of the return on reinvested
+// profits. Each choice keeps g < r, including when ROE exceeds r.
+function briefShareValues(roe){
+  const eps=120,r=10,retention=40;
+  const g=roe*retention/100,dividend=eps*(100-retention)/100;
+  const flat=eps*100/r,price=dividend*100/(r-g);
+  return {roe,eps,r,retention,g,dividend,flat,price,pvgo:price-flat};
+}
+function briefShareResult(){
+  const {flat,price,pvgo}=briefShareValues(briefRoe);
+  const number=v=>String(v).replace(/^-/,'−').replace(/^(\d)(\d{3})$/,'$1\u00a0$2');
+  const sign=pvgo>0?'+':'',state=pvgo>0?'plus':pvgo<0?'minus':'same';
+  const meaning=pvgo>0?'A cég az elvárt hozamnál többet ér el. A visszaforgatás értéket teremt.':
+    pvgo<0?'Hiába nő a nyereség, az új beruházás hozama kevés. A visszaforgatás csökkenti a részvény értékét.':
+    'A cég éppen az elvárt hozamot éri el. A nyereség nő, a visszaforgatás többletértéke nulla.';
+  const bar=(label,amount,cls)=>'<div class="brStockRow '+cls+'"><span>'+label+'</span>'+
+    '<span class="brStockRail" aria-hidden="true"><i style="width:'+100*amount/1800+'%"></i></span><b>'+number(amount)+' Ft</b></div>';
+  return '<div class="brStockBars '+state+'">'+bar('Növekedés nélkül',flat,'flat')+bar('Visszaforgatással',price,'current')+'</div>'+
+    '<div class="brStockFormula">PVGO = P₀ − EPS₁ / r</div>'+
+    '<div class="brStockValue '+state+'">'+number(price)+' − '+number(flat)+' = <b>'+sign+number(pvgo)+' Ft</b></div>'+
+    '<p class="brStockExplain">'+meaning+'</p>';
+}
+function briefShareSteps(){
+  const {roe,eps,r,retention,g,dividend,flat,price,pvgo}=briefShareValues(briefRoe);
+  const dec=n=>String(n).replace('.',',').replace(/^-/,'−');
+  const share=pvgo===0?'= 0%':'≈ '+dec((100*pvgo/price).toFixed(2))+'%';
+  const amount=v=>dec(v).replace(/^(\d)(\d{3})$/,'$1\u00a0$2');
+  return '<span>A fenti példa levezetése '+roe+'%-os ROE mellett</span>'+
+    '<div>Növekedés nélkül <b>'+eps+' ÷ 0,10 = '+amount(flat)+' Ft</b></div>'+
+    '<div>Következő osztalék <b>'+eps+' × 60% = '+dividend+' Ft</b></div>'+
+    '<div>Növekedés <b>g = '+roe+'% × '+retention+'% = '+g+'%</b></div>'+
+    '<div>Mai ár (P₀) <b>'+dividend+' ÷ ('+r+'% − '+g+'%) = '+amount(price)+' Ft</b></div>'+
+    '<div>PVGO az ár százalékában <b>'+amount(pvgo)+' ÷ '+amount(price)+' '+share+'</b></div>'+
+    '<div>Előretekintő P/E <b>'+amount(price)+' ÷ '+eps+' = '+dec(price/eps)+'</b></div>';
+}
+function briefSharePic(){
+  return '<figure class="briefPic brPic4" aria-labelledby="example4"><figcaption id="example4">Mennyit ér a növekedés?</figcaption>'+
+    '<p class="brStockInputs">Az egy részvényre jutó jövő évi nyereség (EPS₁) 120 Ft, az elvárt hozam (r) 10%. A cég a nyereség 40%-át visszaforgatja.</p>'+
+    '<div class="brRoe"><span>Az új beruházás hozama (ROE)</span>'+
+    '<div class="brRoeSet" role="group" aria-label="Az új beruházás hozama (ROE)">'+
+    [5,10,15].map(v=>action('briefRoe',v,v+'%','','aria-pressed="'+(v===briefRoe)+'"')).join('')+'</div></div>'+
+    '<div class="brStockResult" aria-live="polite" aria-atomic="true">'+briefShareResult()+'</div></figure>';
+}
+function briefChooseRoe(roe){
+  if(![5,10,15].includes(roe)||roe===briefRoe||!$('.brStockResult'))return;
+  briefRoe=roe;
+  for(const b of $$('.brRoeSet button'))b.setAttribute('aria-pressed',String(Number(b.dataset.id)===roe));
+  $('.brStockResult').innerHTML=briefShareResult();
+  $('.brStockSteps').innerHTML=briefShareSteps();
+}
 
 // The numbers and labels stay visible as text, including on narrow screens.
 function briefExample(w){
   const step=(title,value,note='',accent=false)=>
     '<div class="brStep'+(accent?' brKey':'')+'"><span>'+title+'</span><b>'+value+'</b>'+(note?'<small>'+note+'</small>':'')+'</div>';
-  const arrow=ic('ArrowRight',19);
-  const flow=(...parts)=>'<div class="brFlow">'+parts.join(arrow)+'</div>';
   const timeline=(...steps)=>'<div class="brTime">'+steps.join('')+'</div>';
   const pic=(title,body,result='')=>'<figure class="briefPic brPic'+w+'" aria-labelledby="example'+w+'">'+
     '<figcaption id="example'+w+'">'+title+'</figcaption>'+body+(result?'<p>'+result+'</p>':'')+'</figure>';
@@ -2732,13 +3070,11 @@ function briefExample(w){
       'Ha ma 90 Ft-ot fizetsz a jövő évi 110 Ft-ért, az <b>NPV = 100 − 90 = +10 Ft.</b>');
     case 2:return pic('Évi 10 Ft örökké, 10% kamat mellett',
       timeline(step('2. év vége','100 Ft','A járadék értéke',true),step('3. év vége','10 Ft','Első kifizetés'),step('4. év vége','10 Ft','És így tovább')),
-      'A járadék értéke a <b>2. év végén</b> így <b>10 ÷ 0,10 = 100 Ft.</b>');
+      'A <b>2. év végén</b> az érték <b>10 ÷ 0,10 = 100 Ft</b>. Ma ez csak <b>100 ÷ 1,10² ≈ 82,64 Ft.</b>');
     case 3:return pic('100 Ft névértékű kötvény, évi 6% kamattal',
       timeline(step('1. év','6 Ft','Kamat'),step('2. év','6 Ft','Kamat'),step('3. év','106 Ft','Kamat + tőke',true)),
-      'Az utolsó évben a <b>6 Ft kamat</b> mellé a <b>100 Ft tőkét</b> is visszakapod.');
-    case 4:return pic('Az osztalék évente 4%-kal nő',
-      flow(step('Most fizették','100 Ft'),step('Egy év múlva','104 Ft','Ez kell a képletbe',true)),
-      'Ha az elvárt hozam 9%, a mai ár <b>104 ÷ (0,09 − 0,04) = 2 080 Ft.</b>');
+      'Ha a piaci hozam minden évre 8%, a mai ár<br><b>6 ÷ 1,08 + 6 ÷ 1,08² + 106 ÷ 1,08³ ≈ 94,85 Ft.</b>');
+    case 4:return briefSharePic();
     case 5:return pic('Lejáratkor 100 Ft-ért vehetsz egy 105 Ft-os részvényt',
       '<div class="brFlow brMath">'+step('Kifizetés','5 Ft')+'<span>−</span>'+step('Opciós díj','8 Ft')+'<span>=</span>'+step('Eredmény','−3 Ft','',true)+'</div>',
       'Érdemes lehívni, de a díj miatt így is <b>3 Ft-ot veszítesz.</b> A kamattal itt nem számolunk.');
@@ -2754,12 +3090,12 @@ function briefExample(w){
     case 9:return pic('A kockázatmentes hozam 3%, a piaci prémium 6%',
       '<div class="brReturns">'+[['0',3],['1',9],['1,5',12]].map(([b,r])=>
         '<div><span>β = '+b+'</span><i aria-hidden="true" style="--yield:'+r*100/12+'%"></i><b>'+r+'%</b></div>').join('')+'</div>',
-      'Ha a béta 1,5, az elvárt hozam <b>3% + 1,5 × 6% = 12%.</b>');
+      'A piaci prémiumot a bétával szorzod. Ha a béta 1,5, az elvárt hozam <b>3% + 1,5 × 6% = 12%.</b>');
     case 10:return pic('Hogyan változik a vagyonod, ha 100 Ft osztalékot kapsz?',
       '<div class="brBefore"><span>Előtte</span><i aria-hidden="true"></i><b>1 000 Ft</b></div>'+
       '<div class="brBefore brAfter"><span>Utána</span><i aria-hidden="true"></i><b>1 000 Ft</b></div>'+
       '<div class="brLegend"><span><i class="brColor0" aria-hidden="true"></i>900 Ft részvény</span><span><i class="brColor1" aria-hidden="true"></i>100 Ft osztalék</span></div>',
-      'Adók és más árhatások nélkül az ár 100 Ft-tal esik. <b>A vagyonod változatlan.</b>');
+      'Adók és más árhatások nélkül az ár a leváláskor 100 Ft-tal esik. <b>Ugyanannyi részvényed marad.</b>');
     case 11:return pic('A tőke átlagos költsége adó nélkül',
       parts([25,75],['25% hitel, 4% kamat','75% saját tőke, 12% elvárt hozam']),
       '<b>WACC = 0,25 × 4% + 0,75 × 12% = 10%</b>');
@@ -2815,14 +3151,14 @@ function briefLabel(w){
 }
 function briefCard(w){
   const title=esc(topics[w].n),heading='briefTitle'+w;
-  const copy=weeklyBriefs[w].map(s=>'<li>'+esc(s).replace(/\*([^*]+)\*/g,'<b>$1</b>')+'</li>').join('');
+  const copy=weeklyBriefs[w].map(s=>'<li>'+briefInline(s)+'</li>').join('');
   return '<article class="card briefCard" data-week="'+w+'" aria-labelledby="'+heading+'">'+
     '<div class="briefHead">'+topicIcon(w)+'<div class="briefTitle">'+briefLabel(w)+'<h2 id="'+heading+'">'+title+'</h2></div>'+
     (briefAll?'':briefPager(w))+'</div>'+
     '<ul class="briefLines">'+copy+'</ul><div class="briefVisual">'+briefExample(w)+
     (w===7?'<p class="briefOtp">'+ic('Info',16)+'<span>Az OTP-előadásból a vizsgaleírás szerint nem lesz tesztkérdés.</span></p>':'')+'</div>'+
-    '<div class="briefButtons">'+action('notes',w,labelIcon('Gyorsismétlés','BookOpen',16),'plain','aria-label="Gyorsismétlés, '+w+'. hét"')+
-    action('briefStart',w,'Gyakorlás · 24 kérdés'+ic('ArrowRight',17),'primary','aria-label="Gyakorlás · 24 kérdés, '+w+'. hét"')+'</div></article>';
+    '<div class="briefTail">'+briefExtra(w)+'<div class="briefButtons">'+action('notes',w,labelIcon('Gyorsismétlés','BookOpen',16),'plain','aria-label="Gyorsismétlés, '+w+'. hét"')+
+    action('briefStart',w,'Gyakorlás · 24 kérdés'+ic('ArrowRight',17),'primary','aria-label="Gyakorlás · 24 kérdés, '+w+'. hét"')+'</div></div></article>';
 }
 function briefPage(){
   const view=(name,text,active)=>action('briefMode',name,text,'','aria-pressed="'+active+'"');
@@ -2831,9 +3167,15 @@ function briefPage(){
   const list='<div class="card briefList" role="group" aria-label="Hét kiválasztása">'+
     weeks.map(w=>action('briefWeek',w,'<span>'+pad(w)+'</span>'+esc(topics[w].n),'',
       'aria-label="'+w+'. hét · '+esc(topics[w].n)+'"'+(w===briefWeek?' aria-current="true"':''))).join('')+'</div>';
-  main.innerHTML='<div class="wrap page briefPage">'+hTitle('Összefoglalók','Hetente három gondolat és egy példa.',modes)+
+  const intro=briefAll?bt('briefFold','Összes magyarázat megnyitása','plain briefFold','aria-controls="'+weeks.map(w=>'briefExtra'+w).join(' ')+'"'):
+    'Hetente három rövid pont és egy példa. Az ábra alatt további magyarázatokat nyithatsz meg.';
+  main.innerHTML='<div class="wrap page briefPage'+(briefAll?' briefOverview':'')+'">'+hTitle('Összefoglalók',intro,modes)+
     (briefAll?'<div class="briefAll">'+weeks.map(briefCard).join('')+'</div><div class="toTop">'+bt('up',ic('ArrowUp',16)+'Vissza az elejére','plain')+'</div>':
     '<div class="briefGrid">'+list+briefCard(briefWeek)+'</div>')+'</div>';
+  if(briefAll){
+    for(const fold of $$('.brExtra'))fold.addEventListener('toggle',briefSyncFolds);
+    briefSyncFolds();
+  }
 }
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -2918,6 +3260,7 @@ function render(){
 }
 function navigate(where,focus=true){
   if(modal.open)modal.close();
+  if(screen==='summaries')briefRemember();
   if((screen==='calc'||screen==='summaries')&&where!=='calc'&&where!=='summaries')clearStudyRoute();
   screen=where;
   if(screen!=='quiz')runId='';
@@ -2947,7 +3290,7 @@ function showHelp(){
   '<div class="modalContent helpContent"><h3>Gyakorlás</h3><p>Válassz egy hetet, majd kattints a „Gyakorlás indítása” gombra. Mind a 24 kérdést megkapod. A négy válasz közül egy helyes, a választásod után rögtön láthatod az indoklást. A könyvjelzővel későbbre tehetsz félre egy kérdést.</p>'+
   '<h3>Javítókörök</h3><p>Az „Elrontott kérdések újra” bekapcsolásával az első sor végén csak a hibák térnek vissza. A jól megoldottak kiesnek, a többit újabb körökben ismétled. A javítás nem írja át az első eredményt.</p>'+
   '<h3>Számolós</h3><p>Az öt vizsgatémához tíz-tíz önálló feladat tartozik. Az aranykorona minden témában a legfontosabb feladatot jelöli. Nyiss meg egyet, számolj papíron, majd nézd meg a mintamegoldást. A szem ikon jelzi, melyik megoldást láttad már. A pontok a gyakorláshoz javasolt részpontok. Az éles vizsgán három számításos feladat összesen 40 pontot ér, és legalább 20 pont kell.</p>'+
-  '<h3>Összefoglalók</h3><p>Minden hét lényegét három rövid pontban és egy ábrán láthatod. A „Mind a 12 hét” nézetben egyben is átolvashatod az anyagot. A Gyorsismétlésben a képleteket is megtalálod.</p>'+
+  '<h3>Összefoglalók</h3><p>Minden héthez három rövid pont és egy példa tartozik. Az ábra alatti sorra kattintva további magyarázatokat találsz. A 4. héten változtasd meg az új beruházás hozamát, és figyeld meg a PVGO előjelét. A „Mind a 12 hét” nézetben egyszerre is megnyithatod a magyarázatokat. A Gyorsismétlésben a képletek is szerepelnek.</p>'+
   '<h3>Próbavizsga</h3><p>15 kérdés, feladatonként 2 pont. 8 helyes válasz a tesztrész küszöbe. Leadásig szabadon módosíthatod a válaszaidat. Itt csak a vizsga tesztrészét gyakorlod, a számításos részt külön kell teljesíteni.</p>'+
   '<h3>Billentyűk</h3><p class="shortcut">'+['A','B','C','D'].map(k=>'<kbd>'+k+'</kbd>').join('')+' választás &nbsp; <kbd>Enter</kbd> tovább &nbsp; <kbd>M</kbd> megjelölés</p>'+
   '<h3>Helyi mentés</h3><p>A böngésződ megjegyzi a haladásodat, a könyvjelzőidet, a félbehagyott sorokat és az utolsó 40 eredményedet. A weboldal és a letöltött fájl külön tárolja a mentéseket. Ha váltanál, a Haladás fülön válaszd a „Mentés fájlba” gombot, majd a másik változatban a „Visszatöltés” gombot. Privát ablak bezárásakor vagy a böngészőadatok törlésekor a mentés elveszhet.</p>'+
@@ -3360,6 +3703,8 @@ function runAction(act,id,btn){
       break;
     case 'briefWeek':briefGo(n);break;
     case 'briefMode':briefGo(briefWeek,id==='all');break;
+    case 'briefRoe':briefChooseRoe(n);break;
+    case 'briefFold':briefToggleFolds();break;
     case 'briefStart':startWeek(n);break;
     case 'calcGroup':calcGo(n,0);break;
     case 'calcItem':calcGo(calcGroup,n);break;

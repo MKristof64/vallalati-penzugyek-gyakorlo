@@ -8,6 +8,10 @@ A 12 hét mindegyikéhez 24 kérdés tartozik. Hetenként 12 feladatban négy ha
 
 Minden hét lényegét három rövid pontban és egy ábrán ismételheted át. A [Hetenként](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#osszefoglalok) nézetben lapozhatsz a témák között. Telefonon a hét sorszámára koppintva választhatsz másik hetet. A [Mind a 12 hét](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#osszefoglalok/mind) nézetben az egész anyagot végigolvashatod.
 
+Az ábra alatti sorra kattintva rövid magyarázatokat és példákat találsz. Ahol van hozzájuk számolós feladat, közvetlenül meg is nyithatod. A teljes nézetben az **Összes magyarázat megnyitása** gombbal egyszerre olvashatod mind a 12 hét kiegészítéseit.
+
+A [4. hét PVGO-példájában](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#osszefoglalok/4) próbáld ki az 5, 10 és 15 százalékos hozamot. Figyeld meg, mikor növeli vagy csökkenti a visszaforgatás a részvény értékét. A nyitható levezetésben az osztalékot és a növekedési ütemet is követheted.
+
 A **Gyorsismétlés** megnyitja a részletes vázlatot a képletekkel. A **Gyakorlás · 24 kérdés** rögtön elindítja a kiválasztott hét teljes kérdéssorát.
 
 ## Elméleti tesztek
