@@ -28,7 +28,7 @@ A **Próbavizsga** 15 kérdésből áll. A cash flow-t a 6. hét kérdéseiből 
 
 ## Számolós feladatok
 
-Az öt témához egyenként tíz gyakorlófeladat és egy **komplex vizsgafeladat** tartozik. Az 55 szöveges feladat összesen 190 alpontból áll. A korábbi ZH-khoz hasonló példákat a témák mellett éred el. A korona a kiemelten fontos alapfeladatot jelöli.
+Mind az öt témához tíz gyakorlófeladat és egy **komplex vizsgafeladat** tartozik. A kötvényekhez egy második összetett példát is találsz. Az 56 szöveges feladat összesen 196 alpontból áll. A korábbi ZH-khoz hasonló példákat a témák mellett éred el. A korona a kiemelten fontos alapfeladatot jelöli.
 
 | Tananyag | Feladatsor | Mit gyakorolhatsz? |
 | --- | --- | --- |
@@ -44,6 +44,8 @@ A [2.](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotve
 
 A [3. feladat](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/3) névleges éves hozamot ad meg féléves tőkésítéssel. A [11. feladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/11) közvetlenül a féléves hozamot kapod meg. A mintamegoldásokban a képletgyűjteményhez hasonlóan **C** jelöli az állandó részletet. Az annuitásfaktor első adata a részletek száma, a második az egy időszakra jutó kamat vagy hozam.
 
+A [12. kiegészítő kötvényfeladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) két egyforma kötvényt adsz el különböző időpontokban. Az egyiket a negyedik hónap végén, a másikat közvetlenül az első tőketörlesztés után értékesíted. A hat alpontban az egyenletes tőketörlesztést, a diszkontfaktorokat, a nem vízszintes hozamgörbét, a lejárati hozamot, a nettó és bruttó árat, illetve az évesítést gyakorolhatod. [Csak a 12. feladat nyomtatása](./kotvenyek-12.pdf)
+
 ### Komplex vizsgafeladatok
 
 A **11. Komplex vizsgafeladat** gomb minden témában egy összefüggő esetet nyit meg. A hat alpontban (a–f) először a szövegből kell kiválasztanod az adatokat, majd a saját eredményeid alapján egy állítást vagy döntést is értékelned kell.
@@ -55,10 +57,11 @@ A **11. Komplex vizsgafeladat** gomb minden témában egy összefüggő esetet n
 | [P11 · Két részvény vagy a piac?](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/portfolio/11) | Hogyan ábrázolod ugyanazt a két portfóliót az SML és a CML mellett? |
 | [O11 · Három kifizetési terv](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/osztalek/11) | Melyik változtatja meg a részvényes vagyonát, a hír vagy a kifizetés módja? |
 | [T11 · Hitelfelvétel és visszavásárlás](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/tokeszerkezet/11) | Mit mutat az EPS és a P/E, ha közben megváltozik a részvény kockázata? |
+| [K12 · Két azonos kötvény](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) | Melyik időszakra jár a kamat, és mikor esedékesek a hátralévő kifizetések? |
 
 ### A megoldások használata
 
-A [nyomtatható feladatsorban](./komplex-vizsgafeladatok.pdf) oldalanként egy teljes vizsgapéldát találsz. A PDF a Számolós fülről az offline változatban is letölthető. Minden oldal alján egy link és egy QR-kód nyitja meg a megfelelő online feladatot.
+A [nyomtatható feladatsorban](./komplex-vizsgafeladatok.pdf) oldalanként egy teljes vizsgapéldát találsz. A K12 a hatodik oldalon szerepel. A PDF a Számolós fülről az offline változatban is letölthető. Minden oldal alján egy link és egy QR-kód nyitja meg a megfelelő online feladatot.
 
 Kattints egy feladatra, és számolj papíron. Semmit sem kell beírnod vagy bejelölnöd. A **Mintamegoldás megtekintése** gombbal előhívhatod a szövegből kigyűjtött adatokat, a jelöléseket, a képleteket, a behelyettesítést és az eredmények magyarázatát. Az egyes feladatok pontszámai a gyakorlást segítő javaslatok.
 
