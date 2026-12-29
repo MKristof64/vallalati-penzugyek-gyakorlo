@@ -28,7 +28,7 @@ A **Próbavizsga** 15 kérdésből áll. A cash flow-t a 6. hét kérdéseiből 
 
 ## Számolós feladatok
 
-Az öt vizsgatémához tíz-tíz önálló szöveges feladat tartozik, összesen 160 alponttal. A korábbi ZH-khoz hasonló felépítésű példákat külön is megtalálod a témák mellett.
+Az öt témához egyenként tíz gyakorlófeladat és egy **komplex vizsgafeladat** tartozik. Az 55 szöveges feladat összesen 190 alpontból áll. A korábbi ZH-khoz hasonló példákat a témák mellett éred el. A korona a kiemelten fontos alapfeladatot jelöli.
 
 | Tananyag | Feladatsor | Mit gyakorolhatsz? |
 | --- | --- | --- |
@@ -37,6 +37,22 @@ Az öt vizsgatémához tíz-tíz önálló szöveges feladat tartozik, összesen
 | 8–9. hét | [Portfóliók és CAPM](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/portfolio) | Kovariancia, szórás, béta, hatékonyság, SML és CML |
 | 10. hét | [Osztalékpolitika](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/osztalek) | Árfolyam a kifizetés előtt és után, kibocsátás, visszavásárlás |
 | 11–12. hét | [Tőkeszerkezet](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/tokeszerkezet) | Piaci súlyok, tőkeáttétel, EPS, P/E, MM-tételek és WACC |
+
+### Komplex vizsgafeladatok
+
+A **11. Komplex vizsgafeladat** gomb minden témában egy összefüggő esetet nyit meg. A hat alpontban (a–f) először a szövegből kell kiválasztanod az adatokat, majd a saját eredményeid alapján egy állítást vagy döntést is értékelned kell.
+
+| Feladat | Mire figyelj a megoldásnál? |
+| --- | --- |
+| [K11 · Két kötvény eladása](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/11) | Mikor kapod vissza a tőkét, és mitől függ a kamatemelés hatása? |
+| [R11 · Új üzem](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/reszvenyek/11) | Mi a különbség az új PVGO és a bejelentés árfolyamhatása között? |
+| [P11 · Két részvény vagy a piac?](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/portfolio/11) | Hogyan ábrázolod ugyanazt a két portfóliót az SML és a CML mellett? |
+| [O11 · Három kifizetési terv](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/osztalek/11) | Melyik változtatja meg a részvényes vagyonát, a hír vagy a kifizetés módja? |
+| [T11 · Hitelfelvétel és visszavásárlás](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/tokeszerkezet/11) | Mit mutat az EPS és a P/E, ha közben megváltozik a részvény kockázata? |
+
+### A megoldások használata
+
+A [nyomtatható feladatsorban](./komplex-vizsgafeladatok.pdf) oldalanként egy teljes vizsgapéldát találsz. A PDF a Számolós fülről az offline változatban is letölthető. Minden oldal alján egy link és egy QR-kód nyitja meg a megfelelő online feladatot.
 
 Kattints egy feladatra, és számolj papíron. Semmit sem kell beírnod vagy bejelölnöd. A **Mintamegoldás megtekintése** gombbal előhívhatod a szövegből kigyűjtött adatokat, a jelöléseket, a képleteket, a behelyettesítést és az eredmények magyarázatát. Az egyes feladatok pontszámai a gyakorlást segítő javaslatok.
 
