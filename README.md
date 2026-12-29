@@ -44,7 +44,7 @@ A [2.](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotve
 
 A [3. feladat](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/3) névleges éves hozamot ad meg féléves tőkésítéssel. A [11. feladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/11) közvetlenül a féléves hozamot kapod meg. A mintamegoldásokban a képletgyűjteményhez hasonlóan **C** jelöli az állandó részletet. Az annuitásfaktor első adata a részletek száma, a második az egy időszakra jutó kamat vagy hozam.
 
-A [12. kiegészítő kötvényfeladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) két egyforma kötvényt adsz el különböző időpontokban. Az egyiket a negyedik hónap végén, a másikat közvetlenül az első tőketörlesztés után értékesíted. A hat alpontban az egyenletes tőketörlesztést, a diszkontfaktorokat, a nem vízszintes hozamgörbét, a lejárati hozamot, a nettó és bruttó árat, illetve az évesítést gyakorolhatod. [Csak a 12. feladat nyomtatása](./kotvenyek-12.pdf)
+A [12. kiegészítő kötvényfeladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) egy kötvényt veszel, majd az első félév végén eladod. A hat rövid kérdésben kiszámolod a két részletet, a vételárat, az egyéves zérókupon-hozamot és a felhalmozott kamatot. Végül megnézed, hogyan változik a bruttó és a nettó ár a kifizetéskor, és mennyit hozott a befektetés. [Csak a 12. feladat nyomtatása](./kotvenyek-12.pdf)
 
 ### Komplex vizsgafeladatok
 
@@ -57,7 +57,7 @@ A **11. Komplex vizsgafeladat** gomb minden témában egy összefüggő esetet n
 | [P11 · Két részvény vagy a piac?](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/portfolio/11) | Hogyan ábrázolod ugyanazt a két portfóliót az SML és a CML mellett? |
 | [O11 · Három kifizetési terv](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/osztalek/11) | Melyik változtatja meg a részvényes vagyonát, a hír vagy a kifizetés módja? |
 | [T11 · Hitelfelvétel és visszavásárlás](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/tokeszerkezet/11) | Mit mutat az EPS és a P/E, ha közben megváltozik a részvény kockázata? |
-| [K12 · Két azonos kötvény](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) | Melyik időszakra jár a kamat, és mikor esedékesek a hátralévő kifizetések? |
+| [K12 · Egy kötvény két törlesztéssel](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) | Ha a tőketörlesztés mindkétszer azonos, miért kisebb a második kamat? |
 
 ### A megoldások használata
 
