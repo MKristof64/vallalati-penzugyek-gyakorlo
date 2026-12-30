@@ -44,7 +44,7 @@ A [2.](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotve
 
 A [3. feladat](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/3) névleges éves hozamot ad meg féléves tőkésítéssel. A [11. feladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/11) közvetlenül a féléves hozamot kapod meg. A mintamegoldásokban a képletgyűjteményhez hasonlóan **C** jelöli az állandó részletet. Az annuitásfaktor első adata a részletek száma, a második az egy időszakra jutó kamat vagy hozam.
 
-A [12. kiegészítő kötvényfeladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) egy kötvényt veszel, majd az első félév végén eladod. A hat rövid kérdésben kiszámolod a két részletet, a vételárat, az egyéves zérókupon-hozamot és a felhalmozott kamatot. Végül megnézed, hogyan változik a bruttó és a nettó ár a kifizetéskor, és mennyit hozott a befektetés. [Csak a 12. feladat nyomtatása](./kotvenyek-12.pdf)
+A [12. kiegészítő kötvényfeladatban](https://mkristof64.github.io/vallalati-penzugyek-gyakorlo/#szamolos/kotvenyek/12) egy kötvényt veszel, majd az első félév végén eladod. A hat rövid kérdésben kiszámolod a két részletet, a vételárat, az egyéves zérókupon-hozamot és a felhalmozott kamatot. Végül megnézed, hogyan változik a bruttó és a nettó ár a kifizetéskor, és mennyit hozott a befektetés. A számozott lépésekben minden képlet alatt rögtön látod a behelyettesítést. Az [egyoldalas feladatlapon](./kotvenyek-12.pdf) külön hely van mindegyik eredménynek.
 
 ### Komplex vizsgafeladatok
 
